@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:47:58.132Z",
+  "generatedAt": "2026-11-28T18:08:17.563Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/xppppx"
@@ -48,7 +48,13 @@
             "thumb": "img/e65cdf17f8aec671-480.webp",
             "full": "img/e65cdf17f8aec671-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/f0b80930333d3e95-hand.webp",
+              "full": "img/f0b80930333d3e95-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -62,7 +68,13 @@
             "thumb": "img/25ac95b69a94637b-480.webp",
             "full": "img/25ac95b69a94637b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a2585a84eebcbeca-hand.webp",
+              "full": "img/a2585a84eebcbeca-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -76,7 +88,13 @@
             "thumb": "img/59ac483c94d6b2f4-480.webp",
             "full": "img/59ac483c94d6b2f4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/76ab1796f7729bcb-hand.webp",
+              "full": "img/76ab1796f7729bcb-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -85,7 +103,13 @@
               "thumb": "img/47efc598a5e99eea-480.webp",
               "full": "img/47efc598a5e99eea-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/f4fbd540e145694e-hand.webp",
+                "full": "img/f4fbd540e145694e-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -99,7 +123,13 @@
             "thumb": "img/2322da01ee606029-480.webp",
             "full": "img/2322da01ee606029-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/79f71b2de26f8223-hand.webp",
+              "full": "img/79f71b2de26f8223-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -113,7 +143,13 @@
             "thumb": "img/a29a8613e2189422-480.webp",
             "full": "img/a29a8613e2189422-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6aac0ab391946d2f-hand.webp",
+              "full": "img/6aac0ab391946d2f-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -127,7 +163,13 @@
             "thumb": "img/f71e3d1930e1bf41-480.webp",
             "full": "img/f71e3d1930e1bf41-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/47544c98a4b20fbc-hand.webp",
+              "full": "img/47544c98a4b20fbc-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -136,7 +178,13 @@
               "thumb": "img/1274c8bc62c0f54c-480.webp",
               "full": "img/1274c8bc62c0f54c-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d5ad44817aa45071-hand.webp",
+                "full": "img/d5ad44817aa45071-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -150,7 +198,13 @@
             "thumb": "img/155968024615d466-480.webp",
             "full": "img/155968024615d466-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/cc7daffd0d7787e0-hand.webp",
+              "full": "img/cc7daffd0d7787e0-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -159,7 +213,13 @@
               "thumb": "img/7e0f260a8016336e-480.webp",
               "full": "img/7e0f260a8016336e-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/cec42f74c907bdfb-hand.webp",
+                "full": "img/cec42f74c907bdfb-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -173,7 +233,13 @@
             "thumb": "img/b8e7c462801f3757-480.webp",
             "full": "img/b8e7c462801f3757-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6829c8e1e4b21ed8-hand.webp",
+              "full": "img/6829c8e1e4b21ed8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -182,7 +248,13 @@
               "thumb": "img/449c232468c0a2e8-480.webp",
               "full": "img/449c232468c0a2e8-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/b227c43786dcf6d9-hand.webp",
+                "full": "img/b227c43786dcf6d9-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -196,7 +268,13 @@
             "thumb": "img/b33f3ff8e41061fc-480.webp",
             "full": "img/b33f3ff8e41061fc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/568b84c0e121d78e-hand.webp",
+              "full": "img/568b84c0e121d78e-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -205,7 +283,13 @@
               "thumb": "img/68139ca9cbf3a6b4-480.webp",
               "full": "img/68139ca9cbf3a6b4-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/78e5e7f4362c1e3c-hand.webp",
+                "full": "img/78e5e7f4362c1e3c-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -219,7 +303,13 @@
             "thumb": "img/1b5ff887bd5ed75c-480.webp",
             "full": "img/1b5ff887bd5ed75c-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/206e04e295a2f4ff-hand.webp",
+              "full": "img/206e04e295a2f4ff-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -233,7 +323,13 @@
             "thumb": "img/4b44463dae403da5-480.webp",
             "full": "img/4b44463dae403da5-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/187cdabff8096635-hand.webp",
+              "full": "img/187cdabff8096635-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -247,7 +343,13 @@
             "thumb": "img/f30bbe98062e2e27-480.webp",
             "full": "img/f30bbe98062e2e27-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a210559eb5dc8aa4-hand.webp",
+              "full": "img/a210559eb5dc8aa4-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -261,7 +363,13 @@
             "thumb": "img/2ebf2db66c28ce3f-480.webp",
             "full": "img/2ebf2db66c28ce3f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/950c78425b17e94e-hand.webp",
+              "full": "img/950c78425b17e94e-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -270,7 +378,13 @@
               "thumb": "img/dcd8c4230af2581f-480.webp",
               "full": "img/dcd8c4230af2581f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/16cfd3b0f0944700-hand.webp",
+                "full": "img/16cfd3b0f0944700-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -284,7 +398,13 @@
             "thumb": "img/86a9677f01024f39-480.webp",
             "full": "img/86a9677f01024f39-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/040c74040905b8ca-hand.webp",
+              "full": "img/040c74040905b8ca-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -293,7 +413,13 @@
               "thumb": "img/4a6ed262fcdfe51a-480.webp",
               "full": "img/4a6ed262fcdfe51a-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/7281800945470c14-hand.webp",
+                "full": "img/7281800945470c14-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -307,7 +433,13 @@
             "thumb": "img/d6e7182d2a0276b9-480.webp",
             "full": "img/d6e7182d2a0276b9-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/15b21bbec0d21015-hand.webp",
+              "full": "img/15b21bbec0d21015-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -321,7 +453,13 @@
             "thumb": "img/95c2476420ec90bc-480.webp",
             "full": "img/95c2476420ec90bc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/792a7bddf234ae66-hand.webp",
+              "full": "img/792a7bddf234ae66-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -330,7 +468,13 @@
               "thumb": "img/b6c59da04fdcadc2-480.webp",
               "full": "img/b6c59da04fdcadc2-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/bea275268acc8f6c-hand.webp",
+                "full": "img/bea275268acc8f6c-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -344,7 +488,13 @@
             "thumb": "img/0e40bcb71883be0d-480.webp",
             "full": "img/0e40bcb71883be0d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3ecd6299e22fd511-hand.webp",
+              "full": "img/3ecd6299e22fd511-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -353,7 +503,13 @@
               "thumb": "img/1084fdcb6ec3b594-480.webp",
               "full": "img/1084fdcb6ec3b594-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/94b460b7f96af4fa-hand.webp",
+                "full": "img/94b460b7f96af4fa-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -367,7 +523,13 @@
             "thumb": "img/7066abea2663b61f-480.webp",
             "full": "img/7066abea2663b61f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/cadb7c94eb03bb16-hand.webp",
+              "full": "img/cadb7c94eb03bb16-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -376,7 +538,13 @@
               "thumb": "img/4b5eedda4714b669-480.webp",
               "full": "img/4b5eedda4714b669-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/7ee5160790341282-hand.webp",
+                "full": "img/7ee5160790341282-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -390,7 +558,13 @@
             "thumb": "img/c0d95e1eb3f9b7b3-480.webp",
             "full": "img/c0d95e1eb3f9b7b3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9beb8a13123dca67-hand.webp",
+              "full": "img/9beb8a13123dca67-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -399,7 +573,13 @@
               "thumb": "img/9c0bad0f51dfcafc-480.webp",
               "full": "img/9c0bad0f51dfcafc-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/1db8a6820bc2c5ec-hand.webp",
+                "full": "img/1db8a6820bc2c5ec-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -413,7 +593,13 @@
             "thumb": "img/387c84d3645184b0-480.webp",
             "full": "img/387c84d3645184b0-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/beef29bd89731bdf-hand.webp",
+              "full": "img/beef29bd89731bdf-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -427,7 +613,13 @@
             "thumb": "img/b7c60656b814fad7-480.webp",
             "full": "img/b7c60656b814fad7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fc8a9b3a3525d796-hand.webp",
+              "full": "img/fc8a9b3a3525d796-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -441,7 +633,13 @@
             "thumb": "img/c4f1beaff19c1d21-480.webp",
             "full": "img/c4f1beaff19c1d21-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/95472c6cd1622398-hand.webp",
+              "full": "img/95472c6cd1622398-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -450,7 +648,13 @@
               "thumb": "img/06e8ee0f31de85f3-480.webp",
               "full": "img/06e8ee0f31de85f3-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/4941730e7b8d1778-hand.webp",
+                "full": "img/4941730e7b8d1778-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -464,7 +668,13 @@
             "thumb": "img/fe22f7f0ce7005a7-480.webp",
             "full": "img/fe22f7f0ce7005a7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/44402585e903e8b5-hand.webp",
+              "full": "img/44402585e903e8b5-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -478,7 +688,13 @@
             "thumb": "img/87ae355d580fde57-480.webp",
             "full": "img/87ae355d580fde57-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/088dd25c2a6fa9aa-hand.webp",
+              "full": "img/088dd25c2a6fa9aa-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -492,7 +708,13 @@
             "thumb": "img/66f06706b3261841-480.webp",
             "full": "img/66f06706b3261841-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/094769ab6a17f10a-hand.webp",
+              "full": "img/094769ab6a17f10a-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -506,7 +728,13 @@
             "thumb": "img/d2a73f2a326f12dd-480.webp",
             "full": "img/d2a73f2a326f12dd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/389d6a71bd2cf470-hand.webp",
+              "full": "img/389d6a71bd2cf470-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -520,7 +748,13 @@
             "thumb": "img/430cbd4771a480be-480.webp",
             "full": "img/430cbd4771a480be-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4ec4736a0ccfcea8-hand.webp",
+              "full": "img/4ec4736a0ccfcea8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -534,7 +768,13 @@
             "thumb": "img/b725b3c3b3523f86-480.webp",
             "full": "img/b725b3c3b3523f86-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6df1e2fea321e501-hand.webp",
+              "full": "img/6df1e2fea321e501-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -543,7 +783,13 @@
               "thumb": "img/fb1da759c79eef56-480.webp",
               "full": "img/fb1da759c79eef56-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/ec122b1b1ca640bf-hand.webp",
+                "full": "img/ec122b1b1ca640bf-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -557,7 +803,13 @@
             "thumb": "img/8f5725187861ccd6-480.webp",
             "full": "img/8f5725187861ccd6-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/eccedd020edf4325-hand.webp",
+              "full": "img/eccedd020edf4325-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -571,7 +823,13 @@
             "thumb": "img/58a3d6c2c6760f61-480.webp",
             "full": "img/58a3d6c2c6760f61-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/056cac336e5d4899-hand.webp",
+              "full": "img/056cac336e5d4899-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -585,7 +843,13 @@
             "thumb": "img/6afb46b0dc4058bb-480.webp",
             "full": "img/6afb46b0dc4058bb-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1fd3ceb771abaa01-hand.webp",
+              "full": "img/1fd3ceb771abaa01-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -599,7 +863,13 @@
             "thumb": "img/b3497b5dd8e2055f-480.webp",
             "full": "img/b3497b5dd8e2055f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9f4a7a8bec186abe-hand.webp",
+              "full": "img/9f4a7a8bec186abe-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -613,7 +883,13 @@
             "thumb": "img/ece8bccffe6bedf7-480.webp",
             "full": "img/ece8bccffe6bedf7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/213b72158f9c239e-hand.webp",
+              "full": "img/213b72158f9c239e-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -627,7 +903,13 @@
             "thumb": "img/92b700180cdf0b3f-480.webp",
             "full": "img/92b700180cdf0b3f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3c10bd973c289f94-hand.webp",
+              "full": "img/3c10bd973c289f94-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -641,7 +923,13 @@
             "thumb": "img/eb6539d3e7eba2b4-480.webp",
             "full": "img/eb6539d3e7eba2b4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/20a4a85acd6be811-hand.webp",
+              "full": "img/20a4a85acd6be811-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -650,7 +938,13 @@
               "thumb": "img/782cf607b3262ce1-480.webp",
               "full": "img/782cf607b3262ce1-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/99759c895e55ab61-hand.webp",
+                "full": "img/99759c895e55ab61-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -664,7 +958,13 @@
             "thumb": "img/bbb3c77451054ac0-480.webp",
             "full": "img/bbb3c77451054ac0-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e1eba5d9d62e933e-hand.webp",
+              "full": "img/e1eba5d9d62e933e-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -678,7 +978,13 @@
             "thumb": "img/5fe31609d789082a-480.webp",
             "full": "img/5fe31609d789082a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3afe230fd6920d04-hand.webp",
+              "full": "img/3afe230fd6920d04-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -692,7 +998,13 @@
             "thumb": "img/1a1518cabe0a7c84-480.webp",
             "full": "img/1a1518cabe0a7c84-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e3b3280fddb4a213-hand.webp",
+              "full": "img/e3b3280fddb4a213-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -701,7 +1013,13 @@
               "thumb": "img/66f036ac0cf1b7e3-480.webp",
               "full": "img/66f036ac0cf1b7e3-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/4a739d5197e4118c-hand.webp",
+                "full": "img/4a739d5197e4118c-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -715,7 +1033,13 @@
             "thumb": "img/da6a2e0dacf02d90-480.webp",
             "full": "img/da6a2e0dacf02d90-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/241cb085c239867a-hand.webp",
+              "full": "img/241cb085c239867a-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -729,7 +1053,13 @@
             "thumb": "img/85c1e5a280620463-480.webp",
             "full": "img/85c1e5a280620463-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ae2ea42ed8b06a1d-hand.webp",
+              "full": "img/ae2ea42ed8b06a1d-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -738,7 +1068,13 @@
               "thumb": "img/002910ae399c0347-480.webp",
               "full": "img/002910ae399c0347-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d6d919252e3da3da-hand.webp",
+                "full": "img/d6d919252e3da3da-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -752,7 +1088,13 @@
             "thumb": "img/771a8e5c0927a72a-480.webp",
             "full": "img/771a8e5c0927a72a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d21c6cfd3d4f2bdc-hand.webp",
+              "full": "img/d21c6cfd3d4f2bdc-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -766,7 +1108,13 @@
             "thumb": "img/b9bbadb6f65a0021-480.webp",
             "full": "img/b9bbadb6f65a0021-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d438aabee8059fd4-hand.webp",
+              "full": "img/d438aabee8059fd4-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -775,7 +1123,13 @@
               "thumb": "img/822ec10dfad9a3c8-480.webp",
               "full": "img/822ec10dfad9a3c8-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/78fbf5aa05d56062-hand.webp",
+                "full": "img/78fbf5aa05d56062-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -789,7 +1143,13 @@
             "thumb": "img/80d443c27e8e89ef-480.webp",
             "full": "img/80d443c27e8e89ef-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/871ea73ec53c2855-hand.webp",
+              "full": "img/871ea73ec53c2855-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -803,7 +1163,13 @@
             "thumb": "img/65d0b66f7e8bca9e-480.webp",
             "full": "img/65d0b66f7e8bca9e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3438ffcb79d3a668-hand.webp",
+              "full": "img/3438ffcb79d3a668-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -817,7 +1183,13 @@
             "thumb": "img/fd19d49fd411b224-480.webp",
             "full": "img/fd19d49fd411b224-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/04497c387142c3b4-hand.webp",
+              "full": "img/04497c387142c3b4-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -826,7 +1198,13 @@
               "thumb": "img/ba782105b5f48e44-480.webp",
               "full": "img/ba782105b5f48e44-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/912d70ea56d8995a-hand.webp",
+                "full": "img/912d70ea56d8995a-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -834,7 +1212,13 @@
               "thumb": "img/b49034c58b0ecb4b-480.webp",
               "full": "img/b49034c58b0ecb4b-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/70e3d74d2969426b-hand.webp",
+                "full": "img/70e3d74d2969426b-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -848,7 +1232,13 @@
             "thumb": "img/ba172f74a8ab60bc-480.webp",
             "full": "img/ba172f74a8ab60bc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/228e63b9d6dc1154-hand.webp",
+              "full": "img/228e63b9d6dc1154-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -857,7 +1247,13 @@
               "thumb": "img/b3dc0908bd2a7cad-480.webp",
               "full": "img/b3dc0908bd2a7cad-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/5b11d7ba26ebabdb-hand.webp",
+                "full": "img/5b11d7ba26ebabdb-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -865,7 +1261,13 @@
               "thumb": "img/12c6c6518cc59cac-480.webp",
               "full": "img/12c6c6518cc59cac-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6adc2bd345e2deac-hand.webp",
+                "full": "img/6adc2bd345e2deac-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -879,7 +1281,13 @@
             "thumb": "img/f45af31c7b3515a3-480.webp",
             "full": "img/f45af31c7b3515a3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3a9bf7e16afdb17e-hand.webp",
+              "full": "img/3a9bf7e16afdb17e-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -893,7 +1301,13 @@
             "thumb": "img/6c99b89ec339a7a5-480.webp",
             "full": "img/6c99b89ec339a7a5-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/acc4cc3830c30a7b-hand.webp",
+              "full": "img/acc4cc3830c30a7b-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -907,7 +1321,13 @@
             "thumb": "img/d0138ebc58dee893-480.webp",
             "full": "img/d0138ebc58dee893-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9731a26f184474ad-hand.webp",
+              "full": "img/9731a26f184474ad-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -916,7 +1336,13 @@
               "thumb": "img/ac7390f1921a640f-480.webp",
               "full": "img/ac7390f1921a640f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a2da8789a9a10502-hand.webp",
+                "full": "img/a2da8789a9a10502-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -930,7 +1356,13 @@
             "thumb": "img/3e871514f3c1c5ed-480.webp",
             "full": "img/3e871514f3c1c5ed-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/635bde0f8af9e520-hand.webp",
+              "full": "img/635bde0f8af9e520-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -944,7 +1376,13 @@
             "thumb": "img/4c33569c08c2b8b2-480.webp",
             "full": "img/4c33569c08c2b8b2-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8df5d0ca08b98b71-hand.webp",
+              "full": "img/8df5d0ca08b98b71-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -958,7 +1396,13 @@
             "thumb": "img/2ac03bc3007a9021-480.webp",
             "full": "img/2ac03bc3007a9021-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/630bdb263316674a-hand.webp",
+              "full": "img/630bdb263316674a-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -967,7 +1411,13 @@
               "thumb": "img/678c76cd45e97e22-480.webp",
               "full": "img/678c76cd45e97e22-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/504eb42435af9125-hand.webp",
+                "full": "img/504eb42435af9125-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -981,7 +1431,13 @@
             "thumb": "img/403faaa97b4ef22f-480.webp",
             "full": "img/403faaa97b4ef22f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/55df1d8690dda138-hand.webp",
+              "full": "img/55df1d8690dda138-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -990,7 +1446,13 @@
               "thumb": "img/9af476e76a1c189f-480.webp",
               "full": "img/9af476e76a1c189f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/368c0c17dd80408f-hand.webp",
+                "full": "img/368c0c17dd80408f-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1004,7 +1466,13 @@
             "thumb": "img/6d5bdf60c7f04811-480.webp",
             "full": "img/6d5bdf60c7f04811-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9e6e0e45461e73fa-hand.webp",
+              "full": "img/9e6e0e45461e73fa-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1018,7 +1486,13 @@
             "thumb": "img/660bee3cae1604b0-480.webp",
             "full": "img/660bee3cae1604b0-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/91ee7b31a7118ee6-hand.webp",
+              "full": "img/91ee7b31a7118ee6-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1032,7 +1506,13 @@
             "thumb": "img/8287a4a9d6de8a27-480.webp",
             "full": "img/8287a4a9d6de8a27-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/0f8c64e08bc54c3a-hand.webp",
+              "full": "img/0f8c64e08bc54c3a-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1046,7 +1526,13 @@
             "thumb": "img/24cd95211f615afd-480.webp",
             "full": "img/24cd95211f615afd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fcd423c7f7011954-hand.webp",
+              "full": "img/fcd423c7f7011954-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1060,7 +1546,13 @@
             "thumb": "img/9ae9cc5dc29880c3-480.webp",
             "full": "img/9ae9cc5dc29880c3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ee02aded34d4d9b8-hand.webp",
+              "full": "img/ee02aded34d4d9b8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1069,7 +1561,13 @@
               "thumb": "img/3f942490f3a08a77-480.webp",
               "full": "img/3f942490f3a08a77-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/279efd159a675212-hand.webp",
+                "full": "img/279efd159a675212-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1083,7 +1581,13 @@
             "thumb": "img/5f024c56d55165dd-480.webp",
             "full": "img/5f024c56d55165dd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1d80463bfe66f59d-hand.webp",
+              "full": "img/1d80463bfe66f59d-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1092,7 +1596,13 @@
               "thumb": "img/3716dcf6cb4433e2-480.webp",
               "full": "img/3716dcf6cb4433e2-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/c5f93d5f46782561-hand.webp",
+                "full": "img/c5f93d5f46782561-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1106,7 +1616,13 @@
             "thumb": "img/53a4fec2373ca83c-480.webp",
             "full": "img/53a4fec2373ca83c-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2d0c249634b7aa73-hand.webp",
+              "full": "img/2d0c249634b7aa73-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1120,7 +1636,13 @@
             "thumb": "img/61d67190614498f5-480.webp",
             "full": "img/61d67190614498f5-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/090b9b53d13b1aa3-hand.webp",
+              "full": "img/090b9b53d13b1aa3-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1129,7 +1651,13 @@
               "thumb": "img/b320a049c65f0f3a-480.webp",
               "full": "img/b320a049c65f0f3a-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/8f2b55b937f1543a-hand.webp",
+                "full": "img/8f2b55b937f1543a-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1143,7 +1671,13 @@
             "thumb": "img/749eef92d203c139-480.webp",
             "full": "img/749eef92d203c139-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/13622b06ce00917c-hand.webp",
+              "full": "img/13622b06ce00917c-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1157,7 +1691,13 @@
             "thumb": "img/2cf35f7e49c4955a-480.webp",
             "full": "img/2cf35f7e49c4955a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/33c91d5e373869c0-hand.webp",
+              "full": "img/33c91d5e373869c0-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1171,7 +1711,13 @@
             "thumb": "img/f05164c7c9af8e0f-480.webp",
             "full": "img/f05164c7c9af8e0f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/daea02aa36666a98-hand.webp",
+              "full": "img/daea02aa36666a98-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1180,7 +1726,13 @@
               "thumb": "img/dba29fd680aa5aea-480.webp",
               "full": "img/dba29fd680aa5aea-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/3a45cfdd988a583e-hand.webp",
+                "full": "img/3a45cfdd988a583e-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1194,7 +1746,13 @@
             "thumb": "img/c946efb7af51fef7-480.webp",
             "full": "img/c946efb7af51fef7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/f51f85eb373f59a5-hand.webp",
+              "full": "img/f51f85eb373f59a5-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1203,7 +1761,13 @@
               "thumb": "img/4163f14c924b86f4-480.webp",
               "full": "img/4163f14c924b86f4-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/ab9af24f75216763-hand.webp",
+                "full": "img/ab9af24f75216763-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1217,7 +1781,13 @@
             "thumb": "img/e7827a125d6cc15f-480.webp",
             "full": "img/e7827a125d6cc15f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/0e5580da3acc79c8-hand.webp",
+              "full": "img/0e5580da3acc79c8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1231,7 +1801,13 @@
             "thumb": "img/a67b721efcd87f07-480.webp",
             "full": "img/a67b721efcd87f07-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/87034ba67bf3a288-hand.webp",
+              "full": "img/87034ba67bf3a288-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1240,7 +1816,13 @@
               "thumb": "img/0f2132d5a7dbd411-480.webp",
               "full": "img/0f2132d5a7dbd411-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/bb1ea91b37a370d0-hand.webp",
+                "full": "img/bb1ea91b37a370d0-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1254,7 +1836,13 @@
             "thumb": "img/600b65b9df1c2a97-480.webp",
             "full": "img/600b65b9df1c2a97-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ae6d495be8ab5b48-hand.webp",
+              "full": "img/ae6d495be8ab5b48-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1268,7 +1856,13 @@
             "thumb": "img/eedb76b959b43cbb-480.webp",
             "full": "img/eedb76b959b43cbb-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/0954861da17fbe9d-hand.webp",
+              "full": "img/0954861da17fbe9d-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1282,7 +1876,13 @@
             "thumb": "img/febe52546989191d-480.webp",
             "full": "img/febe52546989191d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c6ac91e1eb125ee8-hand.webp",
+              "full": "img/c6ac91e1eb125ee8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1291,7 +1891,13 @@
               "thumb": "img/7360016df2a56ee7-480.webp",
               "full": "img/7360016df2a56ee7-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d46aeb51814ff51b-hand.webp",
+                "full": "img/d46aeb51814ff51b-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1305,7 +1911,13 @@
             "thumb": "img/38d740ed59ded320-480.webp",
             "full": "img/38d740ed59ded320-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/b50d87938223db33-hand.webp",
+              "full": "img/b50d87938223db33-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1314,7 +1926,13 @@
               "thumb": "img/9cc16c19ee31bfc5-480.webp",
               "full": "img/9cc16c19ee31bfc5-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/bca2eb165c7fef8d-hand.webp",
+                "full": "img/bca2eb165c7fef8d-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -1322,7 +1940,13 @@
               "thumb": "img/2f8b84e86a84020c-480.webp",
               "full": "img/2f8b84e86a84020c-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/18eec039986703d9-hand.webp",
+                "full": "img/18eec039986703d9-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1336,7 +1960,13 @@
             "thumb": "img/be1798685ba45b62-480.webp",
             "full": "img/be1798685ba45b62-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/79233ab45356e443-hand.webp",
+              "full": "img/79233ab45356e443-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1345,7 +1975,13 @@
               "thumb": "img/3453685afdd4ff63-480.webp",
               "full": "img/3453685afdd4ff63-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/355a68569e6da9e7-hand.webp",
+                "full": "img/355a68569e6da9e7-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1359,7 +1995,13 @@
             "thumb": "img/cfee27b6df8cfb98-480.webp",
             "full": "img/cfee27b6df8cfb98-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/91a78dfa067cea18-hand.webp",
+              "full": "img/91a78dfa067cea18-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1373,7 +2015,13 @@
             "thumb": "img/8cff78a268164f47-480.webp",
             "full": "img/8cff78a268164f47-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e81ed5c0d4097ce0-hand.webp",
+              "full": "img/e81ed5c0d4097ce0-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1382,7 +2030,13 @@
               "thumb": "img/7d30c41bef6aaff9-480.webp",
               "full": "img/7d30c41bef6aaff9-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/eb1ee56dd652f483-hand.webp",
+                "full": "img/eb1ee56dd652f483-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -1390,7 +2044,13 @@
               "thumb": "img/00c704b8cf9bb492-480.webp",
               "full": "img/00c704b8cf9bb492-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/9a82ab4c44901b82-hand.webp",
+                "full": "img/9a82ab4c44901b82-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1404,7 +2064,13 @@
             "thumb": "img/0faaa2ff857ecedd-480.webp",
             "full": "img/0faaa2ff857ecedd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/243e5ac1ea10a99f-hand.webp",
+              "full": "img/243e5ac1ea10a99f-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1418,7 +2084,13 @@
             "thumb": "img/d6823fc104d16a2f-480.webp",
             "full": "img/d6823fc104d16a2f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/93770dcfad7c04ce-hand.webp",
+              "full": "img/93770dcfad7c04ce-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1432,7 +2104,13 @@
             "thumb": "img/c4f519da6588c48f-480.webp",
             "full": "img/c4f519da6588c48f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5ad9ac1c52c082b7-hand.webp",
+              "full": "img/5ad9ac1c52c082b7-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1446,7 +2124,13 @@
             "thumb": "img/ffde0e6f82acf3bf-480.webp",
             "full": "img/ffde0e6f82acf3bf-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c36d2da26e800533-hand.webp",
+              "full": "img/c36d2da26e800533-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1460,7 +2144,13 @@
             "thumb": "img/5c4530d1785e1332-480.webp",
             "full": "img/5c4530d1785e1332-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/038db14143a04c89-hand.webp",
+              "full": "img/038db14143a04c89-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1474,7 +2164,13 @@
             "thumb": "img/1530a9977cb6d78e-480.webp",
             "full": "img/1530a9977cb6d78e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/95ba86cf670310f2-hand.webp",
+              "full": "img/95ba86cf670310f2-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1488,7 +2184,13 @@
             "thumb": "img/21941d8777422715-480.webp",
             "full": "img/21941d8777422715-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/0e64b825372fd5be-hand.webp",
+              "full": "img/0e64b825372fd5be-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1497,7 +2199,13 @@
               "thumb": "img/6d7cafab4e28629f-480.webp",
               "full": "img/6d7cafab4e28629f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/95db8408be955085-hand.webp",
+                "full": "img/95db8408be955085-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1511,7 +2219,13 @@
             "thumb": "img/b0a506f59505e2b2-480.webp",
             "full": "img/b0a506f59505e2b2-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/cf62eee1e11afeab-hand.webp",
+              "full": "img/cf62eee1e11afeab-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1525,7 +2239,13 @@
             "thumb": "img/61f3e169768eda9a-480.webp",
             "full": "img/61f3e169768eda9a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/78929a8c998cf876-hand.webp",
+              "full": "img/78929a8c998cf876-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1534,7 +2254,13 @@
               "thumb": "img/71400ae40a3cd0c2-480.webp",
               "full": "img/71400ae40a3cd0c2-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/14ebe57fb00bab0c-hand.webp",
+                "full": "img/14ebe57fb00bab0c-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1548,7 +2274,13 @@
             "thumb": "img/d35ae52d87e081ef-480.webp",
             "full": "img/d35ae52d87e081ef-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7b1543874cda3241-hand.webp",
+              "full": "img/7b1543874cda3241-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1562,7 +2294,13 @@
             "thumb": "img/247de5d17e1cc764-480.webp",
             "full": "img/247de5d17e1cc764-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/dfd2395bad2a2e62-hand.webp",
+              "full": "img/dfd2395bad2a2e62-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -1571,7 +2309,13 @@
               "thumb": "img/eab22d804de0a6ae-480.webp",
               "full": "img/eab22d804de0a6ae-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/b537083d050d4191-hand.webp",
+                "full": "img/b537083d050d4191-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -1585,7 +2329,13 @@
             "thumb": "img/b3316be500e1cca7-480.webp",
             "full": "img/b3316be500e1cca7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/bd2442f7605ec8ed-hand.webp",
+              "full": "img/bd2442f7605ec8ed-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1599,7 +2349,13 @@
             "thumb": "img/ffa44437e938297e-480.webp",
             "full": "img/ffa44437e938297e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7345b06ca795abf5-hand.webp",
+              "full": "img/7345b06ca795abf5-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1613,7 +2369,13 @@
             "thumb": "img/ae0778ca40e4204f-480.webp",
             "full": "img/ae0778ca40e4204f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9c8839838461d9bf-hand.webp",
+              "full": "img/9c8839838461d9bf-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -1627,7 +2389,13 @@
             "thumb": "img/ded1aecf29cc77ba-480.webp",
             "full": "img/ded1aecf29cc77ba-1000.webp",
             "w": 606,
-            "h": 852
+            "h": 852,
+            "card": {
+              "thumb": "img/74e9c7e3d05618cb-hand.webp",
+              "full": "img/74e9c7e3d05618cb-inspect.webp",
+              "w": 660,
+              "h": 477
+            }
           },
           "art": [
             {
@@ -1636,7 +2404,13 @@
               "thumb": "img/48fbb6f46f50f406-480.webp",
               "full": "img/48fbb6f46f50f406-1000.webp",
               "w": 606,
-              "h": 852
+              "h": 852,
+              "card": {
+                "thumb": "img/5bad811a3416293d-hand.webp",
+                "full": "img/5bad811a3416293d-inspect.webp",
+                "w": 660,
+                "h": 477
+              }
             }
           ]
         },
@@ -1650,7 +2424,13 @@
             "thumb": "img/bed2362841f8d822-480.webp",
             "full": "img/bed2362841f8d822-1000.webp",
             "w": 606,
-            "h": 852
+            "h": 852,
+            "card": {
+              "thumb": "img/711f2a8e81e864a7-hand.webp",
+              "full": "img/711f2a8e81e864a7-inspect.webp",
+              "w": 660,
+              "h": 472
+            }
           },
           "art": []
         }
@@ -1687,7 +2467,13 @@
             "thumb": "img/133eaf3226c015ee-480.webp",
             "full": "img/133eaf3226c015ee-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/05a213382cfc02ad-hand.webp",
+              "full": "img/05a213382cfc02ad-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1696,7 +2482,13 @@
               "thumb": "img/65b6bada6b506c34-480.webp",
               "full": "img/65b6bada6b506c34-1000.webp",
               "w": 1000,
-              "h": 722
+              "h": 722,
+              "card": {
+                "thumb": "img/eaa9dccd0c251dd1-hand.webp",
+                "full": "img/eaa9dccd0c251dd1-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1710,7 +2502,13 @@
             "thumb": "img/92723ac1369e6358-480.webp",
             "full": "img/92723ac1369e6358-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1cee245e30fa0386-hand.webp",
+              "full": "img/1cee245e30fa0386-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1724,7 +2522,13 @@
             "thumb": "img/b9b2910509364be7-480.webp",
             "full": "img/b9b2910509364be7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/aa0478e5b77a5b4b-hand.webp",
+              "full": "img/aa0478e5b77a5b4b-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1733,7 +2537,13 @@
               "thumb": "img/c8f066aa88032475-480.webp",
               "full": "img/c8f066aa88032475-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/9fa60b1e9903a19c-hand.webp",
+                "full": "img/9fa60b1e9903a19c-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1747,7 +2557,13 @@
             "thumb": "img/7ee1200f89e99bfa-480.webp",
             "full": "img/7ee1200f89e99bfa-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5039503a6c045166-hand.webp",
+              "full": "img/5039503a6c045166-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1756,7 +2572,13 @@
               "thumb": "img/a10a4672dee877e0-480.webp",
               "full": "img/a10a4672dee877e0-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/ef86219fa68c5719-hand.webp",
+                "full": "img/ef86219fa68c5719-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1770,7 +2592,13 @@
             "thumb": "img/dbafca280fbaa954-480.webp",
             "full": "img/dbafca280fbaa954-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5ac3b81a6530cb92-hand.webp",
+              "full": "img/5ac3b81a6530cb92-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1779,7 +2607,13 @@
               "thumb": "img/3bd910a14f2c4560-480.webp",
               "full": "img/3bd910a14f2c4560-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a8d30bd5c631f94a-hand.webp",
+                "full": "img/a8d30bd5c631f94a-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1793,7 +2627,13 @@
             "thumb": "img/6985779461db0b5b-480.webp",
             "full": "img/6985779461db0b5b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/572bef765626cff9-hand.webp",
+              "full": "img/572bef765626cff9-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1807,7 +2647,13 @@
             "thumb": "img/9b7f3d86decbe6da-480.webp",
             "full": "img/9b7f3d86decbe6da-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7da8a73d8bd9f554-hand.webp",
+              "full": "img/7da8a73d8bd9f554-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1816,7 +2662,13 @@
               "thumb": "img/dc9aaaba259fc231-480.webp",
               "full": "img/dc9aaaba259fc231-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/55c5963bb551870e-hand.webp",
+                "full": "img/55c5963bb551870e-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1830,7 +2682,13 @@
             "thumb": "img/669e0ce9ed93db42-480.webp",
             "full": "img/669e0ce9ed93db42-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/440b415706184742-hand.webp",
+              "full": "img/440b415706184742-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1844,7 +2702,13 @@
             "thumb": "img/5be0b036aa9cf062-480.webp",
             "full": "img/5be0b036aa9cf062-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8f8e5ff212cca151-hand.webp",
+              "full": "img/8f8e5ff212cca151-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1858,7 +2722,13 @@
             "thumb": "img/3c585c67ae7e12b4-480.webp",
             "full": "img/3c585c67ae7e12b4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/f24340874c06af8e-hand.webp",
+              "full": "img/f24340874c06af8e-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1872,7 +2742,13 @@
             "thumb": "img/fb6e7bc8d0f73a15-480.webp",
             "full": "img/fb6e7bc8d0f73a15-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3730384a5258da92-hand.webp",
+              "full": "img/3730384a5258da92-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1881,7 +2757,13 @@
               "thumb": "img/4a017894653a0bed-480.webp",
               "full": "img/4a017894653a0bed-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d378067d317cd3c7-hand.webp",
+                "full": "img/d378067d317cd3c7-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1895,7 +2777,13 @@
             "thumb": "img/c6487d4b9f07258b-480.webp",
             "full": "img/c6487d4b9f07258b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/728888caaaf876f8-hand.webp",
+              "full": "img/728888caaaf876f8-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1909,7 +2797,13 @@
             "thumb": "img/4f50132a5dd54ea1-480.webp",
             "full": "img/4f50132a5dd54ea1-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5ad43eec49e27326-hand.webp",
+              "full": "img/5ad43eec49e27326-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1923,7 +2817,13 @@
             "thumb": "img/cee45372621d1c0b-480.webp",
             "full": "img/cee45372621d1c0b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ac53e370d61bf640-hand.webp",
+              "full": "img/ac53e370d61bf640-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1932,7 +2832,13 @@
               "thumb": "img/c7e55ecc4cdc5f1c-480.webp",
               "full": "img/c7e55ecc4cdc5f1c-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/ba8e3e45c63ec3d7-hand.webp",
+                "full": "img/ba8e3e45c63ec3d7-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1946,7 +2852,13 @@
             "thumb": "img/66042c7eec92ceab-480.webp",
             "full": "img/66042c7eec92ceab-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d90e48b495cfe889-hand.webp",
+              "full": "img/d90e48b495cfe889-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1960,7 +2872,13 @@
             "thumb": "img/d54d0560e9cdf911-480.webp",
             "full": "img/d54d0560e9cdf911-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/74cc40826b930187-hand.webp",
+              "full": "img/74cc40826b930187-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -1969,7 +2887,13 @@
               "thumb": "img/a140c89399126584-480.webp",
               "full": "img/a140c89399126584-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/bb961580d1552a5c-hand.webp",
+                "full": "img/bb961580d1552a5c-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -1983,7 +2907,13 @@
             "thumb": "img/892d465ac5d43c44-480.webp",
             "full": "img/892d465ac5d43c44-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/b55d8579fa6ff1d8-hand.webp",
+              "full": "img/b55d8579fa6ff1d8-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -1997,7 +2927,13 @@
             "thumb": "img/6aaf5dc194b39d94-480.webp",
             "full": "img/6aaf5dc194b39d94-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8f5979421192f176-hand.webp",
+              "full": "img/8f5979421192f176-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2011,7 +2947,13 @@
             "thumb": "img/acb40d6756d1f1e9-480.webp",
             "full": "img/acb40d6756d1f1e9-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4f37e0c78804db8e-hand.webp",
+              "full": "img/4f37e0c78804db8e-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2020,7 +2962,13 @@
               "thumb": "img/07f3781a7209d36f-480.webp",
               "full": "img/07f3781a7209d36f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a5e8a7615f8c6d79-hand.webp",
+                "full": "img/a5e8a7615f8c6d79-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2034,7 +2982,13 @@
             "thumb": "img/65efe6b67937450a-480.webp",
             "full": "img/65efe6b67937450a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ab751cc357b78209-hand.webp",
+              "full": "img/ab751cc357b78209-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2043,7 +2997,13 @@
               "thumb": "img/421338109b9c034d-480.webp",
               "full": "img/421338109b9c034d-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/ee34cb7078ecc66a-hand.webp",
+                "full": "img/ee34cb7078ecc66a-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2057,7 +3017,13 @@
             "thumb": "img/2512990c0ccca5c6-480.webp",
             "full": "img/2512990c0ccca5c6-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/71aae1820f87573c-hand.webp",
+              "full": "img/71aae1820f87573c-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2066,7 +3032,13 @@
               "thumb": "img/214f469e84e21390-480.webp",
               "full": "img/214f469e84e21390-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/fc002a2c4b10b8ec-hand.webp",
+                "full": "img/fc002a2c4b10b8ec-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2080,7 +3052,13 @@
             "thumb": "img/1d2b8b2a7e4d6913-480.webp",
             "full": "img/1d2b8b2a7e4d6913-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/04d21cb38cbb1036-hand.webp",
+              "full": "img/04d21cb38cbb1036-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2094,7 +3072,13 @@
             "thumb": "img/71131ad08a9d50d0-480.webp",
             "full": "img/71131ad08a9d50d0-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8c6c383b1ffe0be5-hand.webp",
+              "full": "img/8c6c383b1ffe0be5-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2108,7 +3092,13 @@
             "thumb": "img/6b3757854faca684-480.webp",
             "full": "img/6b3757854faca684-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4f6fa04d51886b0d-hand.webp",
+              "full": "img/4f6fa04d51886b0d-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2122,7 +3112,13 @@
             "thumb": "img/aad6f3e204027401-480.webp",
             "full": "img/aad6f3e204027401-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9bda15428b2ac5a5-hand.webp",
+              "full": "img/9bda15428b2ac5a5-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2131,7 +3127,13 @@
               "thumb": "img/16908dbd3208c5b1-480.webp",
               "full": "img/16908dbd3208c5b1-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/1d374cc12506cdca-hand.webp",
+                "full": "img/1d374cc12506cdca-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2145,7 +3147,13 @@
             "thumb": "img/4636f03766270f8f-480.webp",
             "full": "img/4636f03766270f8f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3ca984d0a1fd0df7-hand.webp",
+              "full": "img/3ca984d0a1fd0df7-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2159,7 +3167,13 @@
             "thumb": "img/9c61e94450078247-480.webp",
             "full": "img/9c61e94450078247-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ce2d52f84bbb5099-hand.webp",
+              "full": "img/ce2d52f84bbb5099-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2173,7 +3187,13 @@
             "thumb": "img/66fbf8bfe31b88c9-480.webp",
             "full": "img/66fbf8bfe31b88c9-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6b7e6637cdbeb93f-hand.webp",
+              "full": "img/6b7e6637cdbeb93f-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2187,7 +3207,13 @@
             "thumb": "img/64c36b95333d513d-480.webp",
             "full": "img/64c36b95333d513d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e7f421f6208ef516-hand.webp",
+              "full": "img/e7f421f6208ef516-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2196,7 +3222,13 @@
               "thumb": "img/2573f81e4bc7f5b2-480.webp",
               "full": "img/2573f81e4bc7f5b2-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/195c9bdc96bd1058-hand.webp",
+                "full": "img/195c9bdc96bd1058-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2210,7 +3242,13 @@
             "thumb": "img/59e024572dc9e710-480.webp",
             "full": "img/59e024572dc9e710-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/249579222514e092-hand.webp",
+              "full": "img/249579222514e092-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2219,7 +3257,13 @@
               "thumb": "img/0c91f490ec7f82cb-480.webp",
               "full": "img/0c91f490ec7f82cb-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/f56a5e12ac84f072-hand.webp",
+                "full": "img/f56a5e12ac84f072-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2233,7 +3277,13 @@
             "thumb": "img/1c379dd33315498e-480.webp",
             "full": "img/1c379dd33315498e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8efbc8189db4cd02-hand.webp",
+              "full": "img/8efbc8189db4cd02-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2247,7 +3297,13 @@
             "thumb": "img/989b0f403c6a1e92-480.webp",
             "full": "img/989b0f403c6a1e92-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/752256682a96cde1-hand.webp",
+              "full": "img/752256682a96cde1-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2261,7 +3317,13 @@
             "thumb": "img/9c301592815c2045-480.webp",
             "full": "img/9c301592815c2045-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/45677381365ad8c5-hand.webp",
+              "full": "img/45677381365ad8c5-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2275,7 +3337,13 @@
             "thumb": "img/8a685152ab2faead-480.webp",
             "full": "img/8a685152ab2faead-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a529fc0a99e9356d-hand.webp",
+              "full": "img/a529fc0a99e9356d-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2289,7 +3357,13 @@
             "thumb": "img/719cc8be96b5a95f-480.webp",
             "full": "img/719cc8be96b5a95f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/82d1bdef04695127-hand.webp",
+              "full": "img/82d1bdef04695127-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2298,7 +3372,13 @@
               "thumb": "img/5e8e1843b66703c6-480.webp",
               "full": "img/5e8e1843b66703c6-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/320c0346c2bb00bc-hand.webp",
+                "full": "img/320c0346c2bb00bc-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2312,7 +3392,13 @@
             "thumb": "img/cc4d0b33fe962145-480.webp",
             "full": "img/cc4d0b33fe962145-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/97c80877603a4821-hand.webp",
+              "full": "img/97c80877603a4821-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2326,7 +3412,13 @@
             "thumb": "img/add911b3bc15295e-480.webp",
             "full": "img/add911b3bc15295e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/53fe5becaeab470d-hand.webp",
+              "full": "img/53fe5becaeab470d-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2340,7 +3432,13 @@
             "thumb": "img/bfb68efa2824f213-480.webp",
             "full": "img/bfb68efa2824f213-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7ebb14279811fbf6-hand.webp",
+              "full": "img/7ebb14279811fbf6-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2354,7 +3452,13 @@
             "thumb": "img/a0b9b7ae7066ad7a-480.webp",
             "full": "img/a0b9b7ae7066ad7a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4212ee935e79e8a8-hand.webp",
+              "full": "img/4212ee935e79e8a8-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2363,7 +3467,13 @@
               "thumb": "img/6c5c2d966a765740-480.webp",
               "full": "img/6c5c2d966a765740-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/f9f193169a85bd6d-hand.webp",
+                "full": "img/f9f193169a85bd6d-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2377,7 +3487,13 @@
             "thumb": "img/31d7e6d7901c8041-480.webp",
             "full": "img/31d7e6d7901c8041-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/25b80ef341fc8d56-hand.webp",
+              "full": "img/25b80ef341fc8d56-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2391,7 +3507,13 @@
             "thumb": "img/ccfc063dbe656d0a-480.webp",
             "full": "img/ccfc063dbe656d0a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4fd68a1916819db5-hand.webp",
+              "full": "img/4fd68a1916819db5-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2405,7 +3527,13 @@
             "thumb": "img/32b1ff74bf29680b-480.webp",
             "full": "img/32b1ff74bf29680b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8bdb3f4a40564e49-hand.webp",
+              "full": "img/8bdb3f4a40564e49-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2419,7 +3547,13 @@
             "thumb": "img/36c277dfe74c5a72-480.webp",
             "full": "img/36c277dfe74c5a72-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/f3386941ccc70eb0-hand.webp",
+              "full": "img/f3386941ccc70eb0-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2428,7 +3562,13 @@
               "thumb": "img/f6ed28b29dcabe56-480.webp",
               "full": "img/f6ed28b29dcabe56-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/8494c96c643c5196-hand.webp",
+                "full": "img/8494c96c643c5196-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2442,7 +3582,13 @@
             "thumb": "img/921b215fbf560aea-480.webp",
             "full": "img/921b215fbf560aea-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/12180b3989e6c506-hand.webp",
+              "full": "img/12180b3989e6c506-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2456,7 +3602,13 @@
             "thumb": "img/9adf77dc34321437-480.webp",
             "full": "img/9adf77dc34321437-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7b97e9aac09bbc4c-hand.webp",
+              "full": "img/7b97e9aac09bbc4c-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2470,7 +3622,13 @@
             "thumb": "img/ca8e0e0aa6733e61-480.webp",
             "full": "img/ca8e0e0aa6733e61-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7bc9eb777c09a709-hand.webp",
+              "full": "img/7bc9eb777c09a709-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2479,7 +3637,13 @@
               "thumb": "img/8beaf0a03d83c783-480.webp",
               "full": "img/8beaf0a03d83c783-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/4877a382f0738aea-hand.webp",
+                "full": "img/4877a382f0738aea-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2493,7 +3657,13 @@
             "thumb": "img/6db840668732c5cd-480.webp",
             "full": "img/6db840668732c5cd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3e5fa7abd52ae073-hand.webp",
+              "full": "img/3e5fa7abd52ae073-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2502,7 +3672,13 @@
               "thumb": "img/04479eecb92013c5-480.webp",
               "full": "img/04479eecb92013c5-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/52adf1161c462d8f-hand.webp",
+                "full": "img/52adf1161c462d8f-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2516,7 +3692,13 @@
             "thumb": "img/da17e57816be7e7f-480.webp",
             "full": "img/da17e57816be7e7f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/08ce2acce2dae43b-hand.webp",
+              "full": "img/08ce2acce2dae43b-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2530,7 +3712,13 @@
             "thumb": "img/ca88c6070c2c73f1-480.webp",
             "full": "img/ca88c6070c2c73f1-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/119a74ef63378b53-hand.webp",
+              "full": "img/119a74ef63378b53-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2539,7 +3727,13 @@
               "thumb": "img/40e2c5d888cbf198-480.webp",
               "full": "img/40e2c5d888cbf198-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/51e767e53f6cd2d3-hand.webp",
+                "full": "img/51e767e53f6cd2d3-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2553,7 +3747,13 @@
             "thumb": "img/1b0c491b1cf7bb31-480.webp",
             "full": "img/1b0c491b1cf7bb31-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/482f576bbcf9c581-hand.webp",
+              "full": "img/482f576bbcf9c581-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2562,7 +3762,13 @@
               "thumb": "img/b8f6157339c253e2-480.webp",
               "full": "img/b8f6157339c253e2-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/01ca8af1014d0316-hand.webp",
+                "full": "img/01ca8af1014d0316-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2576,7 +3782,13 @@
             "thumb": "img/ebc5e2196a9a1997-480.webp",
             "full": "img/ebc5e2196a9a1997-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/36c45c959d1bb4d0-hand.webp",
+              "full": "img/36c45c959d1bb4d0-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2590,7 +3802,13 @@
             "thumb": "img/26c054c465572b2e-480.webp",
             "full": "img/26c054c465572b2e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/bdaceb828e818685-hand.webp",
+              "full": "img/bdaceb828e818685-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2599,7 +3817,13 @@
               "thumb": "img/be076deaf805adf7-480.webp",
               "full": "img/be076deaf805adf7-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/31369d63b4bb370a-hand.webp",
+                "full": "img/31369d63b4bb370a-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2613,7 +3837,13 @@
             "thumb": "img/a8c7045d74d55e07-480.webp",
             "full": "img/a8c7045d74d55e07-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8e21ce838f447517-hand.webp",
+              "full": "img/8e21ce838f447517-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2622,7 +3852,13 @@
               "thumb": "img/b694c205f2893442-480.webp",
               "full": "img/b694c205f2893442-1000.webp",
               "w": 1000,
-              "h": 800
+              "h": 800,
+              "card": {
+                "thumb": "img/c89e265fbe8a859f-hand.webp",
+                "full": "img/c89e265fbe8a859f-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             },
             {
               "kind": "variant",
@@ -2630,7 +3866,13 @@
               "thumb": "img/37a45c5b39d5f33c-480.webp",
               "full": "img/37a45c5b39d5f33c-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/99768bc9edd2822a-hand.webp",
+                "full": "img/99768bc9edd2822a-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2644,7 +3886,13 @@
             "thumb": "img/93b4c7d5a89ebc8b-480.webp",
             "full": "img/93b4c7d5a89ebc8b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1f1a59a706020b49-hand.webp",
+              "full": "img/1f1a59a706020b49-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2658,7 +3906,13 @@
             "thumb": "img/279c505c4a288000-480.webp",
             "full": "img/279c505c4a288000-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9cd5aa80607abf3c-hand.webp",
+              "full": "img/9cd5aa80607abf3c-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2672,7 +3926,13 @@
             "thumb": "img/7036e74a9e7c11e4-480.webp",
             "full": "img/7036e74a9e7c11e4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fc311ab0d7bf274e-hand.webp",
+              "full": "img/fc311ab0d7bf274e-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2686,7 +3946,13 @@
             "thumb": "img/3009861f2220f1a4-480.webp",
             "full": "img/3009861f2220f1a4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6442be0513a8084c-hand.webp",
+              "full": "img/6442be0513a8084c-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2695,7 +3961,13 @@
               "thumb": "img/890d25bababee560-480.webp",
               "full": "img/890d25bababee560-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d584860127204ec3-hand.webp",
+                "full": "img/d584860127204ec3-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2709,7 +3981,13 @@
             "thumb": "img/c4ecfb4fecdde5b1-480.webp",
             "full": "img/c4ecfb4fecdde5b1-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6b29d7b929109d20-hand.webp",
+              "full": "img/6b29d7b929109d20-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2718,7 +3996,13 @@
               "thumb": "img/2f61712c912bf252-480.webp",
               "full": "img/2f61712c912bf252-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6e49026aad922f49-hand.webp",
+                "full": "img/6e49026aad922f49-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2732,7 +4016,13 @@
             "thumb": "img/8a22b0b28ec744ee-480.webp",
             "full": "img/8a22b0b28ec744ee-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/90b0363ab0c535ce-hand.webp",
+              "full": "img/90b0363ab0c535ce-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2746,7 +4036,13 @@
             "thumb": "img/c22398908a776963-480.webp",
             "full": "img/c22398908a776963-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ee3a9c776b3054c8-hand.webp",
+              "full": "img/ee3a9c776b3054c8-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2755,7 +4051,13 @@
               "thumb": "img/0a8240da23f4be1b-480.webp",
               "full": "img/0a8240da23f4be1b-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/b0fea9d4787e2b0c-hand.webp",
+                "full": "img/b0fea9d4787e2b0c-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2769,7 +4071,13 @@
             "thumb": "img/498db9d12b55b018-480.webp",
             "full": "img/498db9d12b55b018-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/569f17b54d38845c-hand.webp",
+              "full": "img/569f17b54d38845c-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2778,7 +4086,13 @@
               "thumb": "img/fc5df5e0324cb2b0-480.webp",
               "full": "img/fc5df5e0324cb2b0-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/bdc2f29477fe1e40-hand.webp",
+                "full": "img/bdc2f29477fe1e40-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2792,7 +4106,13 @@
             "thumb": "img/aad1ba444ad2ed1b-480.webp",
             "full": "img/aad1ba444ad2ed1b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/80bd6f243f65da72-hand.webp",
+              "full": "img/80bd6f243f65da72-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2801,7 +4121,13 @@
               "thumb": "img/2c860cbfa941fea5-480.webp",
               "full": "img/2c860cbfa941fea5-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6f937fdde007a2e0-hand.webp",
+                "full": "img/6f937fdde007a2e0-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2815,7 +4141,13 @@
             "thumb": "img/a19b52398424a8b5-480.webp",
             "full": "img/a19b52398424a8b5-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/da0265cff8c9e0d4-hand.webp",
+              "full": "img/da0265cff8c9e0d4-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2829,7 +4161,13 @@
             "thumb": "img/7f4e545483b08263-480.webp",
             "full": "img/7f4e545483b08263-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6ba826b8e52a3fa3-hand.webp",
+              "full": "img/6ba826b8e52a3fa3-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2838,7 +4176,13 @@
               "thumb": "img/95be499121bc4461-480.webp",
               "full": "img/95be499121bc4461-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/4ff328c3b0619976-hand.webp",
+                "full": "img/4ff328c3b0619976-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2852,7 +4196,13 @@
             "thumb": "img/1301045e84e6c304-480.webp",
             "full": "img/1301045e84e6c304-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e99a16e2ddd8f2a7-hand.webp",
+              "full": "img/e99a16e2ddd8f2a7-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2866,7 +4216,13 @@
             "thumb": "img/27b608dd99c31aa7-480.webp",
             "full": "img/27b608dd99c31aa7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/f4e627d9f3e30d58-hand.webp",
+              "full": "img/f4e627d9f3e30d58-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2875,7 +4231,13 @@
               "thumb": "img/d99436ffd91f689e-480.webp",
               "full": "img/d99436ffd91f689e-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/641ea772e38ffdbf-hand.webp",
+                "full": "img/641ea772e38ffdbf-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2889,7 +4251,13 @@
             "thumb": "img/d6212fe1bb3befcc-480.webp",
             "full": "img/d6212fe1bb3befcc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d98a16c608e235ab-hand.webp",
+              "full": "img/d98a16c608e235ab-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2903,7 +4271,13 @@
             "thumb": "img/d8a23fd3a446185e-480.webp",
             "full": "img/d8a23fd3a446185e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1776ab05839f156e-hand.webp",
+              "full": "img/1776ab05839f156e-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2917,7 +4291,13 @@
             "thumb": "img/e61c4fb3b3f55de1-480.webp",
             "full": "img/e61c4fb3b3f55de1-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/cba1fca26ca02436-hand.webp",
+              "full": "img/cba1fca26ca02436-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2931,7 +4311,13 @@
             "thumb": "img/82f42a7fca1e24ca-480.webp",
             "full": "img/82f42a7fca1e24ca-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2b44eff5c2e4e175-hand.webp",
+              "full": "img/2b44eff5c2e4e175-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2940,7 +4326,13 @@
               "thumb": "img/c7ef9022e8f13eff-480.webp",
               "full": "img/c7ef9022e8f13eff-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a4f85544a6976ba4-hand.webp",
+                "full": "img/a4f85544a6976ba4-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2954,7 +4346,13 @@
             "thumb": "img/5a857a4e81e09529-480.webp",
             "full": "img/5a857a4e81e09529-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/013cca313e806242-hand.webp",
+              "full": "img/013cca313e806242-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -2968,7 +4366,13 @@
             "thumb": "img/04a06dcb87c1650e-480.webp",
             "full": "img/04a06dcb87c1650e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/be29695b765efc0d-hand.webp",
+              "full": "img/be29695b765efc0d-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -2977,7 +4381,13 @@
               "thumb": "img/9d603d46ceaacf90-480.webp",
               "full": "img/9d603d46ceaacf90-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a5a449da4d0597f7-hand.webp",
+                "full": "img/a5a449da4d0597f7-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -2991,7 +4401,13 @@
             "thumb": "img/cd6f11d034d36562-480.webp",
             "full": "img/cd6f11d034d36562-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c9fb267930e3fb38-hand.webp",
+              "full": "img/c9fb267930e3fb38-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -3000,7 +4416,13 @@
               "thumb": "img/b2902ca8d999d894-480.webp",
               "full": "img/b2902ca8d999d894-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/3bad6e4caba2d5c2-hand.webp",
+                "full": "img/3bad6e4caba2d5c2-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -3014,7 +4436,13 @@
             "thumb": "img/5201675a9f48e1f7-480.webp",
             "full": "img/5201675a9f48e1f7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c68078d2cc39c1c1-hand.webp",
+              "full": "img/c68078d2cc39c1c1-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3028,7 +4456,13 @@
             "thumb": "img/d188d850d4208931-480.webp",
             "full": "img/d188d850d4208931-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/0d2cf88038a629af-hand.webp",
+              "full": "img/0d2cf88038a629af-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -3037,7 +4471,13 @@
               "thumb": "img/7bf5a8768e029a5c-480.webp",
               "full": "img/7bf5a8768e029a5c-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/40284d0f49f87891-hand.webp",
+                "full": "img/40284d0f49f87891-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -3051,7 +4491,13 @@
             "thumb": "img/16c1b2047599f957-480.webp",
             "full": "img/16c1b2047599f957-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5957ae0368307c80-hand.webp",
+              "full": "img/5957ae0368307c80-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3065,7 +4511,13 @@
             "thumb": "img/c864614ab5361a1b-480.webp",
             "full": "img/c864614ab5361a1b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7c18855a5f7e88b8-hand.webp",
+              "full": "img/7c18855a5f7e88b8-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3079,7 +4531,13 @@
             "thumb": "img/bcf14bcfdcc82e43-480.webp",
             "full": "img/bcf14bcfdcc82e43-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a1aae486d826ae80-hand.webp",
+              "full": "img/a1aae486d826ae80-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3093,7 +4551,13 @@
             "thumb": "img/5a72237c66dde107-480.webp",
             "full": "img/5a72237c66dde107-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/870a35b0754ba2f2-hand.webp",
+              "full": "img/870a35b0754ba2f2-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -3102,7 +4566,13 @@
               "thumb": "img/355c69205d9a66dd-480.webp",
               "full": "img/355c69205d9a66dd-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/cf07de1352ca4334-hand.webp",
+                "full": "img/cf07de1352ca4334-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -3116,7 +4586,13 @@
             "thumb": "img/e59498e624a82580-480.webp",
             "full": "img/e59498e624a82580-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4be6e80b3c7072b3-hand.webp",
+              "full": "img/4be6e80b3c7072b3-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3130,7 +4606,13 @@
             "thumb": "img/55a3cb1a48257cf0-480.webp",
             "full": "img/55a3cb1a48257cf0-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/39edbff3806ff3b2-hand.webp",
+              "full": "img/39edbff3806ff3b2-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3144,7 +4626,13 @@
             "thumb": "img/47b96b0ef5e3a8bf-480.webp",
             "full": "img/47b96b0ef5e3a8bf-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5ca2f1a9852d6966-hand.webp",
+              "full": "img/5ca2f1a9852d6966-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3158,7 +4646,13 @@
             "thumb": "img/957f5c302f6b4182-480.webp",
             "full": "img/957f5c302f6b4182-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2b88c189910f6a91-hand.webp",
+              "full": "img/2b88c189910f6a91-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3172,7 +4666,13 @@
             "thumb": "img/7dca9f71a5f7b355-480.webp",
             "full": "img/7dca9f71a5f7b355-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2e9509c519267274-hand.webp",
+              "full": "img/2e9509c519267274-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3186,7 +4686,13 @@
             "thumb": "img/7bb75e600db0b11e-480.webp",
             "full": "img/7bb75e600db0b11e-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/9acf4c0bbc42747a-hand.webp",
+              "full": "img/9acf4c0bbc42747a-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -3195,7 +4701,13 @@
               "thumb": "img/672981d2f6a6a491-480.webp",
               "full": "img/672981d2f6a6a491-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/154bd7c55314315f-hand.webp",
+                "full": "img/154bd7c55314315f-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -3209,7 +4721,13 @@
             "thumb": "img/e39be90a0fc5dc53-480.webp",
             "full": "img/e39be90a0fc5dc53-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fcfd7ba8b9f87610-hand.webp",
+              "full": "img/fcfd7ba8b9f87610-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -3218,7 +4736,13 @@
               "thumb": "img/af5c675c3138e9b9-480.webp",
               "full": "img/af5c675c3138e9b9-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/89561f4b7956ad58-hand.webp",
+                "full": "img/89561f4b7956ad58-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -3232,7 +4756,13 @@
             "thumb": "img/c8eb217018f7c609-480.webp",
             "full": "img/c8eb217018f7c609-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/58522f6e55fb2daf-hand.webp",
+              "full": "img/58522f6e55fb2daf-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3246,7 +4776,13 @@
             "thumb": "img/d5f1b8b55624833b-480.webp",
             "full": "img/d5f1b8b55624833b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/be34426b8c1fb22f-hand.webp",
+              "full": "img/be34426b8c1fb22f-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": []
         },
@@ -3260,7 +4796,13 @@
             "thumb": "img/34fb32a478e82780-480.webp",
             "full": "img/34fb32a478e82780-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4ff0c49518c48c1f-hand.webp",
+              "full": "img/4ff0c49518c48c1f-inspect.webp",
+              "w": 658,
+              "h": 524
+            }
           },
           "art": [
             {
@@ -3269,7 +4811,13 @@
               "thumb": "img/2bf981ff114aae4e-480.webp",
               "full": "img/2bf981ff114aae4e-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/0983c5bc9cf48eea-hand.webp",
+                "full": "img/0983c5bc9cf48eea-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
             }
           ]
         },
@@ -3283,7 +4831,13 @@
             "thumb": "img/499f98e5ece02628-480.webp",
             "full": "img/499f98e5ece02628-1000.webp",
             "w": 606,
-            "h": 852
+            "h": 852,
+            "card": {
+              "thumb": "img/45b960e006b63e5a-hand.webp",
+              "full": "img/45b960e006b63e5a-inspect.webp",
+              "w": 659,
+              "h": 472
+            }
           },
           "art": []
         },
@@ -3297,7 +4851,13 @@
             "thumb": "img/592e5bd4fa1f22fd-480.webp",
             "full": "img/592e5bd4fa1f22fd-1000.webp",
             "w": 606,
-            "h": 852
+            "h": 852,
+            "card": {
+              "thumb": "img/962223f658a90372-hand.webp",
+              "full": "img/962223f658a90372-inspect.webp",
+              "w": 659,
+              "h": 478
+            }
           },
           "art": [
             {
@@ -3306,7 +4866,13 @@
               "thumb": "img/0b2c10acbb6bef95-480.webp",
               "full": "img/0b2c10acbb6bef95-1000.webp",
               "w": 606,
-              "h": 852
+              "h": 852,
+              "card": {
+                "thumb": "img/fff758916ea4a63b-hand.webp",
+                "full": "img/fff758916ea4a63b-inspect.webp",
+                "w": 659,
+                "h": 478
+              }
             }
           ]
         },
@@ -3320,7 +4886,13 @@
             "thumb": "img/936cd87ecf896c65-480.webp",
             "full": "img/936cd87ecf896c65-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5de807431916dd84-hand.webp",
+              "full": "img/5de807431916dd84-inspect.webp",
+              "w": 651,
+              "h": 498
+            }
           },
           "art": [
             {
@@ -3329,7 +4901,13 @@
               "thumb": "img/25c0a01878136e69-480.webp",
               "full": "img/25c0a01878136e69-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6c5e30bfd2879be4-hand.webp",
+                "full": "img/6c5e30bfd2879be4-inspect.webp",
+                "w": 651,
+                "h": 498
+              }
             }
           ]
         }
@@ -3366,7 +4944,13 @@
             "thumb": "img/97b4add75ea85276-480.webp",
             "full": "img/97b4add75ea85276-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c65a471bfbb9f741-hand.webp",
+              "full": "img/c65a471bfbb9f741-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3375,7 +4959,13 @@
               "thumb": "img/2e1df0b1f29f6cd4-480.webp",
               "full": "img/2e1df0b1f29f6cd4-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/a433d7656aee0add-hand.webp",
+                "full": "img/a433d7656aee0add-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3389,7 +4979,13 @@
             "thumb": "img/5c03ee34dba1bf0d-480.webp",
             "full": "img/5c03ee34dba1bf0d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/cf4d15afc2695e63-hand.webp",
+              "full": "img/cf4d15afc2695e63-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3403,7 +4999,13 @@
             "thumb": "img/7f69d535a4bdef4d-480.webp",
             "full": "img/7f69d535a4bdef4d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5c9c44ef45eb2f6f-hand.webp",
+              "full": "img/5c9c44ef45eb2f6f-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3412,7 +5014,13 @@
               "thumb": "img/c63b4ff7f42508e9-480.webp",
               "full": "img/c63b4ff7f42508e9-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d586fb9e1a39d6a1-hand.webp",
+                "full": "img/d586fb9e1a39d6a1-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -3420,7 +5028,13 @@
               "thumb": "img/8b2e958a743f7896-480.webp",
               "full": "img/8b2e958a743f7896-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6ff915f26d4487ed-hand.webp",
+                "full": "img/6ff915f26d4487ed-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3434,7 +5048,13 @@
             "thumb": "img/c6dfff4e9f73be22-480.webp",
             "full": "img/c6dfff4e9f73be22-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5b801b08d2326c49-hand.webp",
+              "full": "img/5b801b08d2326c49-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3443,7 +5063,13 @@
               "thumb": "img/5242e4285c4317ed-480.webp",
               "full": "img/5242e4285c4317ed-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/0937f362477270a9-hand.webp",
+                "full": "img/0937f362477270a9-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -3457,7 +5083,13 @@
             "thumb": "img/ff45d2395c23d5c7-480.webp",
             "full": "img/ff45d2395c23d5c7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/641c5a13aaaf9623-hand.webp",
+              "full": "img/641c5a13aaaf9623-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3466,7 +5098,13 @@
               "thumb": "img/e9cb0454814fc0e3-480.webp",
               "full": "img/e9cb0454814fc0e3-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6275ae25369775f6-hand.webp",
+                "full": "img/6275ae25369775f6-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -3474,7 +5112,13 @@
               "thumb": "img/d3d32fc507cea00f-480.webp",
               "full": "img/d3d32fc507cea00f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/49740903bd95e354-hand.webp",
+                "full": "img/49740903bd95e354-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3488,7 +5132,13 @@
             "thumb": "img/dde2df3fc19489ff-480.webp",
             "full": "img/dde2df3fc19489ff-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3f5342636e246c80-hand.webp",
+              "full": "img/3f5342636e246c80-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3502,7 +5152,13 @@
             "thumb": "img/c2fcd4db2f4fe4c2-480.webp",
             "full": "img/c2fcd4db2f4fe4c2-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/de8eb4b3d9d770b4-hand.webp",
+              "full": "img/de8eb4b3d9d770b4-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3516,7 +5172,13 @@
             "thumb": "img/ae54dd21d3703177-480.webp",
             "full": "img/ae54dd21d3703177-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/74a25bd8807ca1da-hand.webp",
+              "full": "img/74a25bd8807ca1da-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3525,7 +5187,13 @@
               "thumb": "img/6a9e316d722a5fc9-480.webp",
               "full": "img/6a9e316d722a5fc9-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/43bc3ba84240d761-hand.webp",
+                "full": "img/43bc3ba84240d761-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3539,7 +5207,13 @@
             "thumb": "img/834d7e0ae159bc18-480.webp",
             "full": "img/834d7e0ae159bc18-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fc67b99d0af43d28-hand.webp",
+              "full": "img/fc67b99d0af43d28-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3548,7 +5222,13 @@
               "thumb": "img/35836c487eeaa427-480.webp",
               "full": "img/35836c487eeaa427-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/c79a21a097aeac16-hand.webp",
+                "full": "img/c79a21a097aeac16-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3562,7 +5242,13 @@
             "thumb": "img/c090787c938c89cd-480.webp",
             "full": "img/c090787c938c89cd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8e6d36d11e8cf853-hand.webp",
+              "full": "img/8e6d36d11e8cf853-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3576,7 +5262,13 @@
             "thumb": "img/108e3aa2f23f6cbc-480.webp",
             "full": "img/108e3aa2f23f6cbc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5258bbb58e1bc0ee-hand.webp",
+              "full": "img/5258bbb58e1bc0ee-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3585,7 +5277,13 @@
               "thumb": "img/dd1998639ac87c85-480.webp",
               "full": "img/dd1998639ac87c85-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/65625826ac7c02b0-hand.webp",
+                "full": "img/65625826ac7c02b0-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -3593,7 +5291,13 @@
               "thumb": "img/b81f5d9519487074-480.webp",
               "full": "img/b81f5d9519487074-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d37d5c68e48601df-hand.webp",
+                "full": "img/d37d5c68e48601df-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -3607,7 +5311,13 @@
             "thumb": "img/59f7107dac9dd251-480.webp",
             "full": "img/59f7107dac9dd251-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/66a3a9300be598be-hand.webp",
+              "full": "img/66a3a9300be598be-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3616,7 +5326,13 @@
               "thumb": "img/4581bc715e9b92ec-480.webp",
               "full": "img/4581bc715e9b92ec-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/0e5a716789f4ded7-hand.webp",
+                "full": "img/0e5a716789f4ded7-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3630,7 +5346,13 @@
             "thumb": "img/a99fca837ea29b57-480.webp",
             "full": "img/a99fca837ea29b57-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2b0e815446588c59-hand.webp",
+              "full": "img/2b0e815446588c59-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3644,7 +5366,13 @@
             "thumb": "img/9d680b5cea8fb5b3-480.webp",
             "full": "img/9d680b5cea8fb5b3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/370fda262450b5ab-hand.webp",
+              "full": "img/370fda262450b5ab-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3653,7 +5381,13 @@
               "thumb": "img/58bd36e3ea1369ef-480.webp",
               "full": "img/58bd36e3ea1369ef-1000.webp",
               "w": 1000,
-              "h": 780
+              "h": 780,
+              "card": {
+                "thumb": "img/0480779ac8acfde8-hand.webp",
+                "full": "img/0480779ac8acfde8-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -3661,7 +5395,13 @@
               "thumb": "img/66666a0a49cdfba5-480.webp",
               "full": "img/66666a0a49cdfba5-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/a093393217854191-hand.webp",
+                "full": "img/a093393217854191-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3675,7 +5415,13 @@
             "thumb": "img/12b8528f62f6c12f-480.webp",
             "full": "img/12b8528f62f6c12f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e93fc11fc216d5d5-hand.webp",
+              "full": "img/e93fc11fc216d5d5-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3684,7 +5430,13 @@
               "thumb": "img/9aaa36c6f2cfa17e-480.webp",
               "full": "img/9aaa36c6f2cfa17e-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/c286c79cd91e221a-hand.webp",
+                "full": "img/c286c79cd91e221a-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3698,7 +5450,13 @@
             "thumb": "img/37b60f1833ef6920-480.webp",
             "full": "img/37b60f1833ef6920-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2ac061580878de7f-hand.webp",
+              "full": "img/2ac061580878de7f-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3707,7 +5465,13 @@
               "thumb": "img/06d329a1dbc36dbc-480.webp",
               "full": "img/06d329a1dbc36dbc-1000.webp",
               "w": 1000,
-              "h": 824
+              "h": 824,
+              "card": {
+                "thumb": "img/14a40effe2bb58fd-hand.webp",
+                "full": "img/14a40effe2bb58fd-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3721,7 +5485,13 @@
             "thumb": "img/96ad46fafa328a98-480.webp",
             "full": "img/96ad46fafa328a98-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fd4280c8132430c9-hand.webp",
+              "full": "img/fd4280c8132430c9-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3735,7 +5505,13 @@
             "thumb": "img/33e5e4f29a1d09f2-480.webp",
             "full": "img/33e5e4f29a1d09f2-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/140d08b029bfff0b-hand.webp",
+              "full": "img/140d08b029bfff0b-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3749,7 +5525,13 @@
             "thumb": "img/32336523dc4af212-480.webp",
             "full": "img/32336523dc4af212-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/79994caed20f8a06-hand.webp",
+              "full": "img/79994caed20f8a06-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3758,7 +5540,13 @@
               "thumb": "img/fceb3af2c571193a-480.webp",
               "full": "img/fceb3af2c571193a-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/6495a9d2d46d6997-hand.webp",
+                "full": "img/6495a9d2d46d6997-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3772,7 +5560,13 @@
             "thumb": "img/893b36129d71ce8f-480.webp",
             "full": "img/893b36129d71ce8f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/13484d09a6c64c81-hand.webp",
+              "full": "img/13484d09a6c64c81-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3786,7 +5580,13 @@
             "thumb": "img/7a65eac4f2281efb-480.webp",
             "full": "img/7a65eac4f2281efb-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8094b2196a3fd9cb-hand.webp",
+              "full": "img/8094b2196a3fd9cb-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3800,7 +5600,13 @@
             "thumb": "img/840567adb3464987-480.webp",
             "full": "img/840567adb3464987-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/f198516db0760154-hand.webp",
+              "full": "img/f198516db0760154-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3809,7 +5615,13 @@
               "thumb": "img/64c2ee092e1e5d9c-480.webp",
               "full": "img/64c2ee092e1e5d9c-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/3996197a15343bdf-hand.webp",
+                "full": "img/3996197a15343bdf-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3823,7 +5635,13 @@
             "thumb": "img/48ab995effb4519f-480.webp",
             "full": "img/48ab995effb4519f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/b6df95bdde7e0a1a-hand.webp",
+              "full": "img/b6df95bdde7e0a1a-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3832,7 +5650,13 @@
               "thumb": "img/cea7383ef401c11f-480.webp",
               "full": "img/cea7383ef401c11f-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/31f769456a3aa5e4-hand.webp",
+                "full": "img/31f769456a3aa5e4-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3846,7 +5670,13 @@
             "thumb": "img/7aa1b01f70004350-480.webp",
             "full": "img/7aa1b01f70004350-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3a74125bef38f512-hand.webp",
+              "full": "img/3a74125bef38f512-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3860,7 +5690,13 @@
             "thumb": "img/6781fc520aec3592-480.webp",
             "full": "img/6781fc520aec3592-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/78934ea8c805f9f1-hand.webp",
+              "full": "img/78934ea8c805f9f1-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3869,7 +5705,13 @@
               "thumb": "img/1d57aee5dd7f477f-480.webp",
               "full": "img/1d57aee5dd7f477f-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/f72b0d6cb56d8f29-hand.webp",
+                "full": "img/f72b0d6cb56d8f29-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3883,7 +5725,13 @@
             "thumb": "img/ea6a6cc2073ef761-480.webp",
             "full": "img/ea6a6cc2073ef761-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/b37eaf461581c479-hand.webp",
+              "full": "img/b37eaf461581c479-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3892,7 +5740,13 @@
               "thumb": "img/d03fdbbf25c1ed4f-480.webp",
               "full": "img/d03fdbbf25c1ed4f-1000.webp",
               "w": 1000,
-              "h": 824
+              "h": 824,
+              "card": {
+                "thumb": "img/598f3929a30b37d1-hand.webp",
+                "full": "img/598f3929a30b37d1-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3906,7 +5760,13 @@
             "thumb": "img/8989dba846a20511-480.webp",
             "full": "img/8989dba846a20511-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a878de2210673678-hand.webp",
+              "full": "img/a878de2210673678-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3915,7 +5775,13 @@
               "thumb": "img/a1eda4590d9c62d3-480.webp",
               "full": "img/a1eda4590d9c62d3-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6c6dd3ba290795d5-hand.webp",
+                "full": "img/6c6dd3ba290795d5-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3929,7 +5795,13 @@
             "thumb": "img/5d994b5f977b0587-480.webp",
             "full": "img/5d994b5f977b0587-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/359c7371b8ca9a85-hand.webp",
+              "full": "img/359c7371b8ca9a85-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3938,7 +5810,13 @@
               "thumb": "img/175eeebf4a222803-480.webp",
               "full": "img/175eeebf4a222803-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/0112da851756a810-hand.webp",
+                "full": "img/0112da851756a810-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -3946,7 +5824,13 @@
               "thumb": "img/8e8f6c1fdbe989d9-480.webp",
               "full": "img/8e8f6c1fdbe989d9-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/21d27d803b573cd0-hand.webp",
+                "full": "img/21d27d803b573cd0-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3960,7 +5844,13 @@
             "thumb": "img/c5430424ea5b2d65-480.webp",
             "full": "img/c5430424ea5b2d65-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/089023a5b55f1357-hand.webp",
+              "full": "img/089023a5b55f1357-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -3974,7 +5864,13 @@
             "thumb": "img/1b9d6258dcc224f4-480.webp",
             "full": "img/1b9d6258dcc224f4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/99e8a144044560f9-hand.webp",
+              "full": "img/99e8a144044560f9-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -3983,7 +5879,13 @@
               "thumb": "img/cc3c7a7419a55c34-480.webp",
               "full": "img/cc3c7a7419a55c34-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/94c3add379c98cd0-hand.webp",
+                "full": "img/94c3add379c98cd0-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -3997,7 +5899,13 @@
             "thumb": "img/e65a4deb5c1bc4c9-480.webp",
             "full": "img/e65a4deb5c1bc4c9-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c361c7f8d54cc2f4-hand.webp",
+              "full": "img/c361c7f8d54cc2f4-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4011,7 +5919,13 @@
             "thumb": "img/b2adc45a534c13cd-480.webp",
             "full": "img/b2adc45a534c13cd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d4c49c6dd84ab419-hand.webp",
+              "full": "img/d4c49c6dd84ab419-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4020,7 +5934,13 @@
               "thumb": "img/88e60184272911df-480.webp",
               "full": "img/88e60184272911df-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/64e3ed9156eaa273-hand.webp",
+                "full": "img/64e3ed9156eaa273-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4034,7 +5954,13 @@
             "thumb": "img/d73de43b3257322f-480.webp",
             "full": "img/d73de43b3257322f-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d02ca3b66b12854c-hand.webp",
+              "full": "img/d02ca3b66b12854c-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4043,7 +5969,13 @@
               "thumb": "img/e0b4fc58633c9555-480.webp",
               "full": "img/e0b4fc58633c9555-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/bb1942d49e7b7c54-hand.webp",
+                "full": "img/bb1942d49e7b7c54-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4057,7 +5989,13 @@
             "thumb": "img/b3d8b847fe758e47-480.webp",
             "full": "img/b3d8b847fe758e47-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/6ab415d57a582699-hand.webp",
+              "full": "img/6ab415d57a582699-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4066,7 +6004,13 @@
               "thumb": "img/19a3786e318fbfbc-480.webp",
               "full": "img/19a3786e318fbfbc-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/469c220cd13cedc0-hand.webp",
+                "full": "img/469c220cd13cedc0-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4080,7 +6024,13 @@
             "thumb": "img/bdfe24b1e1be0bdc-480.webp",
             "full": "img/bdfe24b1e1be0bdc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7cf03a997b0b1f24-hand.webp",
+              "full": "img/7cf03a997b0b1f24-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4089,7 +6039,13 @@
               "thumb": "img/10bb0dd60af1a972-480.webp",
               "full": "img/10bb0dd60af1a972-1000.webp",
               "w": 1000,
-              "h": 824
+              "h": 824,
+              "card": {
+                "thumb": "img/fe8bae7d8aea97ff-hand.webp",
+                "full": "img/fe8bae7d8aea97ff-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -4103,7 +6059,13 @@
             "thumb": "img/47953b71134de157-480.webp",
             "full": "img/47953b71134de157-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c926428a0e619064-hand.webp",
+              "full": "img/c926428a0e619064-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4117,7 +6079,13 @@
             "thumb": "img/c5ada78c619a1176-480.webp",
             "full": "img/c5ada78c619a1176-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/070cf8d378497e14-hand.webp",
+              "full": "img/070cf8d378497e14-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4131,7 +6099,13 @@
             "thumb": "img/f5b8aa6cf7dadeeb-480.webp",
             "full": "img/f5b8aa6cf7dadeeb-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/703a82810a326cca-hand.webp",
+              "full": "img/703a82810a326cca-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4145,7 +6119,13 @@
             "thumb": "img/83dc92efc8f38662-480.webp",
             "full": "img/83dc92efc8f38662-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c91604c314226e53-hand.webp",
+              "full": "img/c91604c314226e53-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4154,7 +6134,13 @@
               "thumb": "img/23f5f4443385defc-480.webp",
               "full": "img/23f5f4443385defc-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/436afbcc9b008a85-hand.webp",
+                "full": "img/436afbcc9b008a85-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4168,7 +6154,13 @@
             "thumb": "img/335e12fc9f0b6fc3-480.webp",
             "full": "img/335e12fc9f0b6fc3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a52d4d4066c256e5-hand.webp",
+              "full": "img/a52d4d4066c256e5-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4177,7 +6169,13 @@
               "thumb": "img/12e8acb79924cc9f-480.webp",
               "full": "img/12e8acb79924cc9f-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/056cd17c30ef9514-hand.webp",
+                "full": "img/056cd17c30ef9514-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -4191,7 +6189,13 @@
             "thumb": "img/f1a5d232d55af03a-480.webp",
             "full": "img/f1a5d232d55af03a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/5239b2835236f5ea-hand.webp",
+              "full": "img/5239b2835236f5ea-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4200,7 +6204,13 @@
               "thumb": "img/6ed699bc1f6603c0-480.webp",
               "full": "img/6ed699bc1f6603c0-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/0cbc04e1d5f9c45e-hand.webp",
+                "full": "img/0cbc04e1d5f9c45e-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4214,7 +6224,13 @@
             "thumb": "img/f2791a7744b78baa-480.webp",
             "full": "img/f2791a7744b78baa-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/71f864abe4d52cbd-hand.webp",
+              "full": "img/71f864abe4d52cbd-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4223,7 +6239,13 @@
               "thumb": "img/84e1c1dec3fc63eb-480.webp",
               "full": "img/84e1c1dec3fc63eb-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/19347cd24a5651bd-hand.webp",
+                "full": "img/19347cd24a5651bd-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4237,7 +6259,13 @@
             "thumb": "img/72f004e3e3f92cb8-480.webp",
             "full": "img/72f004e3e3f92cb8-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/83ea930fa06789e7-hand.webp",
+              "full": "img/83ea930fa06789e7-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4251,7 +6279,13 @@
             "thumb": "img/fbe9900fe507bf1a-480.webp",
             "full": "img/fbe9900fe507bf1a-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/96aaa50ba5c548a2-hand.webp",
+              "full": "img/96aaa50ba5c548a2-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4260,7 +6294,13 @@
               "thumb": "img/c4c74f8da16332ca-480.webp",
               "full": "img/c4c74f8da16332ca-1000.webp",
               "w": 1000,
-              "h": 765
+              "h": 765,
+              "card": {
+                "thumb": "img/6e1ddb9a316ad276-hand.webp",
+                "full": "img/6e1ddb9a316ad276-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -4274,7 +6314,13 @@
             "thumb": "img/9384ea934ef6bbb6-480.webp",
             "full": "img/9384ea934ef6bbb6-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/28b5f40daff270ac-hand.webp",
+              "full": "img/28b5f40daff270ac-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4288,7 +6334,13 @@
             "thumb": "img/dc37ddb9442f1084-480.webp",
             "full": "img/dc37ddb9442f1084-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/515be097e4ae0bf9-hand.webp",
+              "full": "img/515be097e4ae0bf9-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4297,7 +6349,13 @@
               "thumb": "img/73b3ebe1d4554e31-480.webp",
               "full": "img/73b3ebe1d4554e31-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/fd954bf4dbf6b5ad-hand.webp",
+                "full": "img/fd954bf4dbf6b5ad-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4311,7 +6369,13 @@
             "thumb": "img/3bd4a5a3f5771d92-480.webp",
             "full": "img/3bd4a5a3f5771d92-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/736fe2b58904716d-hand.webp",
+              "full": "img/736fe2b58904716d-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4325,7 +6389,13 @@
             "thumb": "img/46c4ec2e26ec29d9-480.webp",
             "full": "img/46c4ec2e26ec29d9-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2f4c1b2dd6853f43-hand.webp",
+              "full": "img/2f4c1b2dd6853f43-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4334,7 +6404,13 @@
               "thumb": "img/9543cfb35511294a-480.webp",
               "full": "img/9543cfb35511294a-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d55ca49e10ff4d39-hand.webp",
+                "full": "img/d55ca49e10ff4d39-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4348,7 +6424,13 @@
             "thumb": "img/fd97122bcb87efe8-480.webp",
             "full": "img/fd97122bcb87efe8-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ff09c782e766785c-hand.webp",
+              "full": "img/ff09c782e766785c-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4362,7 +6444,13 @@
             "thumb": "img/6b33097aaa997621-480.webp",
             "full": "img/6b33097aaa997621-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/fc40a75d75c10705-hand.webp",
+              "full": "img/fc40a75d75c10705-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4371,7 +6459,13 @@
               "thumb": "img/23c68ca1dcc9cc5c-480.webp",
               "full": "img/23c68ca1dcc9cc5c-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/bf7a047ffaf458f8-hand.webp",
+                "full": "img/bf7a047ffaf458f8-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -4385,7 +6479,13 @@
             "thumb": "img/bcb5eb765a23defd-480.webp",
             "full": "img/bcb5eb765a23defd-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e50988d2f19d5fb6-hand.webp",
+              "full": "img/e50988d2f19d5fb6-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4394,7 +6494,13 @@
               "thumb": "img/3ff1d4e8e1365734-480.webp",
               "full": "img/3ff1d4e8e1365734-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/581f4f14fca7968f-hand.webp",
+                "full": "img/581f4f14fca7968f-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4408,7 +6514,13 @@
             "thumb": "img/fc1ca485cb4d3853-480.webp",
             "full": "img/fc1ca485cb4d3853-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/492272a8fc56be61-hand.webp",
+              "full": "img/492272a8fc56be61-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4417,7 +6529,13 @@
               "thumb": "img/ac150afbc0cb0a40-480.webp",
               "full": "img/ac150afbc0cb0a40-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/2c102f81fe16efb3-hand.webp",
+                "full": "img/2c102f81fe16efb3-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4431,7 +6549,13 @@
             "thumb": "img/2394ff38834a66ae-480.webp",
             "full": "img/2394ff38834a66ae-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/496d4f9fe91475ff-hand.webp",
+              "full": "img/496d4f9fe91475ff-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4440,7 +6564,13 @@
               "thumb": "img/531a3032a1838bdd-480.webp",
               "full": "img/531a3032a1838bdd-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/057c5880f20314ee-hand.webp",
+                "full": "img/057c5880f20314ee-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4454,7 +6584,13 @@
             "thumb": "img/679caf1c896072da-480.webp",
             "full": "img/679caf1c896072da-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a86f7c9402465dc0-hand.webp",
+              "full": "img/a86f7c9402465dc0-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4463,7 +6599,13 @@
               "thumb": "img/6a65b69dd0ed3679-480.webp",
               "full": "img/6a65b69dd0ed3679-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/0a857b95eb63d1f8-hand.webp",
+                "full": "img/0a857b95eb63d1f8-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -4477,7 +6619,13 @@
             "thumb": "img/113a04e39f0848d3-480.webp",
             "full": "img/113a04e39f0848d3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1f8aea5a3369efa2-hand.webp",
+              "full": "img/1f8aea5a3369efa2-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4491,7 +6639,13 @@
             "thumb": "img/3f41944ae8becc54-480.webp",
             "full": "img/3f41944ae8becc54-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4bced6c47a92f50a-hand.webp",
+              "full": "img/4bced6c47a92f50a-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4500,7 +6654,13 @@
               "thumb": "img/bce5cf582648102b-480.webp",
               "full": "img/bce5cf582648102b-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/0c97daac2dec3f60-hand.webp",
+                "full": "img/0c97daac2dec3f60-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -4508,7 +6668,13 @@
               "thumb": "img/bd9c6e8eb6cc5eb5-480.webp",
               "full": "img/bd9c6e8eb6cc5eb5-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d0be5a0f75f7e1e6-hand.webp",
+                "full": "img/d0be5a0f75f7e1e6-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4522,7 +6688,13 @@
             "thumb": "img/4c12668c847bf5e3-480.webp",
             "full": "img/4c12668c847bf5e3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/280d7d9f4bdf8704-hand.webp",
+              "full": "img/280d7d9f4bdf8704-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4536,7 +6708,13 @@
             "thumb": "img/c81acc8370f229e4-480.webp",
             "full": "img/c81acc8370f229e4-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a3f8c85be5245cfd-hand.webp",
+              "full": "img/a3f8c85be5245cfd-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4550,7 +6728,13 @@
             "thumb": "img/4fb1e23278dfac61-480.webp",
             "full": "img/4fb1e23278dfac61-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7a7265b9a8331093-hand.webp",
+              "full": "img/7a7265b9a8331093-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4559,7 +6743,13 @@
               "thumb": "img/4719a8f19e9e8295-480.webp",
               "full": "img/4719a8f19e9e8295-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/554b06dd16f17b68-hand.webp",
+                "full": "img/554b06dd16f17b68-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4573,7 +6763,13 @@
             "thumb": "img/97bbb341a97273b6-480.webp",
             "full": "img/97bbb341a97273b6-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c2e00b6a9df86ca3-hand.webp",
+              "full": "img/c2e00b6a9df86ca3-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4582,7 +6778,13 @@
               "thumb": "img/f1831cd87487187b-480.webp",
               "full": "img/f1831cd87487187b-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/b72198d83c2a229c-hand.webp",
+                "full": "img/b72198d83c2a229c-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4596,7 +6798,13 @@
             "thumb": "img/ed1793f449f610e7-480.webp",
             "full": "img/ed1793f449f610e7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8482217312c5a765-hand.webp",
+              "full": "img/8482217312c5a765-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4605,7 +6813,13 @@
               "thumb": "img/6708a1f496f0503a-480.webp",
               "full": "img/6708a1f496f0503a-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/89d9d27f35aa691d-hand.webp",
+                "full": "img/89d9d27f35aa691d-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4619,7 +6833,13 @@
             "thumb": "img/29d4cf14a5d584fa-480.webp",
             "full": "img/29d4cf14a5d584fa-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/3cdb911f10d0b8f4-hand.webp",
+              "full": "img/3cdb911f10d0b8f4-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4628,7 +6848,13 @@
               "thumb": "img/f9d6ae24a697bfe1-480.webp",
               "full": "img/f9d6ae24a697bfe1-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/dbf1eda5485368b7-hand.webp",
+                "full": "img/dbf1eda5485368b7-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -4636,7 +6862,13 @@
               "thumb": "img/87a8b1e3c820b27d-480.webp",
               "full": "img/87a8b1e3c820b27d-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/e45fac74f8b77b35-hand.webp",
+                "full": "img/e45fac74f8b77b35-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4650,7 +6882,13 @@
             "thumb": "img/344cc1ea6c8d594b-480.webp",
             "full": "img/344cc1ea6c8d594b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/348ab1487645f01d-hand.webp",
+              "full": "img/348ab1487645f01d-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4659,7 +6897,13 @@
               "thumb": "img/c7a7b81c2147e409-480.webp",
               "full": "img/c7a7b81c2147e409-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/35aab8e4bbecd2bd-hand.webp",
+                "full": "img/35aab8e4bbecd2bd-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "variant",
@@ -4667,7 +6911,13 @@
               "thumb": "img/752ab8d8dcd75599-480.webp",
               "full": "img/752ab8d8dcd75599-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/dc17de4bf690346a-hand.webp",
+                "full": "img/dc17de4bf690346a-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4681,7 +6931,13 @@
             "thumb": "img/cdae493b3f78d5dc-480.webp",
             "full": "img/cdae493b3f78d5dc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/feec3f54137ccc44-hand.webp",
+              "full": "img/feec3f54137ccc44-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4690,7 +6946,13 @@
               "thumb": "img/477b8e4d34800199-480.webp",
               "full": "img/477b8e4d34800199-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/f40fece905046f73-hand.webp",
+                "full": "img/f40fece905046f73-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4704,7 +6966,13 @@
             "thumb": "img/55dab13cdd70712c-480.webp",
             "full": "img/55dab13cdd70712c-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8b5e3d45caf942d8-hand.webp",
+              "full": "img/8b5e3d45caf942d8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4713,7 +6981,13 @@
               "thumb": "img/f6c4f00a1b844806-480.webp",
               "full": "img/f6c4f00a1b844806-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/7e8578333b766b57-hand.webp",
+                "full": "img/7e8578333b766b57-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4727,7 +7001,13 @@
             "thumb": "img/dc49326935276a81-480.webp",
             "full": "img/dc49326935276a81-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/360864a016afc4d9-hand.webp",
+              "full": "img/360864a016afc4d9-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4741,7 +7021,13 @@
             "thumb": "img/38f4ac023080f35b-480.webp",
             "full": "img/38f4ac023080f35b-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e65afcaa9d755f02-hand.webp",
+              "full": "img/e65afcaa9d755f02-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4750,7 +7036,13 @@
               "thumb": "img/b9b5b0b08251540b-480.webp",
               "full": "img/b9b5b0b08251540b-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/b65d705f96b5dea8-hand.webp",
+                "full": "img/b65d705f96b5dea8-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4764,7 +7056,13 @@
             "thumb": "img/58ff13dab75b4b27-480.webp",
             "full": "img/58ff13dab75b4b27-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2b2fb754f807a0a4-hand.webp",
+              "full": "img/2b2fb754f807a0a4-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4773,7 +7071,13 @@
               "thumb": "img/8a08f88c7e16ae5e-480.webp",
               "full": "img/8a08f88c7e16ae5e-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/5c2e3aadfb3e4142-hand.webp",
+                "full": "img/5c2e3aadfb3e4142-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4787,7 +7091,13 @@
             "thumb": "img/012de71b3e49432c-480.webp",
             "full": "img/012de71b3e49432c-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ce77f47e816183c5-hand.webp",
+              "full": "img/ce77f47e816183c5-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4801,7 +7111,13 @@
             "thumb": "img/1f12dd2c8a73111c-480.webp",
             "full": "img/1f12dd2c8a73111c-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/349f3fca82640532-hand.webp",
+              "full": "img/349f3fca82640532-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4815,7 +7131,13 @@
             "thumb": "img/562e29265974f4c7-480.webp",
             "full": "img/562e29265974f4c7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/acba29c036027c9f-hand.webp",
+              "full": "img/acba29c036027c9f-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4829,7 +7151,13 @@
             "thumb": "img/8c136f4897deca21-480.webp",
             "full": "img/8c136f4897deca21-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/919573aec228c3a5-hand.webp",
+              "full": "img/919573aec228c3a5-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4843,7 +7171,13 @@
             "thumb": "img/a3739b279037505d-480.webp",
             "full": "img/a3739b279037505d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/b69b6615daac44d8-hand.webp",
+              "full": "img/b69b6615daac44d8-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4852,7 +7186,13 @@
               "thumb": "img/9452b8e2920a1d53-480.webp",
               "full": "img/9452b8e2920a1d53-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/1ae15057420febd3-hand.webp",
+                "full": "img/1ae15057420febd3-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4866,7 +7206,13 @@
             "thumb": "img/6cb767f53daa3a02-480.webp",
             "full": "img/6cb767f53daa3a02-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/344457c181fb102d-hand.webp",
+              "full": "img/344457c181fb102d-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4875,7 +7221,13 @@
               "thumb": "img/56f8a9907924ec64-480.webp",
               "full": "img/56f8a9907924ec64-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/26e3e7373719e0c7-hand.webp",
+                "full": "img/26e3e7373719e0c7-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -4889,7 +7241,13 @@
             "thumb": "img/07a803e0707677ab-480.webp",
             "full": "img/07a803e0707677ab-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/ceadddd25bae7d3b-hand.webp",
+              "full": "img/ceadddd25bae7d3b-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4898,7 +7256,13 @@
               "thumb": "img/254b68660077a976-480.webp",
               "full": "img/254b68660077a976-1000.webp",
               "w": 1000,
-              "h": 824
+              "h": 824,
+              "card": {
+                "thumb": "img/61530dc7f7d2dc65-hand.webp",
+                "full": "img/61530dc7f7d2dc65-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4912,7 +7276,13 @@
             "thumb": "img/97c50938938492c6-480.webp",
             "full": "img/97c50938938492c6-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/4b966a69f806bad8-hand.webp",
+              "full": "img/4b966a69f806bad8-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -4926,7 +7296,13 @@
             "thumb": "img/cf554f091d446b2c-480.webp",
             "full": "img/cf554f091d446b2c-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a94f845233908645-hand.webp",
+              "full": "img/a94f845233908645-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4935,7 +7311,13 @@
               "thumb": "img/952e7cb8a6417ccf-480.webp",
               "full": "img/952e7cb8a6417ccf-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/ea1bd224c36c0196-hand.webp",
+                "full": "img/ea1bd224c36c0196-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4949,7 +7331,13 @@
             "thumb": "img/79bf3808cebaa787-480.webp",
             "full": "img/79bf3808cebaa787-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/7fbf3b341cc69014-hand.webp",
+              "full": "img/7fbf3b341cc69014-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4958,7 +7346,13 @@
               "thumb": "img/043e1ac1e3931d93-480.webp",
               "full": "img/043e1ac1e3931d93-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/05b95d8c528b4dca-hand.webp",
+                "full": "img/05b95d8c528b4dca-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4972,7 +7366,13 @@
             "thumb": "img/3d656f5f9ffa57fe-480.webp",
             "full": "img/3d656f5f9ffa57fe-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/8136b14103877fbd-hand.webp",
+              "full": "img/8136b14103877fbd-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -4981,7 +7381,13 @@
               "thumb": "img/a68540b2bbe38140-480.webp",
               "full": "img/a68540b2bbe38140-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a472f3f85ea290ff-hand.webp",
+                "full": "img/a472f3f85ea290ff-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -4995,7 +7401,13 @@
             "thumb": "img/cf7999957a90bfff-480.webp",
             "full": "img/cf7999957a90bfff-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/d41325509978f5f7-hand.webp",
+              "full": "img/d41325509978f5f7-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -5009,7 +7421,13 @@
             "thumb": "img/12db223fbfe7a954-480.webp",
             "full": "img/12db223fbfe7a954-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/92222004a0e355c7-hand.webp",
+              "full": "img/92222004a0e355c7-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5018,7 +7436,13 @@
               "thumb": "img/cb25bc6e454c617b-480.webp",
               "full": "img/cb25bc6e454c617b-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/2ba48a192bf79cdf-hand.webp",
+                "full": "img/2ba48a192bf79cdf-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -5026,7 +7450,13 @@
               "thumb": "img/9c567ae23de2d0e0-480.webp",
               "full": "img/9c567ae23de2d0e0-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/236b4aebdc9575ae-hand.webp",
+                "full": "img/236b4aebdc9575ae-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -5040,7 +7470,13 @@
             "thumb": "img/1c0158e5287985ed-480.webp",
             "full": "img/1c0158e5287985ed-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/852645ee1a0f2482-hand.webp",
+              "full": "img/852645ee1a0f2482-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5049,7 +7485,13 @@
               "thumb": "img/f17bcbef697f6ade-480.webp",
               "full": "img/f17bcbef697f6ade-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/0a2bef9011b8de79-hand.webp",
+                "full": "img/0a2bef9011b8de79-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             },
             {
               "kind": "legacy",
@@ -5057,7 +7499,13 @@
               "thumb": "img/c7775900aef8fd7b-480.webp",
               "full": "img/c7775900aef8fd7b-1000.webp",
               "w": 1000,
-              "h": 778
+              "h": 778,
+              "card": {
+                "thumb": "img/1416ca02e4f9392f-hand.webp",
+                "full": "img/1416ca02e4f9392f-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -5071,7 +7519,13 @@
             "thumb": "img/9d15f7f87e21c8fe-480.webp",
             "full": "img/9d15f7f87e21c8fe-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/77a70d7e1ac66843-hand.webp",
+              "full": "img/77a70d7e1ac66843-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5080,7 +7534,13 @@
               "thumb": "img/b6dd3fcc286b2ec3-480.webp",
               "full": "img/b6dd3fcc286b2ec3-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/6ede04246f32a232-hand.webp",
+                "full": "img/6ede04246f32a232-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -5094,7 +7554,13 @@
             "thumb": "img/5758cd3a6a648b28-480.webp",
             "full": "img/5758cd3a6a648b28-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a7c35ebb019a5b46-hand.webp",
+              "full": "img/a7c35ebb019a5b46-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -5108,7 +7574,13 @@
             "thumb": "img/2481a6042215a2ba-480.webp",
             "full": "img/2481a6042215a2ba-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/faf2a7dbfb1f187f-hand.webp",
+              "full": "img/faf2a7dbfb1f187f-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5117,7 +7589,13 @@
               "thumb": "img/a2ebdcac802d5cac-480.webp",
               "full": "img/a2ebdcac802d5cac-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/e7ecdfe84849c2ec-hand.webp",
+                "full": "img/e7ecdfe84849c2ec-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -5131,7 +7609,13 @@
             "thumb": "img/ce49e3c8aaccef02-480.webp",
             "full": "img/ce49e3c8aaccef02-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/e6144ed9dd26bf28-hand.webp",
+              "full": "img/e6144ed9dd26bf28-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5140,7 +7624,13 @@
               "thumb": "img/9f6a690a757518b4-480.webp",
               "full": "img/9f6a690a757518b4-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/028b52b0f8ef7034-hand.webp",
+                "full": "img/028b52b0f8ef7034-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
             }
           ]
         },
@@ -5154,7 +7644,13 @@
             "thumb": "img/2434e74085687750-480.webp",
             "full": "img/2434e74085687750-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/96f803fb17857fce-hand.webp",
+              "full": "img/96f803fb17857fce-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5163,7 +7659,13 @@
               "thumb": "img/0e76524caa2f7da4-480.webp",
               "full": "img/0e76524caa2f7da4-1000.webp",
               "w": 1000,
-              "h": 765
+              "h": 765,
+              "card": {
+                "thumb": "img/a077d48fd5599a5d-hand.webp",
+                "full": "img/a077d48fd5599a5d-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -5177,7 +7679,13 @@
             "thumb": "img/963ad76063f56bdc-480.webp",
             "full": "img/963ad76063f56bdc-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/a35afcb2515f131e-hand.webp",
+              "full": "img/a35afcb2515f131e-inspect.webp",
+              "w": 691,
+              "h": 530
+            }
           },
           "art": [
             {
@@ -5186,7 +7694,13 @@
               "thumb": "img/a84c25ad52c421a7-480.webp",
               "full": "img/a84c25ad52c421a7-1000.webp",
               "w": 1000,
-              "h": 750
+              "h": 750,
+              "card": {
+                "thumb": "img/0b069943c86f7e56-hand.webp",
+                "full": "img/0b069943c86f7e56-inspect.webp",
+                "w": 691,
+                "h": 530
+              }
             }
           ]
         },
@@ -5200,7 +7714,13 @@
             "thumb": "img/d2ce0568589a3040-480.webp",
             "full": "img/d2ce0568589a3040-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/799b619decfbe1ef-hand.webp",
+              "full": "img/799b619decfbe1ef-inspect.webp",
+              "w": 659,
+              "h": 530
+            }
           },
           "art": []
         },
@@ -5214,7 +7734,13 @@
             "thumb": "img/74a56a12d369a7b6-480.webp",
             "full": "img/74a56a12d369a7b6-1000.webp",
             "w": 606,
-            "h": 852
+            "h": 852,
+            "card": {
+              "thumb": "img/c358176c24ac5b67-hand.webp",
+              "full": "img/c358176c24ac5b67-inspect.webp",
+              "w": 692,
+              "h": 474
+            }
           },
           "art": []
         },
@@ -5228,7 +7754,13 @@
             "thumb": "img/5ff499ea02f6da20-480.webp",
             "full": "img/5ff499ea02f6da20-1000.webp",
             "w": 606,
-            "h": 852
+            "h": 852,
+            "card": {
+              "thumb": "img/09b11b194d40fe6e-hand.webp",
+              "full": "img/09b11b194d40fe6e-inspect.webp",
+              "w": 692,
+              "h": 479
+            }
           },
           "art": []
         },
@@ -5242,7 +7774,13 @@
             "thumb": "img/105643d660cb6760-480.webp",
             "full": "img/105643d660cb6760-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1ddfa97daac48497-hand.webp",
+              "full": "img/1ddfa97daac48497-inspect.webp",
+              "w": 656,
+              "h": 526
+            }
           },
           "art": [
             {
@@ -5251,7 +7789,13 @@
               "thumb": "img/2e294fcf9987deb2-480.webp",
               "full": "img/2e294fcf9987deb2-1000.webp",
               "w": 884,
-              "h": 1244
+              "h": 1244,
+              "card": {
+                "thumb": "img/1d729dae3b7ce53a-hand.webp",
+                "full": "img/1d729dae3b7ce53a-inspect.webp",
+                "w": 657,
+                "h": 541
+              }
             }
           ]
         },
@@ -5265,7 +7809,13 @@
             "thumb": "img/a5342f75c979bda7-480.webp",
             "full": "img/a5342f75c979bda7-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/2b39f73dadf17b1c-hand.webp",
+              "full": "img/2b39f73dadf17b1c-inspect.webp",
+              "w": 656,
+              "h": 526
+            }
           },
           "art": [
             {
@@ -5274,7 +7824,13 @@
               "thumb": "img/f7b6f96f45c3c75c-480.webp",
               "full": "img/f7b6f96f45c3c75c-1000.webp",
               "w": 1000,
-              "h": 824
+              "h": 824,
+              "card": {
+                "thumb": "img/f803dd5ddbeb726f-hand.webp",
+                "full": "img/f803dd5ddbeb726f-inspect.webp",
+                "w": 656,
+                "h": 526
+              }
             }
           ]
         },
@@ -5288,7 +7844,13 @@
             "thumb": "img/5b7cd20fcb1c43f3-480.webp",
             "full": "img/5b7cd20fcb1c43f3-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/1bbe45fcef8a2e83-hand.webp",
+              "full": "img/1bbe45fcef8a2e83-inspect.webp",
+              "w": 651,
+              "h": 498
+            }
           },
           "art": [
             {
@@ -5297,7 +7859,13 @@
               "thumb": "img/2466d4eb42a8d917-480.webp",
               "full": "img/2466d4eb42a8d917-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/d73f6e9fe194b4a4-hand.webp",
+                "full": "img/d73f6e9fe194b4a4-inspect.webp",
+                "w": 651,
+                "h": 498
+              }
             }
           ]
         },
@@ -5311,7 +7879,13 @@
             "thumb": "img/5e0a7668a948ed4d-480.webp",
             "full": "img/5e0a7668a948ed4d-1000.webp",
             "w": 1000,
-            "h": 760
+            "h": 760,
+            "card": {
+              "thumb": "img/c0ed16300b603999-hand.webp",
+              "full": "img/c0ed16300b603999-inspect.webp",
+              "w": 656,
+              "h": 526
+            }
           },
           "art": [
             {
@@ -5320,7 +7894,13 @@
               "thumb": "img/9f2ac4f0943ffb9c-480.webp",
               "full": "img/9f2ac4f0943ffb9c-1000.webp",
               "w": 1000,
-              "h": 760
+              "h": 760,
+              "card": {
+                "thumb": "img/a43e535d9ed3265a-hand.webp",
+                "full": "img/a43e535d9ed3265a-inspect.webp",
+                "w": 656,
+                "h": 526
+              }
             }
           ]
         }

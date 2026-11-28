@@ -3,18 +3,9 @@
   "use strict"
 
   var STYLE = {
-    IroncladFemPortraits: { short: "铁甲", accent: "#e0675a", glow: "rgba(200, 71, 60, 0.16)" },
-    NecrobinderFemPortraits: { short: "亡灵", accent: "#c79be8", glow: "rgba(170, 110, 220, 0.15)" },
-    RegentFemPortraits: { short: "储君", accent: "#eda55a", glow: "rgba(230, 150, 60, 0.15)" },
-  }
-  var TYPE_ZH = { attack: "攻击", skill: "技能", power: "能力", status: "状态", curse: "诅咒", quest: "任务" }
-
-  var ICON = {
-    steam: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="8.6" cy="15.4" r="1.9" fill="currentColor"/><path d="M8.6 15.4l4.6-4.2" stroke="currentColor" stroke-width="1.8"/></svg>',
-    nexus: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5M4 17v2.5h16V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    bili: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7.5 3.5l3 3m6-3l-3 3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><rect x="2.8" y="6.5" width="18.4" height="13.5" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8.5 11.5v2M15.5 11.5v2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
-    heart: '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z" fill="currentColor"/></svg>',
-    knob: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    IroncladFemPortraits: { short: "铁甲", icon: "ironclad", accent: "#e0573f" },
+    NecrobinderFemPortraits: { short: "亡灵", icon: "necrobinder", accent: "#9fa6ff" },
+    RegentFemPortraits: { short: "储君", icon: "regent", accent: "#f0943a" },
   }
 
   var $ = function (id) { return document.getElementById(id) }
@@ -39,6 +30,11 @@
     else img.addEventListener("load", done)
     return img
   }
+  function icon(st, cls) {
+    return st.icon ? h("img", { class: cls, src: "assets/icon-" + st.icon + ".webp", alt: "", width: 85, height: 85, decoding: "async" }) : null
+  }
+  /** 有游戏画的整卡上半部就用它，没有退回原图。 */
+  function face(im) { return im ? im.card || im : null }
 
   var data = null
 
@@ -57,20 +53,19 @@
 
   function render() {
     var mods = data.mods || []
-    // 首屏三个职业入口
     var hero = $("hero-classes")
     var links = $("topbar-links")
     mods.forEach(function (m) {
       var st = STYLE[m.modId] || {}
       var href = "#" + m.modId
-      hero.appendChild(h("a", { class: "hero-class", href: href }, [
-        m.cover ? h("img", { src: m.cover.thumb, alt: m.className, decoding: "async" }) : null,
+      hero.appendChild(h("a", { class: "hero-class", href: href, style: st.accent ? "--accent:" + st.accent : null }, [
+        icon(st, "hero-class-icon"),
         h("span", { class: "hero-class-body" }, [
           h("span", { class: "hero-class-name", text: m.className }),
-          h("span", { class: "hero-class-count", text: "已娘化 " + m.stats.anime + " 张" }),
+          h("span", { class: "hero-class-count", html: "已娘化 <b>" + m.stats.anime + "</b> 张" }),
         ]),
       ]))
-      links.appendChild(h("a", { href: href, "data-mod": m.modId, text: st.short || m.className }))
+      links.appendChild(h("a", { href: href, "data-mod": m.modId }, [icon(st, "topbar-icon"), h("span", { text: st.short || m.className })]))
     })
 
     var main = $("mods")
@@ -85,79 +80,85 @@
     var pct = m.stats.total ? Math.round((m.stats.anime / m.stats.total) * 100) : 0
     var btns = [
       m.links && m.links.workshop
-        ? h("a", { class: "btn btn-gold", href: m.links.workshop, target: "_blank", rel: "noopener", html: ICON.steam + "<span>Steam 创意工坊</span>" })
+        ? h("a", { class: "btn", href: m.links.workshop, target: "_blank", rel: "noopener", text: "Steam 创意工坊" })
         : null,
       m.links && m.links.nexus
-        ? h("a", { class: "btn", href: m.links.nexus, target: "_blank", rel: "noopener", html: ICON.nexus + "<span>Nexus Mods</span>" })
+        ? h("a", { class: "btn btn-alt", href: m.links.nexus, target: "_blank", rel: "noopener", text: "Nexus Mods" })
         : null,
     ]
     var head = h("div", { class: "mod-head" }, [
-      m.cover ? h("img", { class: "mod-cover", src: m.cover.thumb, alt: "", loading: "lazy", decoding: "async" }) : null,
-      h("div", { class: "mod-titles" }, [
-        h("p", { class: "mod-class" }, [m.className, m.version ? h("span", { class: "mod-ver", text: m.version }) : null]),
-        h("h2", { class: "mod-title", text: m.title }),
-      ]),
-      m.description ? h("p", { class: "mod-desc", text: m.description }) : null,
-      h("div", { class: "mod-progress" }, [
-        h("div", { class: "mod-progress-row" }, [
-          h("span", { html: "已娘化 <b>" + m.stats.anime + "</b> / " + m.stats.total + " 张" }),
-          h("span", { text: pct + "%" }),
+      h("div", { class: "banner mod-banner" }, [h("h2", { text: m.className })]),
+      h("div", { class: "panel mod-panel" }, [
+        h("div", { class: "mod-top" }, [
+          m.cover ? h("img", { class: "mod-cover", src: m.cover.thumb, alt: "", loading: "lazy", decoding: "async" }) : null,
+          h("div", { class: "mod-titles" }, [
+            h("p", { class: "mod-title", text: m.title }),
+            m.version ? h("p", { class: "mod-ver", text: m.version }) : null,
+          ]),
         ]),
-        h("div", { class: "mod-bar" }, [h("i", { style: "width:" + pct + "%" })]),
+        m.description ? h("p", { class: "mod-desc", text: m.description }) : null,
+        h("div", { class: "mod-progress" }, [
+          h("div", { class: "mod-progress-row" }, [
+            h("span", { html: "已娘化 <b>" + m.stats.anime + "</b> / " + m.stats.total + " 张" }),
+            h("span", { text: pct + "%" }),
+          ]),
+          h("div", { class: "mod-bar" }, [h("i", { style: "width:" + pct + "%" })]),
+        ]),
+        h("div", { class: "mod-btns" }, btns),
       ]),
-      h("div", { class: "mod-btns" }, btns),
     ])
 
-    // 先古卡是竖图，单独排一行；大图里的上一张/下一张也按页面上的顺序走。
+    // 先古卡的卡框不一样，单独排一组；大图里的上一张/下一张也按页面上的顺序走。
     var flat = [], tall = []
-    m.cards.forEach(function (c) { (isTall(c) ? tall : flat).push(c) })
+    m.cards.forEach(function (c) { (isAncient(c) ? tall : flat).push(c) })
     m.view = flat.concat(tall)
     var grid = h("div", { class: "grid" })
     flat.forEach(function (c, i) { grid.appendChild(renderTile(c, mi, i)) })
     var kids = [head, grid]
     if (tall.length) {
-      kids.push(h("h3", { class: "grid-sub", text: "先古卡" }))
-      var tg = h("div", { class: "grid tall" })
+      kids.push(h("h3", { class: "grid-sub" }, [h("span", { text: "先古卡" })]))
+      var tg = h("div", { class: "grid ancient" })
       tall.forEach(function (c, i) { tg.appendChild(renderTile(c, mi, flat.length + i)) })
       kids.push(tg)
     }
 
     return h("section", {
       class: "mod", id: m.modId, "data-mod": m.modId,
-      style: (st.accent ? "--accent:" + st.accent + ";" : "") + (st.glow ? "--glow:" + st.glow : ""),
+      style: st.accent ? "--accent:" + st.accent : null,
     }, [h("div", { class: "mod-inner" }, kids)])
   }
-  function isTall(c) { var im = gridImg(c); return !!(im && im.h > im.w) }
+  function isAncient(c) {
+    if (c.rarity === "ancient") return true
+    var im = gridImg(c)
+    return !!(im && im.h > im.w)
+  }
 
   function renderTile(c, mi, ci) {
-    var im = gridImg(c)
-    var tall = im && im.h > im.w
+    var src = gridImg(c)
+    var im = face(src)
+    var framed = !!(src && src.card)
     var variants = c.art.filter(function (a) { return a.kind === "variant" }).length
-    var art = h("div", { class: "tile-art", style: tall ? "aspect-ratio:" + im.w + "/" + im.h : null })
+    var art = h("div", { class: "tile-art" + (framed ? " framed" : ""), style: im ? "aspect-ratio:" + im.w + "/" + im.h : null })
     if (im) art.appendChild(lazyImg(im.thumb, "main", c.name))
-    if (c.status === "original") art.appendChild(h("span", { class: "badge", text: "未娘化" }))
-    if (c.status === "legacy") art.appendChild(h("span", { class: "badge legacy", text: "旧版" }))
-    if (variants) art.appendChild(h("span", { class: "chip-alt", text: "+" + variants + " 异画" }))
+    var tags = h("span", { class: "tile-tags" }, [
+      c.status === "original" ? h("span", { class: "tag", text: "未娘化" }) : null,
+      c.status === "legacy" ? h("span", { class: "tag", text: "旧版" }) : null,
+      variants ? h("span", { class: "tag tag-alt", text: "+" + variants + " 异画" }) : null,
+    ])
 
     var tile = h("button", {
       type: "button",
-      class: "tile" + (tall ? " tall" : "") + (c.status !== "anime" ? " dim" : ""),
-      "data-m": mi, "data-c": ci, title: c.name,
-    }, [
-      art,
-      h("div", { class: "tile-meta" }, [
-        h("i", { class: "tile-gem r-" + (c.rarity || "common") }),
-        h("span", { class: "tile-name", text: c.name }),
-        c.type && TYPE_ZH[c.type] ? h("span", { class: "tile-type", text: TYPE_ZH[c.type] }) : null,
-      ]),
-    ])
+      class: "tile is-" + c.status + (c.status !== "anime" ? " dim" : ""),
+      "data-m": mi, "data-c": ci, title: c.name, "aria-label": c.name,
+    }, [art, tags.childNodes.length ? tags : null])
     // 电脑上停在卡上会淡出原版（第一次停上去才去载）
-    if (c.status === "anime" && c.original) {
+    var peek = framed ? c.original && c.original.card : c.original
+    if (c.status === "anime" && peek) {
       tile.addEventListener("mouseenter", function once() {
         tile.removeEventListener("mouseenter", once)
         if (!window.matchMedia("(hover: hover)").matches) return
-        art.insertBefore(lazyImg(c.original.thumb, "peek", ""), art.querySelector(".badge, .chip-alt"))
-        art.appendChild(h("span", { class: "badge peek-label", text: "原版" }))
+        art.appendChild(lazyImg(peek.thumb, "peek", ""))
+        tile.appendChild(h("span", { class: "tag peek-label", text: "原版" }))
       })
     }
     tile.addEventListener("click", function () { openLb(mi, ci) })
@@ -167,11 +168,10 @@
   function renderFooter() {
     var L = data.links || {}
     var kids = [
-      h("p", { class: "footer-title", text: "喜欢的话，来 B 站看看作者吧" }),
-      h("p", { class: "footer-sub", text: "卡图娘化的视频系列「HATK的卡图娘化」就在 B 站" }),
+      h("div", { class: "banner footer-banner" }, [h("p", { text: "喜欢的话，来 B 站看看作者吧" })]),
       h("div", { class: "footer-btns" }, [
-        L.bilibili ? h("a", { class: "btn btn-bili", href: L.bilibili, target: "_blank", rel: "noopener", html: ICON.bili + "<span>B 站主页</span>" }) : null,
-        L.afdian ? h("a", { class: "btn btn-afd", href: L.afdian, target: "_blank", rel: "noopener", html: ICON.heart + "<span>爱发电打赏</span>" }) : null,
+        L.bilibili ? h("a", { class: "btn btn-bili", href: L.bilibili, target: "_blank", rel: "noopener", text: "B 站主页" }) : null,
+        L.afdian ? h("a", { class: "btn btn-afd", href: L.afdian, target: "_blank", rel: "noopener", text: "爱发电打赏" }) : null,
       ]),
     ]
     if (data.credits && data.credits.length) {
@@ -184,7 +184,7 @@
     }
     var date = data.generatedAt ? new Date(data.generatedAt) : null
     var dateText = date && !isNaN(date) ? "数据更新于 " + date.getFullYear() + "-" + pad2(date.getMonth() + 1) + "-" + pad2(date.getDate()) + "<br>" : ""
-    kids.push(h("p", { class: "fine", html: dateText + "《杀戮尖塔 2》版权归 Mega Crit 所有<br>本站是粉丝制作的 mod 展示页，与官方无关" }))
+    kids.push(h("p", { class: "fine", html: dateText + "《杀戮尖塔 2》及其美术素材版权归 Mega Crit 所有<br>本站是粉丝制作的 mod 展示页，与官方无关" }))
     $("footer").appendChild(h("div", { class: "footer-inner" }, kids))
   }
   function pad2(n) { return (n < 10 ? "0" : "") + n }
@@ -291,23 +291,28 @@
 
   function buildCmp(art, orig) {
     cmp.innerHTML = ""
+    // 两边都有整卡才用整卡（卡框一样、只有卡图不同，拖中线正好对齐）；否则都退回原图。
+    var label = art ? femLabel(art) : ""
+    var framed = (!art || !!art.card) && (!orig || !!orig.card)
+    if (framed) { art = art && art.card; orig = orig && orig.card }
     var ref = art || orig
     if (!ref) return
     cmp.dataset.w = ref.w; cmp.dataset.h = ref.h
     var both = !!(art && orig)
     cmp.classList.toggle("single", !both)
+    cmp.classList.toggle("framed", framed)
     if (orig) { var o = h("img", { class: "orig", alt: "原版" }); progressive(o, orig); cmp.appendChild(o) }
-    if (art) { var f = h("img", { class: both ? "fem" : "", alt: femLabel(art) }); progressive(f, art); cmp.appendChild(f) }
+    if (art) { var f = h("img", { class: both ? "fem" : "", alt: label }); progressive(f, art); cmp.appendChild(f) }
     if (both) {
-      cmp.appendChild(h("div", { class: "cmp-line" }, [h("span", { class: "cmp-knob", html: ICON.knob })]))
+      cmp.appendChild(h("div", { class: "cmp-line" }, [h("span", { class: "cmp-knob" })]))
       var tl = h("button", { type: "button", class: "cmp-tag left", text: "原版" })
-      var tr = h("button", { type: "button", class: "cmp-tag right", text: femLabel(art) })
+      var tr = h("button", { type: "button", class: "cmp-tag right", text: label })
       tl.addEventListener("click", function () { touched = true; setX(lb.x >= 99 ? 50 : 100, true) })
       tr.addEventListener("click", function () { touched = true; setX(lb.x <= 1 ? 50 : 0, true) })
       ;[tl, tr].forEach(function (t) { t.addEventListener("pointerdown", function (e) { e.stopPropagation() }) })
       cmp.appendChild(tl); cmp.appendChild(tr)
     } else {
-      cmp.appendChild(h("span", { class: "cmp-tag " + (art ? "right" : "left"), text: art ? femLabel(art) : "原版" }))
+      cmp.appendChild(h("span", { class: "cmp-tag " + (art ? "right" : "left"), text: art ? label : "原版" }))
     }
     // 先整张显示娘化图，停一下再把对比线滑到中间，顺便提示能拖。
     clearTimeout(revealTimer)
