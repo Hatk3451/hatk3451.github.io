@@ -1,0 +1,5330 @@
+{
+  "generatedAt": "2026-11-28T17:47:58.132Z",
+  "links": {
+    "bilibili": "https://space.bilibili.com/3546631035161405",
+    "afdian": "https://ifdian.net/a/xppppx"
+  },
+  "credits": [
+    {
+      "role": "卡图绘制",
+      "name": "失地骑士Hatk",
+      "url": "https://space.bilibili.com/3546631035161405"
+    },
+    {
+      "role": "模组编程",
+      "name": "绫末LingEnd",
+      "url": "https://space.bilibili.com/187863463"
+    }
+  ],
+  "mods": [
+    {
+      "modId": "IroncladFemPortraits",
+      "className": "铁甲战士",
+      "title": "卡面娘化 - 铁甲战士",
+      "description": "一个红裤衩卡图替换 mod，将卡面里的红裤衩替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
+      "version": "v0.3.2",
+      "cover": {
+        "thumb": "img/2351da6b9b9e6f9d-480.webp",
+        "full": "img/2351da6b9b9e6f9d-1000.webp",
+        "w": 400,
+        "h": 400
+      },
+      "links": {
+        "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779055290",
+        "nexus": "https://www.nexusmods.com/slaythespire2/mods/1433"
+      },
+      "stats": {
+        "total": 90,
+        "anime": 36
+      },
+      "cards": [
+        {
+          "id": "StrikeIronclad",
+          "name": "打击",
+          "type": "attack",
+          "rarity": "basic",
+          "status": "original",
+          "original": {
+            "thumb": "img/e65cdf17f8aec671-480.webp",
+            "full": "img/e65cdf17f8aec671-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DefendIronclad",
+          "name": "防御",
+          "type": "skill",
+          "rarity": "basic",
+          "status": "original",
+          "original": {
+            "thumb": "img/25ac95b69a94637b-480.webp",
+            "full": "img/25ac95b69a94637b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Bash",
+          "name": "痛击",
+          "type": "attack",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/59ac483c94d6b2f4-480.webp",
+            "full": "img/59ac483c94d6b2f4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/47efc598a5e99eea-480.webp",
+              "full": "img/47efc598a5e99eea-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "SwordBoomerang",
+          "name": "飞剑回旋镖",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/2322da01ee606029-480.webp",
+            "full": "img/2322da01ee606029-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Anger",
+          "name": "愤怒",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/a29a8613e2189422-480.webp",
+            "full": "img/a29a8613e2189422-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "TrueGrit",
+          "name": "坚毅",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/f71e3d1930e1bf41-480.webp",
+            "full": "img/f71e3d1930e1bf41-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/1274c8bc62c0f54c-480.webp",
+              "full": "img/1274c8bc62c0f54c-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "PommelStrike",
+          "name": "剑柄打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/155968024615d466-480.webp",
+            "full": "img/155968024615d466-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/7e0f260a8016336e-480.webp",
+              "full": "img/7e0f260a8016336e-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Havoc",
+          "name": "破灭",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b8e7c462801f3757-480.webp",
+            "full": "img/b8e7c462801f3757-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/449c232468c0a2e8-480.webp",
+              "full": "img/449c232468c0a2e8-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "BodySlam",
+          "name": "全身撞击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b33f3ff8e41061fc-480.webp",
+            "full": "img/b33f3ff8e41061fc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/68139ca9cbf3a6b4-480.webp",
+              "full": "img/68139ca9cbf3a6b4-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "MoltenFist",
+          "name": "熔融之拳",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/1b5ff887bd5ed75c-480.webp",
+            "full": "img/1b5ff887bd5ed75c-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Thunderclap",
+          "name": "闪电霹雳",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/4b44463dae403da5-480.webp",
+            "full": "img/4b44463dae403da5-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "TwinStrike",
+          "name": "双重打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/f30bbe98062e2e27-480.webp",
+            "full": "img/f30bbe98062e2e27-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ShrugItOff",
+          "name": "耸肩无视",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/2ebf2db66c28ce3f-480.webp",
+            "full": "img/2ebf2db66c28ce3f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/dcd8c4230af2581f-480.webp",
+              "full": "img/dcd8c4230af2581f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Taunt",
+          "name": "挑衅",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/86a9677f01024f39-480.webp",
+            "full": "img/86a9677f01024f39-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4a6ed262fcdfe51a-480.webp",
+              "full": "img/4a6ed262fcdfe51a-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "IronWave",
+          "name": "铁斩波",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/d6e7182d2a0276b9-480.webp",
+            "full": "img/d6e7182d2a0276b9-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Headbutt",
+          "name": "头槌",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/95c2476420ec90bc-480.webp",
+            "full": "img/95c2476420ec90bc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b6c59da04fdcadc2-480.webp",
+              "full": "img/b6c59da04fdcadc2-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Breakthrough",
+          "name": "突破",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/0e40bcb71883be0d-480.webp",
+            "full": "img/0e40bcb71883be0d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/1084fdcb6ec3b594-480.webp",
+              "full": "img/1084fdcb6ec3b594-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "PerfectedStrike",
+          "name": "完美打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/7066abea2663b61f-480.webp",
+            "full": "img/7066abea2663b61f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4b5eedda4714b669-480.webp",
+              "full": "img/4b5eedda4714b669-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Armaments",
+          "name": "武装",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/c0d95e1eb3f9b7b3-480.webp",
+            "full": "img/c0d95e1eb3f9b7b3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9c0bad0f51dfcafc-480.webp",
+              "full": "img/9c0bad0f51dfcafc-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "BloodWall",
+          "name": "血墙",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/387c84d3645184b0-480.webp",
+            "full": "img/387c84d3645184b0-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Cinder",
+          "name": "余烬",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/b7c60656b814fad7-480.webp",
+            "full": "img/b7c60656b814fad7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SetupStrike",
+          "name": "预备打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/c4f1beaff19c1d21-480.webp",
+            "full": "img/c4f1beaff19c1d21-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/06e8ee0f31de85f3-480.webp",
+              "full": "img/06e8ee0f31de85f3-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Tremble",
+          "name": "战栗",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/fe22f7f0ce7005a7-480.webp",
+            "full": "img/fe22f7f0ce7005a7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Rampage",
+          "name": "暴走",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/87ae355d580fde57-480.webp",
+            "full": "img/87ae355d580fde57-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ForgottenRitual",
+          "name": "被遗忘的仪式",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/66f06706b3261841-480.webp",
+            "full": "img/66f06706b3261841-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "HowlFromBeyond",
+          "name": "彼岸咆哮",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/d2a73f2a326f12dd-480.webp",
+            "full": "img/d2a73f2a326f12dd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Stomp",
+          "name": "踩踏",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/430cbd4771a480be-480.webp",
+            "full": "img/430cbd4771a480be-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Cruelty",
+          "name": "残酷",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b725b3c3b3523f86-480.webp",
+            "full": "img/b725b3c3b3523f86-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/fb1da759c79eef56-480.webp",
+              "full": "img/fb1da759c79eef56-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Dismantle",
+          "name": "拆卸",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/8f5725187861ccd6-480.webp",
+            "full": "img/8f5725187861ccd6-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Blaze",
+          "name": "炽焰",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/58a3d6c2c6760f61-480.webp",
+            "full": "img/58a3d6c2c6760f61-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "InfernalBlade",
+          "name": "地狱之刃",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/6afb46b0dc4058bb-480.webp",
+            "full": "img/6afb46b0dc4058bb-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DemonicShield",
+          "name": "恶魔护盾",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/b3497b5dd8e2055f-480.webp",
+            "full": "img/b3497b5dd8e2055f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Bloodletting",
+          "name": "放血",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/ece8bccffe6bedf7-480.webp",
+            "full": "img/ece8bccffe6bedf7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "AshenStrike",
+          "name": "灰烬打击",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/92b700180cdf0b3f-480.webp",
+            "full": "img/92b700180cdf0b3f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "FlameBarrier",
+          "name": "火焰屏障",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/eb6539d3e7eba2b4-480.webp",
+            "full": "img/eb6539d3e7eba2b4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/782cf607b3262ce1-480.webp",
+              "full": "img/782cf607b3262ce1-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Pillage",
+          "name": "劫掠",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/bbb3c77451054ac0-480.webp",
+            "full": "img/bbb3c77451054ac0-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Stampede",
+          "name": "惊逃",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/5fe31609d789082a-480.webp",
+            "full": "img/5fe31609d789082a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Colossus",
+          "name": "巨像",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/1a1518cabe0a7c84-480.webp",
+            "full": "img/1a1518cabe0a7c84-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/66f036ac0cf1b7e3-480.webp",
+              "full": "img/66f036ac0cf1b7e3-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Rage",
+          "name": "狂怒",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/da6a2e0dacf02d90-480.webp",
+            "full": "img/da6a2e0dacf02d90-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Bully",
+          "name": "欺凌",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/85c1e5a280620463-480.webp",
+            "full": "img/85c1e5a280620463-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/002910ae399c0347-480.webp",
+              "full": "img/002910ae399c0347-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Outrage",
+          "name": "群情激愤",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/771a8e5c0927a72a-480.webp",
+            "full": "img/771a8e5c0927a72a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Inflame",
+          "name": "燃烧",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b9bbadb6f65a0021-480.webp",
+            "full": "img/b9bbadb6f65a0021-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/822ec10dfad9a3c8-480.webp",
+              "full": "img/822ec10dfad9a3c8-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "BurningPact",
+          "name": "燃烧契约",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/80d443c27e8e89ef-480.webp",
+            "full": "img/80d443c27e8e89ef-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Uppercut",
+          "name": "上勾拳",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/65d0b66f7e8bca9e-480.webp",
+            "full": "img/65d0b66f7e8bca9e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Rupture",
+          "name": "撕裂",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/fd19d49fd411b224-480.webp",
+            "full": "img/fd19d49fd411b224-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/ba782105b5f48e44-480.webp",
+              "full": "img/ba782105b5f48e44-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/b49034c58b0ecb4b-480.webp",
+              "full": "img/b49034c58b0ecb4b-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "FeelNoPain",
+          "name": "无惧疼痛",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ba172f74a8ab60bc-480.webp",
+            "full": "img/ba172f74a8ab60bc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b3dc0908bd2a7cad-480.webp",
+              "full": "img/b3dc0908bd2a7cad-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/12c6c6518cc59cac-480.webp",
+              "full": "img/12c6c6518cc59cac-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Unrelenting",
+          "name": "无情猛攻",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/f45af31c7b3515a3-480.webp",
+            "full": "img/f45af31c7b3515a3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "EvilEye",
+          "name": "邪眼",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/6c99b89ec339a7a5-480.webp",
+            "full": "img/6c99b89ec339a7a5-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Vicious",
+          "name": "凶恶",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/d0138ebc58dee893-480.webp",
+            "full": "img/d0138ebc58dee893-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/ac7390f1921a640f-480.webp",
+              "full": "img/ac7390f1921a640f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Whirlwind",
+          "name": "旋风斩",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/3e871514f3c1c5ed-480.webp",
+            "full": "img/3e871514f3c1c5ed-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "StoneArmor",
+          "name": "岩石铠甲",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/4c33569c08c2b8b2-480.webp",
+            "full": "img/4c33569c08c2b8b2-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "FightMe",
+          "name": "与我一战！",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/2ac03bc3007a9021-480.webp",
+            "full": "img/2ac03bc3007a9021-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/678c76cd45e97e22-480.webp",
+              "full": "img/678c76cd45e97e22-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Inferno",
+          "name": "狱火",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/403faaa97b4ef22f-480.webp",
+            "full": "img/403faaa97b4ef22f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9af476e76a1c189f-480.webp",
+              "full": "img/9af476e76a1c189f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Hemokinesis",
+          "name": "御血术",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/6d5bdf60c7f04811-480.webp",
+            "full": "img/6d5bdf60c7f04811-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Spite",
+          "name": "怨恨",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/660bee3cae1604b0-480.webp",
+            "full": "img/660bee3cae1604b0-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ExpectAFight",
+          "name": "跃跃欲试",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/8287a4a9d6de8a27-480.webp",
+            "full": "img/8287a4a9d6de8a27-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Juggling",
+          "name": "杂耍",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/24cd95211f615afd-480.webp",
+            "full": "img/24cd95211f615afd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "BattleTrance",
+          "name": "战斗专注",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/9ae9cc5dc29880c3-480.webp",
+            "full": "img/9ae9cc5dc29880c3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3f942490f3a08a77-480.webp",
+              "full": "img/3f942490f3a08a77-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "DrumOfBattle",
+          "name": "战鼓",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/5f024c56d55165dd-480.webp",
+            "full": "img/5f024c56d55165dd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3716dcf6cb4433e2-480.webp",
+              "full": "img/3716dcf6cb4433e2-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Bludgeon",
+          "name": "重锤",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/53a4fec2373ca83c-480.webp",
+            "full": "img/53a4fec2373ca83c-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SecondWind",
+          "name": "重振精神",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/61d67190614498f5-480.webp",
+            "full": "img/61d67190614498f5-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b320a049c65f0f3a-480.webp",
+              "full": "img/b320a049c65f0f3a-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Barricade",
+          "name": "壁垒",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/749eef92d203c139-480.webp",
+            "full": "img/749eef92d203c139-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "TearAsunder",
+          "name": "扯碎",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/2cf35f7e49c4955a-480.webp",
+            "full": "img/2cf35f7e49c4955a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Hellraiser",
+          "name": "地狱狂徒",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/f05164c7c9af8e0f-480.webp",
+            "full": "img/f05164c7c9af8e0f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/dba29fd680aa5aea-480.webp",
+              "full": "img/dba29fd680aa5aea-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "DemonForm",
+          "name": "恶魔形态",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/c946efb7af51fef7-480.webp",
+            "full": "img/c946efb7af51fef7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4163f14c924b86f4-480.webp",
+              "full": "img/4163f14c924b86f4-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "FiendFire",
+          "name": "恶魔之焰",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/e7827a125d6cc15f-480.webp",
+            "full": "img/e7827a125d6cc15f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "CrimsonMantle",
+          "name": "绯红披风",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/a67b721efcd87f07-480.webp",
+            "full": "img/a67b721efcd87f07-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/0f2132d5a7dbd411-480.webp",
+              "full": "img/0f2132d5a7dbd411-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Conflagration",
+          "name": "焚烧",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/600b65b9df1c2a97-480.webp",
+            "full": "img/600b65b9df1c2a97-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Aggression",
+          "name": "好勇斗狠",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/eedb76b959b43cbb-480.webp",
+            "full": "img/eedb76b959b43cbb-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DarkEmbrace",
+          "name": "黑暗之拥",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/febe52546989191d-480.webp",
+            "full": "img/febe52546989191d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/7360016df2a56ee7-480.webp",
+              "full": "img/7360016df2a56ee7-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Offering",
+          "name": "祭品",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/38d740ed59ded320-480.webp",
+            "full": "img/38d740ed59ded320-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9cc16c19ee31bfc5-480.webp",
+              "full": "img/9cc16c19ee31bfc5-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/2f8b84e86a84020c-480.webp",
+              "full": "img/2f8b84e86a84020c-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Unmovable",
+          "name": "坚定不移",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/be1798685ba45b62-480.webp",
+            "full": "img/be1798685ba45b62-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3453685afdd4ff63-480.webp",
+              "full": "img/3453685afdd4ff63-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Feed",
+          "name": "狂宴",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/cfee27b6df8cfb98-480.webp",
+            "full": "img/cfee27b6df8cfb98-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Impervious",
+          "name": "岿然不动",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/8cff78a268164f47-480.webp",
+            "full": "img/8cff78a268164f47-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/7d30c41bef6aaff9-480.webp",
+              "full": "img/7d30c41bef6aaff9-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/00c704b8cf9bb492-480.webp",
+              "full": "img/00c704b8cf9bb492-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Brand",
+          "name": "烙印",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/0faaa2ff857ecedd-480.webp",
+            "full": "img/0faaa2ff857ecedd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "OneTwoPunch",
+          "name": "连环拳",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/d6823fc104d16a2f-480.webp",
+            "full": "img/d6823fc104d16a2f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Mangle",
+          "name": "凌虐",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/c4f519da6588c48f-480.webp",
+            "full": "img/c4f519da6588c48f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "PactsEnd",
+          "name": "契约终结",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/ffde0e6f82acf3bf-480.webp",
+            "full": "img/ffde0e6f82acf3bf-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Cascade",
+          "name": "倾泻",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/5c4530d1785e1332-480.webp",
+            "full": "img/5c4530d1785e1332-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Tank",
+          "name": "肉盾",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/1530a9977cb6d78e-480.webp",
+            "full": "img/1530a9977cb6d78e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "NotYet",
+          "name": "时候未到",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/21941d8777422715-480.webp",
+            "full": "img/21941d8777422715-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/6d7cafab4e28629f-480.webp",
+              "full": "img/6d7cafab4e28629f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Juggernaut",
+          "name": "势不可当",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/b0a506f59505e2b2-480.webp",
+            "full": "img/b0a506f59505e2b2-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Stoke",
+          "name": "添柴",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/61f3e169768eda9a-480.webp",
+            "full": "img/61f3e169768eda9a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/71400ae40a3cd0c2-480.webp",
+              "full": "img/71400ae40a3cd0c2-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Thrash",
+          "name": "痛殴",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/d35ae52d87e081ef-480.webp",
+            "full": "img/d35ae52d87e081ef-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Midnight",
+          "name": "午夜",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/247de5d17e1cc764-480.webp",
+            "full": "img/247de5d17e1cc764-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/eab22d804de0a6ae-480.webp",
+              "full": "img/eab22d804de0a6ae-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Pyre",
+          "name": "薪火之源",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/b3316be500e1cca7-480.webp",
+            "full": "img/b3316be500e1cca7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "PrimalForce",
+          "name": "原始力量",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/ffa44437e938297e-480.webp",
+            "full": "img/ffa44437e938297e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Dominate",
+          "name": "主宰",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/ae0778ca40e4204f-480.webp",
+            "full": "img/ae0778ca40e4204f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Corruption",
+          "name": "腐化",
+          "type": "power",
+          "rarity": "ancient",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ded1aecf29cc77ba-480.webp",
+            "full": "img/ded1aecf29cc77ba-1000.webp",
+            "w": 606,
+            "h": 852
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/48fbb6f46f50f406-480.webp",
+              "full": "img/48fbb6f46f50f406-1000.webp",
+              "w": 606,
+              "h": 852
+            }
+          ]
+        },
+        {
+          "id": "Break",
+          "name": "破击",
+          "type": "attack",
+          "rarity": "ancient",
+          "status": "original",
+          "original": {
+            "thumb": "img/bed2362841f8d822-480.webp",
+            "full": "img/bed2362841f8d822-1000.webp",
+            "w": 606,
+            "h": 852
+          },
+          "art": []
+        }
+      ]
+    },
+    {
+      "modId": "NecrobinderFemPortraits",
+      "className": "亡灵契约师",
+      "title": "卡面娘化 - 亡灵契约师",
+      "description": "一个骨妹卡图替换 mod，将卡面里的骨妹替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
+      "version": "v1.1.0",
+      "cover": {
+        "thumb": "img/b8c13e3df0fc4332-480.webp",
+        "full": "img/b8c13e3df0fc4332-1000.webp",
+        "w": 400,
+        "h": 400
+      },
+      "links": {
+        "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3747767062",
+        "nexus": "https://www.nexusmods.com/slaythespire2/mods/936"
+      },
+      "stats": {
+        "total": 92,
+        "anime": 40
+      },
+      "cards": [
+        {
+          "id": "Unleash",
+          "name": "出击",
+          "type": "attack",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/133eaf3226c015ee-480.webp",
+            "full": "img/133eaf3226c015ee-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/65b6bada6b506c34-480.webp",
+              "full": "img/65b6bada6b506c34-1000.webp",
+              "w": 1000,
+              "h": 722
+            }
+          ]
+        },
+        {
+          "id": "StrikeNecrobinder",
+          "name": "打击",
+          "type": "attack",
+          "rarity": "basic",
+          "status": "original",
+          "original": {
+            "thumb": "img/92723ac1369e6358-480.webp",
+            "full": "img/92723ac1369e6358-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DefendNecrobinder",
+          "name": "防御",
+          "type": "skill",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b9b2910509364be7-480.webp",
+            "full": "img/b9b2910509364be7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c8f066aa88032475-480.webp",
+              "full": "img/c8f066aa88032475-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Bodyguard",
+          "name": "护卫",
+          "type": "skill",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/7ee1200f89e99bfa-480.webp",
+            "full": "img/7ee1200f89e99bfa-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a10a4672dee877e0-480.webp",
+              "full": "img/a10a4672dee877e0-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Scourge",
+          "name": "鞭打",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/dbafca280fbaa954-480.webp",
+            "full": "img/dbafca280fbaa954-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3bd910a14f2c4560-480.webp",
+              "full": "img/3bd910a14f2c4560-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Reave",
+          "name": "剥夺",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/6985779461db0b5b-480.webp",
+            "full": "img/6985779461db0b5b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Sow",
+          "name": "播种",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/9b7f3d86decbe6da-480.webp",
+            "full": "img/9b7f3d86decbe6da-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/dc9aaaba259fc231-480.webp",
+              "full": "img/dc9aaaba259fc231-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Poke",
+          "name": "戳击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/669e0ce9ed93db42-480.webp",
+            "full": "img/669e0ce9ed93db42-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Defile",
+          "name": "玷污",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/5be0b036aa9cf062-480.webp",
+            "full": "img/5be0b036aa9cf062-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SculptingStrike",
+          "name": "雕琢打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/3c585c67ae7e12b4-480.webp",
+            "full": "img/3c585c67ae7e12b4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Graveblast",
+          "name": "坟冢爆射",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/fb6e7bc8d0f73a15-480.webp",
+            "full": "img/fb6e7bc8d0f73a15-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4a017894653a0bed-480.webp",
+              "full": "img/4a017894653a0bed-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "NegativePulse",
+          "name": "负能量脉冲",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/c6487d4b9f07258b-480.webp",
+            "full": "img/c6487d4b9f07258b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Wisp",
+          "name": "鬼火",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/4f50132a5dd54ea1-480.webp",
+            "full": "img/4f50132a5dd54ea1-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Invoke",
+          "name": "唤起",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/cee45372621d1c0b-480.webp",
+            "full": "img/cee45372621d1c0b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c7e55ecc4cdc5f1c-480.webp",
+              "full": "img/c7e55ecc4cdc5f1c-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "BlightStrike",
+          "name": "荒疫打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/66042c7eec92ceab-480.webp",
+            "full": "img/66042c7eec92ceab-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Fear",
+          "name": "恐惧",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/d54d0560e9cdf911-480.webp",
+            "full": "img/d54d0560e9cdf911-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a140c89399126584-480.webp",
+              "full": "img/a140c89399126584-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Afterlife",
+          "name": "来生",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/892d465ac5d43c44-480.webp",
+            "full": "img/892d465ac5d43c44-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DrainPower",
+          "name": "能量汲取",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/6aaf5dc194b39d94-480.webp",
+            "full": "img/6aaf5dc194b39d94-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Reap",
+          "name": "收割",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/acb40d6756d1f1e9-480.webp",
+            "full": "img/acb40d6756d1f1e9-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/07f3781a7209d36f-480.webp",
+              "full": "img/07f3781a7209d36f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "GraveWarden",
+          "name": "守墓人",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/65efe6b67937450a-480.webp",
+            "full": "img/65efe6b67937450a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/421338109b9c034d-480.webp",
+              "full": "img/421338109b9c034d-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Defy",
+          "name": "违逆",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/2512990c0ccca5c6-480.webp",
+            "full": "img/2512990c0ccca5c6-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/214f469e84e21390-480.webp",
+              "full": "img/214f469e84e21390-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "PullAggro",
+          "name": "吸引仇恨",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/1d2b8b2a7e4d6913-480.webp",
+            "full": "img/1d2b8b2a7e4d6913-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Snap",
+          "name": "响指",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/71131ad08a9d50d0-480.webp",
+            "full": "img/71131ad08a9d50d0-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Flatten",
+          "name": "重压",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/6b3757854faca684-480.webp",
+            "full": "img/6b3757854faca684-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "CaptureSpirit",
+          "name": "捕捉灵魂",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/aad6f3e204027401-480.webp",
+            "full": "img/aad6f3e204027401-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/16908dbd3208c5b1-480.webp",
+              "full": "img/16908dbd3208c5b1-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Veilpiercer",
+          "name": "刺破帷幕",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/4636f03766270f8f-480.webp",
+            "full": "img/4636f03766270f8f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Debilitate",
+          "name": "摧残",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/9c61e94450078247-480.webp",
+            "full": "img/9c61e94450078247-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Countdown",
+          "name": "倒数计时",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/66fbf8bfe31b88c9-480.webp",
+            "full": "img/66fbf8bfe31b88c9-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "RightHandHand",
+          "name": "得力助手",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/64c36b95333d513d-480.webp",
+            "full": "img/64c36b95333d513d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2573f81e4bc7f5b2-480.webp",
+              "full": "img/2573f81e4bc7f5b2-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Shroud",
+          "name": "厄运之衣",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/59e024572dc9e710-480.webp",
+            "full": "img/59e024572dc9e710-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/0c91f490ec7f82cb-480.webp",
+              "full": "img/0c91f490ec7f82cb-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Putrefy",
+          "name": "腐败",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/1c379dd33315498e-480.webp",
+            "full": "img/1c379dd33315498e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Calcify",
+          "name": "钙化",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/989b0f403c6a1e92-480.webp",
+            "full": "img/989b0f403c6a1e92-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "LegionOfBone",
+          "name": "骸骨军团",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/9c301592815c2045-480.webp",
+            "full": "img/9c301592815c2045-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "HighFive",
+          "name": "击掌",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/8a685152ab2faead-480.webp",
+            "full": "img/8a685152ab2faead-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Cleanse",
+          "name": "洁净",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/719cc8be96b5a95f-480.webp",
+            "full": "img/719cc8be96b5a95f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/5e8e1843b66703c6-480.webp",
+              "full": "img/5e8e1843b66703c6-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "SicEm",
+          "name": "紧追不放",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/cc4d0b33fe962145-480.webp",
+            "full": "img/cc4d0b33fe962145-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Haunt",
+          "name": "纠缠",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/add911b3bc15295e-480.webp",
+            "full": "img/add911b3bc15295e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Soulbound",
+          "name": "灵魂绑定",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/bfb68efa2824f213-480.webp",
+            "full": "img/bfb68efa2824f213-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Parse",
+          "name": "领会",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/a0b9b7ae7066ad7a-480.webp",
+            "full": "img/a0b9b7ae7066ad7a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/6c5c2d966a765740-480.webp",
+              "full": "img/6c5c2d966a765740-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Bury",
+          "name": "埋葬",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/31d7e6d7901c8041-480.webp",
+            "full": "img/31d7e6d7901c8041-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Rattle",
+          "name": "猛晃",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/ccfc063dbe656d0a-480.webp",
+            "full": "img/ccfc063dbe656d0a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Severance",
+          "name": "切断",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/32b1ff74bf29680b-480.webp",
+            "full": "img/32b1ff74bf29680b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Dredge",
+          "name": "清淤",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/36c277dfe74c5a72-480.webp",
+            "full": "img/36c277dfe74c5a72-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f6ed28b29dcabe56-480.webp",
+              "full": "img/f6ed28b29dcabe56-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Fetch",
+          "name": "取回",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/921b215fbf560aea-480.webp",
+            "full": "img/921b215fbf560aea-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "EnfeeblingTouch",
+          "name": "弱化之触",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/9adf77dc34321437-480.webp",
+            "full": "img/9adf77dc34321437-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Pagestorm",
+          "name": "书页风暴",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ca8e0e0aa6733e61-480.webp",
+            "full": "img/ca8e0e0aa6733e61-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/8beaf0a03d83c783-480.webp",
+              "full": "img/8beaf0a03d83c783-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Deathbringer",
+          "name": "死亡使者",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/6db840668732c5cd-480.webp",
+            "full": "img/6db840668732c5cd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/04479eecb92013c5-480.webp",
+              "full": "img/04479eecb92013c5-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "DeathMarch",
+          "name": "死亡行军",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/da17e57816be7e7f-480.webp",
+            "full": "img/da17e57816be7e7f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DeathsDoor",
+          "name": "死亡之门",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ca88c6070c2c73f1-480.webp",
+            "full": "img/ca88c6070c2c73f1-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/40e2c5d888cbf198-480.webp",
+              "full": "img/40e2c5d888cbf198-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "DanseMacabre",
+          "name": "死亡之舞",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/1b0c491b1cf7bb31-480.webp",
+            "full": "img/1b0c491b1cf7bb31-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b8f6157339c253e2-480.webp",
+              "full": "img/b8f6157339c253e2-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "BoneShards",
+          "name": "碎骨",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/ebc5e2196a9a1997-480.webp",
+            "full": "img/ebc5e2196a9a1997-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Delay",
+          "name": "拖延",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/26c054c465572b2e-480.webp",
+            "full": "img/26c054c465572b2e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/be076deaf805adf7-480.webp",
+              "full": "img/be076deaf805adf7-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Dirge",
+          "name": "挽歌",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/a8c7045d74d55e07-480.webp",
+            "full": "img/a8c7045d74d55e07-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b694c205f2893442-480.webp",
+              "full": "img/b694c205f2893442-1000.webp",
+              "w": 1000,
+              "h": 800
+            },
+            {
+              "kind": "variant",
+              "label": "异画 1",
+              "thumb": "img/37a45c5b39d5f33c-480.webp",
+              "full": "img/37a45c5b39d5f33c-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "PullFromBelow",
+          "name": "亡魂牵引",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/93b4c7d5a89ebc8b-480.webp",
+            "full": "img/93b4c7d5a89ebc8b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "NoEscape",
+          "name": "无处可逃",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/279c505c4a288000-480.webp",
+            "full": "img/279c505c4a288000-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SleightOfFlesh",
+          "name": "血肉戏法",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/7036e74a9e7c11e4-480.webp",
+            "full": "img/7036e74a9e7c11e4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Melancholy",
+          "name": "忧郁",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/3009861f2220f1a4-480.webp",
+            "full": "img/3009861f2220f1a4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/890d25bababee560-480.webp",
+              "full": "img/890d25bababee560-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Underworld",
+          "name": "幽冥之界",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/c4ecfb4fecdde5b1-480.webp",
+            "full": "img/c4ecfb4fecdde5b1-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2f61712c912bf252-480.webp",
+              "full": "img/2f61712c912bf252-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Friendship",
+          "name": "友谊",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/8a22b0b28ec744ee-480.webp",
+            "full": "img/8a22b0b28ec744ee-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "BorrowedTime",
+          "name": "预借时间",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/c22398908a776963-480.webp",
+            "full": "img/c22398908a776963-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/0a8240da23f4be1b-480.webp",
+              "full": "img/0a8240da23f4be1b-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Spur",
+          "name": "增生",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/498db9d12b55b018-480.webp",
+            "full": "img/498db9d12b55b018-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/fc5df5e0324cb2b0-480.webp",
+              "full": "img/fc5df5e0324cb2b0-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Lethality",
+          "name": "致死性",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/aad1ba444ad2ed1b-480.webp",
+            "full": "img/aad1ba444ad2ed1b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2c860cbfa941fea5-480.webp",
+              "full": "img/2c860cbfa941fea5-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "GlimpseBeyond",
+          "name": "彼岸一瞥",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/a19b52398424a8b5-480.webp",
+            "full": "img/a19b52398424a8b5-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Undeath",
+          "name": "不死",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/7f4e545483b08263-480.webp",
+            "full": "img/7f4e545483b08263-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/95be499121bc4461-480.webp",
+              "full": "img/95be499121bc4461-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "Cacophony",
+          "name": "不谐合曲",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/1301045e84e6c304-480.webp",
+            "full": "img/1301045e84e6c304-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "TimesUp",
+          "name": "大限已至",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/27b608dd99c31aa7-480.webp",
+            "full": "img/27b608dd99c31aa7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/d99436ffd91f689e-480.webp",
+              "full": "img/d99436ffd91f689e-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Hang",
+          "name": "吊杀",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/d6212fe1bb3befcc-480.webp",
+            "full": "img/d6212fe1bb3befcc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Eradicate",
+          "name": "根除",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/d8a23fd3a446185e-480.webp",
+            "full": "img/d8a23fd3a446185e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Eidolon",
+          "name": "幻景",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/e61c4fb3b3f55de1-480.webp",
+            "full": "img/e61c4fb3b3f55de1-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SpiritOfAsh",
+          "name": "灰烬之灵",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/82f42a7fca1e24ca-480.webp",
+            "full": "img/82f42a7fca1e24ca-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c7ef9022e8f13eff-480.webp",
+              "full": "img/c7ef9022e8f13eff-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Seance",
+          "name": "降灵",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/5a857a4e81e09529-480.webp",
+            "full": "img/5a857a4e81e09529-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Neurosurge",
+          "name": "精神过载",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/04a06dcb87c1650e-480.webp",
+            "full": "img/04a06dcb87c1650e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9d603d46ceaacf90-480.webp",
+              "full": "img/9d603d46ceaacf90-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "TheScythe",
+          "name": "巨镰",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/cd6f11d034d36562-480.webp",
+            "full": "img/cd6f11d034d36562-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b2902ca8d999d894-480.webp",
+              "full": "img/b2902ca8d999d894-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Misery",
+          "name": "苦难",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/5201675a9f48e1f7-480.webp",
+            "full": "img/5201675a9f48e1f7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SoulStorm",
+          "name": "灵魂风暴",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/d188d850d4208931-480.webp",
+            "full": "img/d188d850d4208931-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/7bf5a8768e029a5c-480.webp",
+              "full": "img/7bf5a8768e029a5c-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "Demesne",
+          "name": "领域",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/16c1b2047599f957-480.webp",
+            "full": "img/16c1b2047599f957-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SharedFate",
+          "name": "命运同担",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/c864614ab5361a1b-480.webp",
+            "full": "img/c864614ab5361a1b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "EndOfDays",
+          "name": "末日降临",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/bcf14bcfdcc82e43-480.webp",
+            "full": "img/bcf14bcfdcc82e43-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "BansheesCry",
+          "name": "女妖之嚎",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/5a72237c66dde107-480.webp",
+            "full": "img/5a72237c66dde107-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/355c69205d9a66dd-480.webp",
+              "full": "img/355c69205d9a66dd-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "SentryMode",
+          "name": "哨卫模式",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/e59498e624a82580-480.webp",
+            "full": "img/e59498e624a82580-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ReaperForm",
+          "name": "死神形态",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/55a3cb1a48257cf0-480.webp",
+            "full": "img/55a3cb1a48257cf0-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Reanimate",
+          "name": "死者苏生",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/47b96b0ef5e3a8bf-480.webp",
+            "full": "img/47b96b0ef5e3a8bf-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DevourLife",
+          "name": "吞噬生命",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/957f5c302f6b4182-480.webp",
+            "full": "img/957f5c302f6b4182-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "NecroMastery",
+          "name": "亡灵精通",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/7dca9f71a5f7b355-480.webp",
+            "full": "img/7dca9f71a5f7b355-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Sacrifice",
+          "name": "牺牲",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/7bb75e600db0b11e-480.webp",
+            "full": "img/7bb75e600db0b11e-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/672981d2f6a6a491-480.webp",
+              "full": "img/672981d2f6a6a491-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "CallOfTheVoid",
+          "name": "虚空之唤",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/e39be90a0fc5dc53-480.webp",
+            "full": "img/e39be90a0fc5dc53-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/af5c675c3138e9b9-480.webp",
+              "full": "img/af5c675c3138e9b9-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Oblivion",
+          "name": "湮灭",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/c8eb217018f7c609-480.webp",
+            "full": "img/c8eb217018f7c609-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Squeeze",
+          "name": "榨取",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/d5f1b8b55624833b-480.webp",
+            "full": "img/d5f1b8b55624833b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Transfigure",
+          "name": "重构",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/34fb32a478e82780-480.webp",
+            "full": "img/34fb32a478e82780-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2bf981ff114aae4e-480.webp",
+              "full": "img/2bf981ff114aae4e-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "ForbiddenGrimoire",
+          "name": "禁忌魔典",
+          "type": "power",
+          "rarity": "ancient",
+          "status": "original",
+          "original": {
+            "thumb": "img/499f98e5ece02628-480.webp",
+            "full": "img/499f98e5ece02628-1000.webp",
+            "w": 606,
+            "h": 852
+          },
+          "art": []
+        },
+        {
+          "id": "Protector",
+          "name": "守护者",
+          "type": "attack",
+          "rarity": "ancient",
+          "status": "anime",
+          "original": {
+            "thumb": "img/592e5bd4fa1f22fd-480.webp",
+            "full": "img/592e5bd4fa1f22fd-1000.webp",
+            "w": 606,
+            "h": 852
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/0b2c10acbb6bef95-480.webp",
+              "full": "img/0b2c10acbb6bef95-1000.webp",
+              "w": 606,
+              "h": 852
+            }
+          ]
+        },
+        {
+          "id": "CurseOfTheBell",
+          "name": "铃铛的诅咒",
+          "type": "curse",
+          "rarity": "curse",
+          "status": "anime",
+          "original": {
+            "thumb": "img/936cd87ecf896c65-480.webp",
+            "full": "img/936cd87ecf896c65-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/25c0a01878136e69-480.webp",
+              "full": "img/25c0a01878136e69-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modId": "RegentFemPortraits",
+      "className": "储君",
+      "title": "卡面娘化 - 储君",
+      "description": "一个储君卡图替换 mod，将卡面里的君宝替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
+      "version": "v1.1.2",
+      "cover": {
+        "thumb": "img/8a18c88538fc9c9b-480.webp",
+        "full": "img/8a18c88538fc9c9b-1000.webp",
+        "w": 400,
+        "h": 400
+      },
+      "links": {
+        "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3747751411",
+        "nexus": "https://www.nexusmods.com/slaythespire2/mods/760"
+      },
+      "stats": {
+        "total": 95,
+        "anime": 61
+      },
+      "cards": [
+        {
+          "id": "Venerate",
+          "name": "崇拜",
+          "type": "skill",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/97b4add75ea85276-480.webp",
+            "full": "img/97b4add75ea85276-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2e1df0b1f29f6cd4-480.webp",
+              "full": "img/2e1df0b1f29f6cd4-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "StrikeRegent",
+          "name": "打击",
+          "type": "attack",
+          "rarity": "basic",
+          "status": "original",
+          "original": {
+            "thumb": "img/5c03ee34dba1bf0d-480.webp",
+            "full": "img/5c03ee34dba1bf0d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "DefendRegent",
+          "name": "防御",
+          "type": "skill",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/7f69d535a4bdef4d-480.webp",
+            "full": "img/7f69d535a4bdef4d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c63b4ff7f42508e9-480.webp",
+              "full": "img/c63b4ff7f42508e9-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/8b2e958a743f7896-480.webp",
+              "full": "img/8b2e958a743f7896-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "FallingStar",
+          "name": "陨星",
+          "type": "attack",
+          "rarity": "basic",
+          "status": "anime",
+          "original": {
+            "thumb": "img/c6dfff4e9f73be22-480.webp",
+            "full": "img/c6dfff4e9f73be22-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/5242e4285c4317ed-480.webp",
+              "full": "img/5242e4285c4317ed-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "RefineBlade",
+          "name": "淬炼刀刃",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ff45d2395c23d5c7-480.webp",
+            "full": "img/ff45d2395c23d5c7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/e9cb0454814fc0e3-480.webp",
+              "full": "img/e9cb0454814fc0e3-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/d3d32fc507cea00f-480.webp",
+              "full": "img/d3d32fc507cea00f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "PhotonCut",
+          "name": "光子切割",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/dde2df3fc19489ff-480.webp",
+            "full": "img/dde2df3fc19489ff-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "KnowThyPlace",
+          "name": "何人僭越",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/c2fcd4db2f4fe4c2-480.webp",
+            "full": "img/c2fcd4db2f4fe4c2-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Glow",
+          "name": "辉光",
+          "type": "skill",
+          "rarity": "common",
+          "status": "legacy",
+          "original": {
+            "thumb": "img/ae54dd21d3703177-480.webp",
+            "full": "img/ae54dd21d3703177-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/6a9e316d722a5fc9-480.webp",
+              "full": "img/6a9e316d722a5fc9-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Glitterstream",
+          "name": "流光溢彩",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/834d7e0ae159bc18-480.webp",
+            "full": "img/834d7e0ae159bc18-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/35836c487eeaa427-480.webp",
+              "full": "img/35836c487eeaa427-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "CollisionCourse",
+          "name": "碰撞轨迹",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/c090787c938c89cd-480.webp",
+            "full": "img/c090787c938c89cd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "CloakOfStars",
+          "name": "群星斗篷",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/108e3aa2f23f6cbc-480.webp",
+            "full": "img/108e3aa2f23f6cbc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/dd1998639ac87c85-480.webp",
+              "full": "img/dd1998639ac87c85-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/b81f5d9519487074-480.webp",
+              "full": "img/b81f5d9519487074-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "GatherLight",
+          "name": "收集光辉",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/59f7107dac9dd251-480.webp",
+            "full": "img/59f7107dac9dd251-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4581bc715e9b92ec-480.webp",
+              "full": "img/4581bc715e9b92ec-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "SolarStrike",
+          "name": "太阳打击",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/a99fca837ea29b57-480.webp",
+            "full": "img/a99fca837ea29b57-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "CelestialMight",
+          "name": "天穹之力",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/9d680b5cea8fb5b3-480.webp",
+            "full": "img/9d680b5cea8fb5b3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/58bd36e3ea1369ef-480.webp",
+              "full": "img/58bd36e3ea1369ef-1000.webp",
+              "w": 1000,
+              "h": 780
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/66666a0a49cdfba5-480.webp",
+              "full": "img/66666a0a49cdfba5-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Begone",
+          "name": "下去！",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/12b8528f62f6c12f-480.webp",
+            "full": "img/12b8528f62f6c12f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9aaa36c6f2cfa17e-480.webp",
+              "full": "img/9aaa36c6f2cfa17e-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "CrushUnder",
+          "name": "下砸",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/37b60f1833ef6920-480.webp",
+            "full": "img/37b60f1833ef6920-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/06d329a1dbc36dbc-480.webp",
+              "full": "img/06d329a1dbc36dbc-1000.webp",
+              "w": 1000,
+              "h": 824
+            }
+          ]
+        },
+        {
+          "id": "CrescentSpear",
+          "name": "新月长矛",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/96ad46fafa328a98-480.webp",
+            "full": "img/96ad46fafa328a98-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "AstralPulse",
+          "name": "星界脉冲",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/33e5e4f29a1d09f2-480.webp",
+            "full": "img/33e5e4f29a1d09f2-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Patter",
+          "name": "星星点点",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/32336523dc4af212-480.webp",
+            "full": "img/32336523dc4af212-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/fceb3af2c571193a-480.webp",
+              "full": "img/fceb3af2c571193a-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "GuidingStar",
+          "name": "引导之星",
+          "type": "attack",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/893b36129d71ce8f-480.webp",
+            "full": "img/893b36129d71ce8f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "HiddenCache",
+          "name": "隐秘藏品",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/7a65eac4f2281efb-480.webp",
+            "full": "img/7a65eac4f2281efb-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "CosmicIndifference",
+          "name": "宇宙冷漠",
+          "type": "skill",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/840567adb3464987-480.webp",
+            "full": "img/840567adb3464987-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/64c2ee092e1e5d9c-480.webp",
+              "full": "img/64c2ee092e1e5d9c-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "WroughtInWar",
+          "name": "战火铸就",
+          "type": "attack",
+          "rarity": "common",
+          "status": "anime",
+          "original": {
+            "thumb": "img/48ab995effb4519f-480.webp",
+            "full": "img/48ab995effb4519f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/cea7383ef401c11f-480.webp",
+              "full": "img/cea7383ef401c11f-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "SpoilsOfBattle",
+          "name": "战利品",
+          "type": "skill",
+          "rarity": "common",
+          "status": "original",
+          "original": {
+            "thumb": "img/7aa1b01f70004350-480.webp",
+            "full": "img/7aa1b01f70004350-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "PaleBlueDot",
+          "name": "暗淡蓝点",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/6781fc520aec3592-480.webp",
+            "full": "img/6781fc520aec3592-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/1d57aee5dd7f477f-480.webp",
+              "full": "img/1d57aee5dd7f477f-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Hegemony",
+          "name": "霸权",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ea6a6cc2073ef761-480.webp",
+            "full": "img/ea6a6cc2073ef761-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/d03fdbbf25c1ed4f-480.webp",
+              "full": "img/d03fdbbf25c1ed4f-1000.webp",
+              "w": 1000,
+              "h": 824
+            }
+          ]
+        },
+        {
+          "id": "Supermassive",
+          "name": "超质量体",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/8989dba846a20511-480.webp",
+            "full": "img/8989dba846a20511-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a1eda4590d9c62d3-480.webp",
+              "full": "img/a1eda4590d9c62d3-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Charge",
+          "name": "冲锋！！",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/5d994b5f977b0587-480.webp",
+            "full": "img/5d994b5f977b0587-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/175eeebf4a222803-480.webp",
+              "full": "img/175eeebf4a222803-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/8e8f6c1fdbe989d9-480.webp",
+              "full": "img/8e8f6c1fdbe989d9-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Plot",
+          "name": "筹划",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/c5430424ea5b2d65-480.webp",
+            "full": "img/c5430424ea5b2d65-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "PillarOfCreation",
+          "name": "创世之柱",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/1b9d6258dcc224f4-480.webp",
+            "full": "img/1b9d6258dcc224f4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/cc3c7a7419a55c34-480.webp",
+              "full": "img/cc3c7a7419a55c34-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Reflect",
+          "name": "倒映",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/e65a4deb5c1bc4c9-480.webp",
+            "full": "img/e65a4deb5c1bc4c9-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Terraforming",
+          "name": "地形改造",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b2adc45a534c13cd-480.webp",
+            "full": "img/b2adc45a534c13cd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/88e60184272911df-480.webp",
+              "full": "img/88e60184272911df-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Monologue",
+          "name": "独白",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/d73de43b3257322f-480.webp",
+            "full": "img/d73de43b3257322f-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/e0b4fc58633c9555-480.webp",
+              "full": "img/e0b4fc58633c9555-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Radiate",
+          "name": "辐射",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/b3d8b847fe758e47-480.webp",
+            "full": "img/b3d8b847fe758e47-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/19a3786e318fbfbc-480.webp",
+              "full": "img/19a3786e318fbfbc-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Resonance",
+          "name": "共鸣",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/bdfe24b1e1be0bdc-480.webp",
+            "full": "img/bdfe24b1e1be0bdc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/10bb0dd60af1a972-480.webp",
+              "full": "img/10bb0dd60af1a972-1000.webp",
+              "w": 1000,
+              "h": 824
+            }
+          ]
+        },
+        {
+          "id": "SpectrumShift",
+          "name": "光谱偏移",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/47953b71134de157-480.webp",
+            "full": "img/47953b71134de157-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "BlackHole",
+          "name": "黑洞",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/c5ada78c619a1176-480.webp",
+            "full": "img/c5ada78c619a1176-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Orbit",
+          "name": "环绕轨道",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/f5b8aa6cf7dadeeb-480.webp",
+            "full": "img/f5b8aa6cf7dadeeb-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Convergence",
+          "name": "汇流",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/83dc92efc8f38662-480.webp",
+            "full": "img/83dc92efc8f38662-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/23f5f4443385defc-480.webp",
+              "full": "img/23f5f4443385defc-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "GammaBlast",
+          "name": "伽马爆破",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/335e12fc9f0b6fc3-480.webp",
+            "full": "img/335e12fc9f0b6fc3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/12e8acb79924cc9f-480.webp",
+              "full": "img/12e8acb79924cc9f-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "KnockoutBlow",
+          "name": "决胜一击",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/f1a5d232d55af03a-480.webp",
+            "full": "img/f1a5d232d55af03a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/6ed699bc1f6603c0-480.webp",
+              "full": "img/6ed699bc1f6603c0-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "ManifestAuthority",
+          "name": "君权自授",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/f2791a7744b78baa-480.webp",
+            "full": "img/f2791a7744b78baa-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/84e1c1dec3fc63eb-480.webp",
+              "full": "img/84e1c1dec3fc63eb-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "Largesse",
+          "name": "慷慨捐助",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/72f004e3e3f92cb8-480.webp",
+            "full": "img/72f004e3e3f92cb8-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Quasar",
+          "name": "类星体",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/fbe9900fe507bf1a-480.webp",
+            "full": "img/fbe9900fe507bf1a-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c4c74f8da16332ca-480.webp",
+              "full": "img/c4c74f8da16332ca-1000.webp",
+              "w": 1000,
+              "h": 765
+            }
+          ]
+        },
+        {
+          "id": "ParticleWall",
+          "name": "粒子墙",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/9384ea934ef6bbb6-480.webp",
+            "full": "img/9384ea934ef6bbb6-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ShiningStrike",
+          "name": "明耀打击",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/dc37ddb9442f1084-480.webp",
+            "full": "img/dc37ddb9442f1084-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/73b3ebe1d4554e31-480.webp",
+              "full": "img/73b3ebe1d4554e31-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "Constellation",
+          "name": "群星荟萃",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/3bd4a5a3f5771d92-480.webp",
+            "full": "img/3bd4a5a3f5771d92-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ChildOfTheStars",
+          "name": "群星之子",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/46c4ec2e26ec29d9-480.webp",
+            "full": "img/46c4ec2e26ec29d9-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9543cfb35511294a-480.webp",
+              "full": "img/9543cfb35511294a-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Furnace",
+          "name": "熔炉",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/fd97122bcb87efe8-480.webp",
+            "full": "img/fd97122bcb87efe8-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "RoyalGamble",
+          "name": "胜券在王",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/6b33097aaa997621-480.webp",
+            "full": "img/6b33097aaa997621-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/23c68ca1dcc9cc5c-480.webp",
+              "full": "img/23c68ca1dcc9cc5c-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "KinglyPunch",
+          "name": "王者之拳",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/bcb5eb765a23defd-480.webp",
+            "full": "img/bcb5eb765a23defd-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3ff1d4e8e1365734-480.webp",
+              "full": "img/3ff1d4e8e1365734-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "KinglyKick",
+          "name": "王者之踢",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/fc1ca485cb4d3853-480.webp",
+            "full": "img/fc1ca485cb4d3853-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/ac150afbc0cb0a40-480.webp",
+              "full": "img/ac150afbc0cb0a40-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Glimmer",
+          "name": "微光",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/2394ff38834a66ae-480.webp",
+            "full": "img/2394ff38834a66ae-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/531a3032a1838bdd-480.webp",
+              "full": "img/531a3032a1838bdd-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Stardust",
+          "name": "星尘",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/679caf1c896072da-480.webp",
+            "full": "img/679caf1c896072da-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/6a65b69dd0ed3679-480.webp",
+              "full": "img/6a65b69dd0ed3679-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Alignment",
+          "name": "星位序列",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/113a04e39f0848d3-480.webp",
+            "full": "img/113a04e39f0848d3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Prophesize",
+          "name": "预言",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/3f41944ae8becc54-480.webp",
+            "full": "img/3f41944ae8becc54-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/bce5cf582648102b-480.webp",
+              "full": "img/bce5cf582648102b-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/bd9c6e8eb6cc5eb5-480.webp",
+              "full": "img/bd9c6e8eb6cc5eb5-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "LunarBlast",
+          "name": "月面射击",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/4c12668c847bf5e3-480.webp",
+            "full": "img/4c12668c847bf5e3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Devastate",
+          "name": "葬送",
+          "type": "attack",
+          "rarity": "uncommon",
+          "status": "original",
+          "original": {
+            "thumb": "img/c81acc8370f229e4-480.webp",
+            "full": "img/c81acc8370f229e4-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Parry",
+          "name": "招架",
+          "type": "power",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/4fb1e23278dfac61-480.webp",
+            "full": "img/4fb1e23278dfac61-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4719a8f19e9e8295-480.webp",
+              "full": "img/4719a8f19e9e8295-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Conqueror",
+          "name": "征服者",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/97bbb341a97273b6-480.webp",
+            "full": "img/97bbb341a97273b6-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f1831cd87487187b-480.webp",
+              "full": "img/f1831cd87487187b-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "SummonForth",
+          "name": "征召上前",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ed1793f449f610e7-480.webp",
+            "full": "img/ed1793f449f610e7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/6708a1f496f0503a-480.webp",
+              "full": "img/6708a1f496f0503a-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Bulwark",
+          "name": "铸墙",
+          "type": "skill",
+          "rarity": "uncommon",
+          "status": "anime",
+          "original": {
+            "thumb": "img/29d4cf14a5d584fa-480.webp",
+            "full": "img/29d4cf14a5d584fa-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f9d6ae24a697bfe1-480.webp",
+              "full": "img/f9d6ae24a697bfe1-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/87a8b1e3c820b27d-480.webp",
+              "full": "img/87a8b1e3c820b27d-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Tyranny",
+          "name": "暴政",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/344cc1ea6c8d594b-480.webp",
+            "full": "img/344cc1ea6c8d594b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c7a7b81c2147e409-480.webp",
+              "full": "img/c7a7b81c2147e409-1000.webp",
+              "w": 1000,
+              "h": 778
+            },
+            {
+              "kind": "variant",
+              "label": "异画 1",
+              "thumb": "img/752ab8d8dcd75599-480.webp",
+              "full": "img/752ab8d8dcd75599-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "HeirloomHammer",
+          "name": "传承之锤",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/cdae493b3f78d5dc-480.webp",
+            "full": "img/cdae493b3f78d5dc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/477b8e4d34800199-480.webp",
+              "full": "img/477b8e4d34800199-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Genesis",
+          "name": "创世纪",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/55dab13cdd70712c-480.webp",
+            "full": "img/55dab13cdd70712c-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f6c4f00a1b844806-480.webp",
+              "full": "img/f6c4f00a1b844806-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "HammerTime",
+          "name": "锤子时间",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/dc49326935276a81-480.webp",
+            "full": "img/dc49326935276a81-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "BigBang",
+          "name": "大爆炸",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/38f4ac023080f35b-480.webp",
+            "full": "img/38f4ac023080f35b-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b9b5b0b08251540b-480.webp",
+              "full": "img/b9b5b0b08251540b-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "BeatIntoShape",
+          "name": "锻打成型",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/58ff13dab75b4b27-480.webp",
+            "full": "img/58ff13dab75b4b27-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/8a08f88c7e16ae5e-480.webp",
+              "full": "img/8a08f88c7e16ae5e-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "Bombardment",
+          "name": "轰击",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/012de71b3e49432c-480.webp",
+            "full": "img/012de71b3e49432c-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Guards",
+          "name": "护驾！！！",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/1f12dd2c8a73111c-480.webp",
+            "full": "img/1f12dd2c8a73111c-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "Comet",
+          "name": "彗星",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/562e29265974f4c7-480.webp",
+            "full": "img/562e29265974f4c7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "ForegoneConclusion",
+          "name": "既定事项",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/8c136f4897deca21-480.webp",
+            "full": "img/8c136f4897deca21-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "SwordSage",
+          "name": "剑圣",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/a3739b279037505d-480.webp",
+            "full": "img/a3739b279037505d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9452b8e2920a1d53-480.webp",
+              "full": "img/9452b8e2920a1d53-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "DecisionsDecisions",
+          "name": "抉择，抉择",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/6cb767f53daa3a02-480.webp",
+            "full": "img/6cb767f53daa3a02-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/56f8a9907924ec64-480.webp",
+              "full": "img/56f8a9907924ec64-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "CrashLanding",
+          "name": "迫降",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/07a803e0707677ab-480.webp",
+            "full": "img/07a803e0707677ab-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/254b68660077a976-480.webp",
+              "full": "img/254b68660077a976-1000.webp",
+              "w": 1000,
+              "h": 824
+            }
+          ]
+        },
+        {
+          "id": "SevenStars",
+          "name": "七星",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/97c50938938492c6-480.webp",
+            "full": "img/97c50938938492c6-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "MakeItSo",
+          "name": "如此甚好",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/cf554f091d446b2c-480.webp",
+            "full": "img/cf554f091d446b2c-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/952e7cb8a6417ccf-480.webp",
+              "full": "img/952e7cb8a6417ccf-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "IAmInvincible",
+          "name": "所向无敌",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/79bf3808cebaa787-480.webp",
+            "full": "img/79bf3808cebaa787-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/043e1ac1e3931d93-480.webp",
+              "full": "img/043e1ac1e3931d93-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "HeavenlyDrill",
+          "name": "天际钻头",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/3d656f5f9ffa57fe-480.webp",
+            "full": "img/3d656f5f9ffa57fe-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a68540b2bbe38140-480.webp",
+              "full": "img/a68540b2bbe38140-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Royalties",
+          "name": "王国资产",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/cf7999957a90bfff-480.webp",
+            "full": "img/cf7999957a90bfff-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "MonarchsGaze",
+          "name": "王之凝视",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/12db223fbfe7a954-480.webp",
+            "full": "img/12db223fbfe7a954-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/cb25bc6e454c617b-480.webp",
+              "full": "img/cb25bc6e454c617b-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/9c567ae23de2d0e0-480.webp",
+              "full": "img/9c567ae23de2d0e0-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Arsenal",
+          "name": "武器库",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/1c0158e5287985ed-480.webp",
+            "full": "img/1c0158e5287985ed-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f17bcbef697f6ade-480.webp",
+              "full": "img/f17bcbef697f6ade-1000.webp",
+              "w": 1000,
+              "h": 760
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/c7775900aef8fd7b-480.webp",
+              "full": "img/c7775900aef8fd7b-1000.webp",
+              "w": 1000,
+              "h": 778
+            }
+          ]
+        },
+        {
+          "id": "BundleOfJoy",
+          "name": "新生之喜",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/9d15f7f87e21c8fe-480.webp",
+            "full": "img/9d15f7f87e21c8fe-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b6dd3fcc286b2ec3-480.webp",
+              "full": "img/b6dd3fcc286b2ec3-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "DyingStar",
+          "name": "星灭",
+          "type": "attack",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/5758cd3a6a648b28-480.webp",
+            "full": "img/5758cd3a6a648b28-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "VoidForm",
+          "name": "虚空形态",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/2481a6042215a2ba-480.webp",
+            "full": "img/2481a6042215a2ba-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a2ebdcac802d5cac-480.webp",
+              "full": "img/a2ebdcac802d5cac-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Tutor",
+          "name": "指导",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/ce49e3c8aaccef02-480.webp",
+            "full": "img/ce49e3c8aaccef02-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9f6a690a757518b4-480.webp",
+              "full": "img/9f6a690a757518b4-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "NeutronAegis",
+          "name": "中子护盾",
+          "type": "power",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/2434e74085687750-480.webp",
+            "full": "img/2434e74085687750-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/0e76524caa2f7da4-480.webp",
+              "full": "img/0e76524caa2f7da4-1000.webp",
+              "w": 1000,
+              "h": 765
+            }
+          ]
+        },
+        {
+          "id": "TheSmith",
+          "name": "铸剑者",
+          "type": "skill",
+          "rarity": "rare",
+          "status": "anime",
+          "original": {
+            "thumb": "img/963ad76063f56bdc-480.webp",
+            "full": "img/963ad76063f56bdc-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a84c25ad52c421a7-480.webp",
+              "full": "img/a84c25ad52c421a7-1000.webp",
+              "w": 1000,
+              "h": 750
+            }
+          ]
+        },
+        {
+          "id": "SeekingEdge",
+          "name": "追踪之刃",
+          "type": "power",
+          "rarity": "rare",
+          "status": "original",
+          "original": {
+            "thumb": "img/d2ce0568589a3040-480.webp",
+            "full": "img/d2ce0568589a3040-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": []
+        },
+        {
+          "id": "TheSealedThrone",
+          "name": "封印王座",
+          "type": "power",
+          "rarity": "ancient",
+          "status": "original",
+          "original": {
+            "thumb": "img/74a56a12d369a7b6-480.webp",
+            "full": "img/74a56a12d369a7b6-1000.webp",
+            "w": 606,
+            "h": 852
+          },
+          "art": []
+        },
+        {
+          "id": "MeteorShower",
+          "name": "流星雨",
+          "type": "attack",
+          "rarity": "ancient",
+          "status": "original",
+          "original": {
+            "thumb": "img/5ff499ea02f6da20-480.webp",
+            "full": "img/5ff499ea02f6da20-1000.webp",
+            "w": 606,
+            "h": 852
+          },
+          "art": []
+        },
+        {
+          "id": "SovereignBlade",
+          "name": "君王之剑",
+          "type": "attack",
+          "rarity": "token",
+          "status": "anime",
+          "original": {
+            "thumb": "img/105643d660cb6760-480.webp",
+            "full": "img/105643d660cb6760-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2e294fcf9987deb2-480.webp",
+              "full": "img/2e294fcf9987deb2-1000.webp",
+              "w": 884,
+              "h": 1244
+            }
+          ]
+        },
+        {
+          "id": "MinionSacrifice",
+          "name": "仆从捐躯",
+          "type": "skill",
+          "rarity": "token",
+          "status": "anime",
+          "original": {
+            "thumb": "img/a5342f75c979bda7-480.webp",
+            "full": "img/a5342f75c979bda7-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f7b6f96f45c3c75c-480.webp",
+              "full": "img/f7b6f96f45c3c75c-1000.webp",
+              "w": 1000,
+              "h": 824
+            }
+          ]
+        },
+        {
+          "id": "Greed",
+          "name": "贪婪",
+          "type": "curse",
+          "rarity": "curse",
+          "status": "anime",
+          "original": {
+            "thumb": "img/5b7cd20fcb1c43f3-480.webp",
+            "full": "img/5b7cd20fcb1c43f3-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/2466d4eb42a8d917-480.webp",
+              "full": "img/2466d4eb42a8d917-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        },
+        {
+          "id": "Enthralled",
+          "name": "执迷",
+          "type": "curse",
+          "rarity": "curse",
+          "status": "anime",
+          "original": {
+            "thumb": "img/5e0a7668a948ed4d-480.webp",
+            "full": "img/5e0a7668a948ed4d-1000.webp",
+            "w": 1000,
+            "h": 760
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/9f2ac4f0943ffb9c-480.webp",
+              "full": "img/9f2ac4f0943ffb9c-1000.webp",
+              "w": 1000,
+              "h": 760
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
