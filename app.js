@@ -78,6 +78,8 @@
   function renderMod(m, mi) {
     var st = STYLE[m.modId] || {}
     var pct = m.stats.total ? Math.round((m.stats.anime / m.stats.total) * 100) : 0
+    var mp = m.stats.multiplayer
+    var mpPct = mp && mp.total ? Math.round((mp.anime / mp.total) * 100) : 0
     var btns = [
       m.links && m.links.workshop
         ? h("a", { class: "btn", href: m.links.workshop, target: "_blank", rel: "noopener", text: "Steam 创意工坊" })
@@ -103,24 +105,36 @@
             h("span", { text: pct + "%" }),
           ]),
           h("div", { class: "mod-bar" }, [h("i", { style: "width:" + pct + "%" })]),
+          mp && mp.total ? h("div", { class: "mod-progress-mp" }, [
+            h("div", { class: "mod-progress-row" }, [
+              h("span", { html: "多人卡 <b>" + mp.anime + "</b> / " + mp.total + " 张 · 以后的阶段" }),
+              h("span", { text: mpPct + "%" }),
+            ]),
+            h("div", { class: "mod-bar mod-bar-mp" }, [h("i", { style: "width:" + mpPct + "%" })]),
+          ]) : null,
+          m.stats.exempt ? h("p", { class: "mod-exempt", text: "另有 " + m.stats.exempt + " 张没有角色出镜，无需娘化" }) : null,
         ]),
         h("div", { class: "mod-btns" }, btns),
       ]),
     ])
 
     // 先古卡的卡框不一样，单独排一组；大图里的上一张/下一张也按页面上的顺序走。
-    var flat = [], tall = []
-    m.cards.forEach(function (c) { (isAncient(c) ? tall : flat).push(c) })
-    m.view = flat.concat(tall)
+    // 多人卡属于以后的阶段，放在最后单独一组。
+    var flat = [], tall = [], multi = []
+    m.cards.forEach(function (c) { (c.tag === "multiplayer" ? multi : isAncient(c) ? tall : flat).push(c) })
+    m.view = flat.concat(tall, multi)
     var grid = h("div", { class: "grid" })
     flat.forEach(function (c, i) { grid.appendChild(renderTile(c, mi, i)) })
     var kids = [head, grid]
-    if (tall.length) {
-      kids.push(h("h3", { class: "grid-sub" }, [h("span", { text: "先古卡" })]))
-      var tg = h("div", { class: "grid ancient" })
-      tall.forEach(function (c, i) { tg.appendChild(renderTile(c, mi, flat.length + i)) })
-      kids.push(tg)
+    function group(title, cards, start, cls) {
+      if (!cards.length) return
+      kids.push(h("h3", { class: "grid-sub" }, [h("span", { text: title })]))
+      var g = h("div", { class: "grid few " + cls })
+      cards.forEach(function (c, i) { g.appendChild(renderTile(c, mi, start + i)) })
+      kids.push(g)
     }
+    group("先古卡", tall, flat.length, "ancient")
+    group("多人卡 · 以后的阶段", multi, flat.length + tall.length, "multi")
 
     return h("section", {
       class: "mod", id: m.modId, "data-mod": m.modId,
@@ -140,15 +154,17 @@
     var variants = c.art.filter(function (a) { return a.kind === "variant" }).length
     var art = h("div", { class: "tile-art" + (framed ? " framed" : ""), style: im ? "aspect-ratio:" + im.w + "/" + im.h : null })
     if (im) art.appendChild(lazyImg(im.thumb, "main", c.name))
+    var exempt = c.tag === "exempt" && c.status !== "anime"
     var tags = h("span", { class: "tile-tags" }, [
-      c.status === "original" ? h("span", { class: "tag", text: "未娘化" }) : null,
-      c.status === "legacy" ? h("span", { class: "tag", text: "旧版" }) : null,
+      exempt ? h("span", { class: "tag", text: "无需娘化" }) : null,
+      c.status === "original" && !exempt ? h("span", { class: "tag", text: "未娘化" }) : null,
+      c.status === "legacy" && !exempt ? h("span", { class: "tag", text: "旧版" }) : null,
       variants ? h("span", { class: "tag tag-alt", text: "+" + variants + " 异画" }) : null,
     ])
 
     var tile = h("button", {
       type: "button",
-      class: "tile is-" + c.status + (c.status !== "anime" ? " dim" : ""),
+      class: "tile is-" + c.status + (exempt ? " exempt" : c.status !== "anime" ? " dim" : ""),
       "data-m": mi, "data-c": ci, title: c.name, "aria-label": c.name,
     }, [art, tags.childNodes.length ? tags : null])
     // 电脑上停在卡上会淡出原版（第一次停上去才去载）
@@ -250,7 +266,7 @@
     var m = data.mods[lb.m], c = m.view[lb.c]
     var st = STYLE[m.modId] || {}
     lbEl.style.setProperty("--accent", st.accent || "")
-    $("lb-class").textContent = m.className + (c.rarity === "ancient" ? " · 先古" : "")
+    $("lb-class").textContent = m.className + (c.rarity === "ancient" ? " · 先古" : "") + (TAG_ZH[c.tag] ? " · " + TAG_ZH[c.tag] : "")
     $("lb-name").textContent = c.name
     $("lb-count").textContent = lb.c + 1 + " / " + m.view.length
     ;["lb-prev", "lb-prev2"].forEach(function (id) { $(id).disabled = lb.c === 0 })
@@ -273,10 +289,13 @@
     else if (art && orig) hint = "左右拖动对比原版 · 点「原版」「" + femLabel(art) + "」整张切换"
     else hint = ""
     if (c.status === "legacy") hint = "这张的娘化图已降为旧版：游戏里默认显示原版，图鉴里可以切到旧版。"
+    if (c.status !== "anime" && c.tag === "exempt") hint = "这张没有角色出镜，无需娘化。"
+    if (c.status === "original" && c.tag === "multiplayer") hint = "多人卡属于以后的阶段，还没娘化，先看看原版。"
     $("lb-hint").textContent = hint
 
     buildCmp(art, orig)
   }
+  var TAG_ZH = { exempt: "无需娘化", multiplayer: "多人卡" }
   function femLabel(a) { return a.kind === "main" ? "娘化" : a.label }
 
   function progressive(img, im) {

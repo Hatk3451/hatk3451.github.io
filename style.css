@@ -166,6 +166,13 @@ img { display: block; max-width: 100%; }
   display: block; height: 100%;
   background: linear-gradient(#fff3 0 35%, #0000 35% 70%, #0003 70%), var(--accent);
 }
+/* 多人卡：同一种血条，细一号、颜色淡一点 */
+.mod-progress-mp { margin-top: 12px; }
+.mod-progress-mp .mod-progress-row { font-size: 13px; }
+.mod-progress-mp .mod-progress-row b { font-size: 14.5px; }
+.mod-bar-mp { height: 8px; border-width: 1px; }
+.mod-bar-mp i { opacity: 0.6; }
+.mod-exempt { margin: 8px 0 0; font-size: 12.5px; color: var(--dim); }
 .mod-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 .mod-btns .btn { flex: 1 1 140px; }
 @media (min-width: 720px) {
@@ -181,9 +188,9 @@ img { display: block; max-width: 100%; }
 @media (min-width: 600px) { .grid { --cols: 3; --gx: 12px; row-gap: 14px; } }
 @media (min-width: 900px) { .grid { --cols: 4; } }
 @media (min-width: 1180px) { .grid { --cols: 5; --gx: 16px; row-gap: 18px; } }
-/* 先古卡只有几张：同样的列宽，居中排 */
-.grid.ancient { display: flex; flex-wrap: wrap; justify-content: center; }
-.grid.ancient > .tile { width: calc((100% - (var(--cols) - 1) * var(--gx)) / var(--cols)); }
+/* 先古卡、多人卡只有几张：同样的列宽，居中排 */
+.grid.few { display: flex; flex-wrap: wrap; justify-content: center; }
+.grid.few > .tile { width: calc((100% - (var(--cols) - 1) * var(--gx)) / var(--cols)); }
 .tile { position: relative; display: block; width: 100%; text-align: center; transition: transform 0.18s ease; }
 .tile-art { position: relative; width: 100%; aspect-ratio: 659 / 530; }
 .tile-art img {
@@ -196,7 +203,9 @@ img { display: block; max-width: 100%; }
   filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45));
 }
 .tile-art:not(.framed) img { object-fit: cover; border: 2px solid #11181b; outline: 2px solid #56676b; }
-.tile.dim .tile-art img.main { filter: saturate(0.6) brightness(0.72); }
+/* 还没娘化的卡压暗去色，一眼看得出；卡名和卡框仍看得清。停上去或点开大图恢复。 */
+.tile.dim .tile-art img.main { filter: saturate(0.3) brightness(0.5); transition: opacity 0.35s, filter 0.25s; }
+.tile.dim .tile-art.framed img.main { filter: saturate(0.3) brightness(0.5) drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45)); }
 .tile .peek { transition: opacity 0.3s; }
 .tile .peek.ok { opacity: 0; }
 .tile-tags { position: absolute; left: 0; right: 0; bottom: 6%; display: flex; justify-content: center; gap: 4px; pointer-events: none; }
@@ -208,7 +217,7 @@ img { display: block; max-width: 100%; }
 .peek-label { position: absolute; top: 18%; right: 6%; opacity: 0; transition: opacity 0.3s; pointer-events: none; }
 @media (hover: hover) {
   .tile:hover { transform: translateY(-6px) scale(1.035); z-index: 2; }
-  .tile:hover .tile-art img.main { filter: brightness(1.08); }
+  .tile:hover .tile-art img.main, .tile.dim:hover .tile-art.framed img.main { filter: brightness(1.08); }
   .tile:hover .peek.ok, .tile:hover .peek-label { opacity: 1; }
 }
 .tile:active { transform: scale(0.98); }
