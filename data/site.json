@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:40:56.040Z",
+  "generatedAt": "2026-11-29T05:04:48.319Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk"
@@ -34,9 +34,9 @@
         "nexus": "https://www.nexusmods.com/slaythespire2/mods/1433"
       },
       "stats": {
-        "total": 85,
+        "total": 63,
         "anime": 35,
-        "exempt": 0,
+        "exempt": 22,
         "multiplayer": {
           "total": 5,
           "anime": 1
@@ -48,7 +48,7 @@
           "name": "打击",
           "type": "attack",
           "rarity": "basic",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/e65cdf17f8aec671-480.webp",
@@ -69,7 +69,7 @@
           "name": "防御",
           "type": "skill",
           "rarity": "basic",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/25ac95b69a94637b-480.webp",
@@ -126,7 +126,7 @@
           "name": "飞剑回旋镖",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/2322da01ee606029-480.webp",
@@ -312,7 +312,7 @@
           "name": "熔融之拳",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/1b5ff887bd5ed75c-480.webp",
@@ -333,7 +333,7 @@
           "name": "闪电霹雳",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/4b44463dae403da5-480.webp",
@@ -354,7 +354,7 @@
           "name": "双重打击",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/f30bbe98062e2e27-480.webp",
@@ -447,7 +447,7 @@
           "name": "铁斩波",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/d6e7182d2a0276b9-480.webp",
@@ -633,7 +633,7 @@
           "name": "余烬",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/b7c60656b814fad7-480.webp",
@@ -690,7 +690,7 @@
           "name": "战栗",
           "type": "skill",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/fe22f7f0ce7005a7-480.webp",
@@ -711,7 +711,7 @@
           "name": "暴走",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/87ae355d580fde57-480.webp",
@@ -732,7 +732,7 @@
           "name": "被遗忘的仪式",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/66f06706b3261841-480.webp",
@@ -753,7 +753,7 @@
           "name": "彼岸咆哮",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/d2a73f2a326f12dd-480.webp",
@@ -831,7 +831,7 @@
           "name": "拆卸",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/8f5725187861ccd6-480.webp",
@@ -873,7 +873,7 @@
           "name": "地狱之刃",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/6afb46b0dc4058bb-480.webp",
@@ -1014,7 +1014,7 @@
           "name": "惊逃",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/5fe31609d789082a-480.webp",
@@ -1675,7 +1675,7 @@
           "name": "重锤",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/53a4fec2373ca83c-480.webp",
@@ -1732,7 +1732,7 @@
           "name": "壁垒",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/749eef92d203c139-480.webp",
@@ -1846,7 +1846,7 @@
           "name": "恶魔之焰",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/e7827a125d6cc15f-480.webp",
@@ -1903,7 +1903,7 @@
           "name": "焚烧",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/600b65b9df1c2a97-480.webp",
@@ -2138,7 +2138,7 @@
           "name": "烙印",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/0faaa2ff857ecedd-480.webp",
@@ -2180,7 +2180,7 @@
           "name": "凌虐",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c4f519da6588c48f-480.webp",
@@ -2414,7 +2414,7 @@
           "name": "薪火之源",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/b3316be500e1cca7-480.webp",
@@ -2548,9 +2548,9 @@
         "nexus": "https://www.nexusmods.com/slaythespire2/mods/936"
       },
       "stats": {
-        "total": 87,
+        "total": 46,
         "anime": 39,
-        "exempt": 0,
+        "exempt": 41,
         "multiplayer": {
           "total": 5,
           "anime": 1
@@ -2598,7 +2598,7 @@
           "name": "打击",
           "type": "attack",
           "rarity": "basic",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/92723ac1369e6358-480.webp",
@@ -2727,7 +2727,7 @@
           "name": "剥夺",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/6985779461db0b5b-480.webp",
@@ -2784,7 +2784,7 @@
           "name": "戳击",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/669e0ce9ed93db42-480.webp",
@@ -2883,7 +2883,7 @@
           "name": "负能量脉冲",
           "type": "skill",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c6487d4b9f07258b-480.webp",
@@ -2904,7 +2904,7 @@
           "name": "鬼火",
           "type": "skill",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/4f50132a5dd54ea1-480.webp",
@@ -2961,7 +2961,7 @@
           "name": "荒疫打击",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/66042c7eec92ceab-480.webp",
@@ -3168,7 +3168,7 @@
           "name": "吸引仇恨",
           "type": "skill",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/1d2b8b2a7e4d6913-480.webp",
@@ -3189,7 +3189,7 @@
           "name": "响指",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/71131ad08a9d50d0-480.webp",
@@ -3210,7 +3210,7 @@
           "name": "重压",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/6b3757854faca684-480.webp",
@@ -3267,7 +3267,7 @@
           "name": "刺破帷幕",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/4636f03766270f8f-480.webp",
@@ -3288,7 +3288,7 @@
           "name": "摧残",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/9c61e94450078247-480.webp",
@@ -3309,7 +3309,7 @@
           "name": "倒数计时",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/66fbf8bfe31b88c9-480.webp",
@@ -3402,7 +3402,7 @@
           "name": "腐败",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/1c379dd33315498e-480.webp",
@@ -3423,7 +3423,7 @@
           "name": "钙化",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/989b0f403c6a1e92-480.webp",
@@ -3522,7 +3522,7 @@
           "name": "紧追不放",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/cc4d0b33fe962145-480.webp",
@@ -3543,7 +3543,7 @@
           "name": "纠缠",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/add911b3bc15295e-480.webp",
@@ -3621,7 +3621,7 @@
           "name": "埋葬",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/31d7e6d7901c8041-480.webp",
@@ -3642,7 +3642,7 @@
           "name": "猛晃",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/ccfc063dbe656d0a-480.webp",
@@ -3663,7 +3663,7 @@
           "name": "切断",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/32b1ff74bf29680b-480.webp",
@@ -3720,7 +3720,7 @@
           "name": "取回",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/921b215fbf560aea-480.webp",
@@ -3741,7 +3741,7 @@
           "name": "弱化之触",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/9adf77dc34321437-480.webp",
@@ -3927,7 +3927,7 @@
           "name": "碎骨",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/ebc5e2196a9a1997-480.webp",
@@ -4034,7 +4034,7 @@
           "name": "亡魂牵引",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/93b4c7d5a89ebc8b-480.webp",
@@ -4055,7 +4055,7 @@
           "name": "无处可逃",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/279c505c4a288000-480.webp",
@@ -4076,7 +4076,7 @@
           "name": "血肉戏法",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/7036e74a9e7c11e4-480.webp",
@@ -4169,7 +4169,7 @@
           "name": "友谊",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/8a22b0b28ec744ee-480.webp",
@@ -4412,7 +4412,7 @@
           "name": "吊杀",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/d6212fe1bb3befcc-480.webp",
@@ -4433,7 +4433,7 @@
           "name": "根除",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/d8a23fd3a446185e-480.webp",
@@ -4511,7 +4511,7 @@
           "name": "降灵",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/5a857a4e81e09529-480.webp",
@@ -4604,7 +4604,7 @@
           "name": "苦难",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/5201675a9f48e1f7-480.webp",
@@ -4661,7 +4661,7 @@
           "name": "领域",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/16c1b2047599f957-480.webp",
@@ -4682,7 +4682,7 @@
           "name": "命运同担",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c864614ab5361a1b-480.webp",
@@ -4703,7 +4703,7 @@
           "name": "末日降临",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/bcf14bcfdcc82e43-480.webp",
@@ -4760,7 +4760,7 @@
           "name": "哨卫模式",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/e59498e624a82580-480.webp",
@@ -4781,7 +4781,7 @@
           "name": "死神形态",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/55a3cb1a48257cf0-480.webp",
@@ -4802,7 +4802,7 @@
           "name": "死者苏生",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/47b96b0ef5e3a8bf-480.webp",
@@ -4823,7 +4823,7 @@
           "name": "吞噬生命",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/957f5c302f6b4182-480.webp",
@@ -4844,7 +4844,7 @@
           "name": "亡灵精通",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/7dca9f71a5f7b355-480.webp",
@@ -4937,7 +4937,7 @@
           "name": "湮灭",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c8eb217018f7c609-480.webp",
@@ -4958,7 +4958,7 @@
           "name": "榨取",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/d5f1b8b55624833b-480.webp",
@@ -5015,7 +5015,7 @@
           "name": "禁忌魔典",
           "type": "power",
           "rarity": "ancient",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/499f98e5ece02628-480.webp",
@@ -5122,11 +5122,11 @@
         "nexus": "https://www.nexusmods.com/slaythespire2/mods/760"
       },
       "stats": {
-        "total": 90,
+        "total": 65,
         "anime": 60,
-        "exempt": 0,
+        "exempt": 26,
         "multiplayer": {
-          "total": 5,
+          "total": 4,
           "anime": 1
         }
       },
@@ -5172,7 +5172,7 @@
           "name": "打击",
           "type": "attack",
           "rarity": "basic",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/5c03ee34dba1bf0d-480.webp",
@@ -5329,7 +5329,7 @@
           "name": "光子切割",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/dde2df3fc19489ff-480.webp",
@@ -5443,7 +5443,7 @@
           "name": "碰撞轨迹",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c090787c938c89cd-480.webp",
@@ -5550,7 +5550,7 @@
           "name": "太阳打击",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/a99fca837ea29b57-480.webp",
@@ -5693,7 +5693,7 @@
           "name": "新月长矛",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/96ad46fafa328a98-480.webp",
@@ -5714,7 +5714,7 @@
           "name": "星界脉冲",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/33e5e4f29a1d09f2-480.webp",
@@ -5771,7 +5771,7 @@
           "name": "引导之星",
           "type": "attack",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/893b36129d71ce8f-480.webp",
@@ -5792,7 +5792,7 @@
           "name": "隐秘藏品",
           "type": "skill",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/7a65eac4f2281efb-480.webp",
@@ -5885,7 +5885,7 @@
           "name": "战利品",
           "type": "skill",
           "rarity": "common",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/7aa1b01f70004350-480.webp",
@@ -6121,7 +6121,7 @@
           "name": "倒映",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/e65a4deb5c1bc4c9-480.webp",
@@ -6286,7 +6286,7 @@
           "name": "光谱偏移",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/47953b71134de157-480.webp",
@@ -6307,7 +6307,7 @@
           "name": "黑洞",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c5ada78c619a1176-480.webp",
@@ -6328,7 +6328,7 @@
           "name": "环绕轨道",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/f5b8aa6cf7dadeeb-480.webp",
@@ -6550,7 +6550,7 @@
           "name": "粒子墙",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/9384ea934ef6bbb6-480.webp",
@@ -6664,7 +6664,7 @@
           "name": "熔炉",
           "type": "power",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/fd97122bcb87efe8-480.webp",
@@ -6865,7 +6865,7 @@
           "name": "星位序列",
           "type": "skill",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/113a04e39f0848d3-480.webp",
@@ -6936,7 +6936,7 @@
           "name": "月面射击",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/4c12668c847bf5e3-480.webp",
@@ -6957,7 +6957,7 @@
           "name": "葬送",
           "type": "attack",
           "rarity": "uncommon",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/c81acc8370f229e4-480.webp",
@@ -7258,7 +7258,7 @@
           "name": "锤子时间",
           "type": "power",
           "rarity": "rare",
-          "tag": "multiplayer",
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/dc49326935276a81-480.webp",
@@ -7372,7 +7372,7 @@
           "name": "护驾！！！",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/1f12dd2c8a73111c-480.webp",
@@ -7414,7 +7414,7 @@
           "name": "既定事项",
           "type": "skill",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/8c136f4897deca21-480.webp",
@@ -7672,7 +7672,7 @@
           "name": "王国资产",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/cf7999957a90bfff-480.webp",
@@ -7829,7 +7829,7 @@
           "name": "星灭",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/5758cd3a6a648b28-480.webp",
@@ -7994,7 +7994,7 @@
           "name": "追踪之刃",
           "type": "power",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/d2ce0568589a3040-480.webp",
@@ -8015,7 +8015,7 @@
           "name": "封印王座",
           "type": "power",
           "rarity": "ancient",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/74a56a12d369a7b6-480.webp",
@@ -8036,7 +8036,7 @@
           "name": "流星雨",
           "type": "attack",
           "rarity": "ancient",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/5ff499ea02f6da20-480.webp",
