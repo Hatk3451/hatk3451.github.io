@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:11:39.517Z",
+  "generatedAt": "2026-11-29T11:01:02.529Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk"
@@ -37,7 +37,7 @@
       },
       "stats": {
         "total": 63,
-        "anime": 35,
+        "anime": 38,
         "exempt": 22,
         "multiplayer": {
           "total": 5,
@@ -150,7 +150,7 @@
           "type": "attack",
           "rarity": "common",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/a29a8613e2189422-480.webp",
             "full": "img/a29a8613e2189422-1000.webp",
@@ -163,7 +163,22 @@
               "h": 530
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/275ac12f8ed6a28c-480.webp",
+              "full": "img/275ac12f8ed6a28c-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/946dbe9fac06fddb-hand.webp",
+                "full": "img/946dbe9fac06fddb-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
+            }
+          ]
         },
         {
           "id": "TrueGrit",
@@ -615,7 +630,7 @@
           "type": "skill",
           "rarity": "common",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/387c84d3645184b0-480.webp",
             "full": "img/387c84d3645184b0-1000.webp",
@@ -628,7 +643,22 @@
               "h": 530
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/5ac6167031600aab-480.webp",
+              "full": "img/5ac6167031600aab-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/bdaad3f2c9952f58-hand.webp",
+                "full": "img/bdaad3f2c9952f58-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
+            }
+          ]
         },
         {
           "id": "Cinder",
@@ -2225,7 +2255,7 @@
           "type": "skill",
           "rarity": "rare",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/5c4530d1785e1332-480.webp",
             "full": "img/5c4530d1785e1332-1000.webp",
@@ -2238,7 +2268,22 @@
               "h": 530
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/06bb33781ae6a34e-480.webp",
+              "full": "img/06bb33781ae6a34e-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/bc3c4d45a127ce49-hand.webp",
+                "full": "img/bc3c4d45a127ce49-inspect.webp",
+                "w": 659,
+                "h": 530
+              }
+            }
+          ]
         },
         {
           "id": "Tank",
@@ -2538,7 +2583,7 @@
       "className": "亡灵契约师",
       "title": "卡面替换 - 亡灵契约师",
       "description": "一个骨妹卡图替换 mod，将卡面里的骨妹替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
-      "version": "v1.1.0",
+      "version": "v1.1.2",
       "cover": {
         "thumb": "img/b8c13e3df0fc4332-480.webp",
         "full": "img/b8c13e3df0fc4332-1000.webp",
@@ -5172,7 +5217,7 @@
       "className": "储君",
       "title": "卡面替换 - 储君",
       "description": "一个储君卡图替换 mod，将卡面里的君宝替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
-      "version": "v1.1.2",
+      "version": "v1.1.4",
       "cover": {
         "thumb": "img/8a18c88538fc9c9b-480.webp",
         "full": "img/8a18c88538fc9c9b-1000.webp",
