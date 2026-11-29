@@ -180,6 +180,43 @@
     return tile
   }
 
+  // Ko-fi 官方打赏面板：点了才建 iframe（国内可能打不开，不拖慢首页），不引 Ko-fi 的脚本。
+  function kofiButton(url) {
+    var user = url.replace(/\/+$/, "").split("/").pop()
+    var box = null, lastFocus = null
+    function close() {
+      if (!box) return
+      box.remove(); box = null
+      document.removeEventListener("keydown", onKey)
+      if (lastFocus) lastFocus.focus()
+    }
+    function onKey(e) { if (e.key === "Escape") { e.preventDefault(); close() } }
+    function open() {
+      lastFocus = document.activeElement
+      var frame = h("iframe", { class: "kofi-frame", title: "Ko-fi", loading: "eager",
+        src: "https://ko-fi.com/" + encodeURIComponent(user) + "/?hidefeed=true&widget=true&embed=true&preview=true" })
+      var closeBtn = h("button", { class: "lb-close", type: "button", "data-close": "", "aria-label": "关闭", text: "返回" })
+      box = h("div", { class: "kofi", role: "dialog", "aria-modal": "true", "aria-label": "Ko-fi 打赏" }, [
+        h("div", { class: "kofi-backdrop", "data-close": "" }),
+        h("div", { class: "kofi-panel panel" }, [
+          h("div", { class: "kofi-head" }, [closeBtn, h("p", { class: "kofi-title", text: "Ko-fi 打赏" })]),
+          frame,
+          h("a", { class: "kofi-fallback", href: url, target: "_blank", rel: "noopener", text: "打不开？去 Ko-fi 主页" }),
+        ]),
+      ])
+      box.addEventListener("click", function (e) { if (e.target.closest("[data-close]")) close() })
+      document.addEventListener("keydown", onKey)
+      document.body.appendChild(box)
+      closeBtn.focus()
+    }
+    var btn = h("a", { class: "btn btn-alt", href: url, target: "_blank", rel: "noopener", text: "Ko-fi（海外打赏）" })
+    btn.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return
+      e.preventDefault(); open()
+    })
+    return btn
+  }
+
   function renderFooter() {
     var L = data.links || {}
     var kids = [
@@ -187,6 +224,7 @@
       h("div", { class: "footer-btns" }, [
         L.bilibili ? h("a", { class: "btn btn-bili", href: L.bilibili, target: "_blank", rel: "noopener", text: "B 站主页" }) : null,
         L.afdian ? h("a", { class: "btn btn-afd", href: L.afdian, target: "_blank", rel: "noopener", text: "爱发电打赏" }) : null,
+        L.kofi ? kofiButton(L.kofi) : null,
       ]),
     ]
     if (data.credits && data.credits.length) {
@@ -312,17 +350,23 @@
 
   function buildCmp(art, orig) {
     cmp.innerHTML = ""
-    // 两边都有整卡才用整卡（卡框一样、只有卡图不同，拖中线正好对齐）；否则都退回原图。
+    // 两边都有卡框图才用卡框图；否则都退回原图。
     var label = art ? femLabel(art) : ""
-    var framed = (!art || !!art.card) && (!orig || !!orig.card)
-    if (framed) { art = art && art.card; orig = orig && orig.card }
+    var origFrame = orig && (art && Object.hasOwn(art, "originalCard") ? art.originalCard : orig.card)
+    var framed = (!art || !!art.card) && (!orig || !!origFrame)
+    var splitFrames = framed && art && art.splitFrames
+    if (framed) { art = art && art.card; orig = origFrame }
     var ref = art || orig
     if (!ref) return
     cmp.dataset.w = ref.w; cmp.dataset.h = ref.h
     var both = !!(art && orig)
     cmp.classList.toggle("single", !both)
     cmp.classList.toggle("framed", framed)
-    if (orig) { var o = h("img", { class: "orig", alt: "原版" }); progressive(o, orig); cmp.appendChild(o) }
+    if (orig) {
+      var o = h("img", { class: splitFrames ? "orig orig-split" : "orig", alt: "原版" })
+      if (splitFrames) o.style.clipPath = "inset(0 calc(100% - var(--x, 50%)) 0 0)"
+      progressive(o, orig); cmp.appendChild(o)
+    }
     if (art) { var f = h("img", { class: both ? "fem" : "", alt: label }); progressive(f, art); cmp.appendChild(f) }
     if (both) {
       cmp.appendChild(h("div", { class: "cmp-line" }, [h("span", { class: "cmp-knob" })]))
@@ -351,7 +395,7 @@
     lb.x = Math.max(0, Math.min(100, x))
     if (animate) {
       var s = secs || 0.35
-      cmp.querySelectorAll(".fem, .cmp-line").forEach(function (el) {
+      cmp.querySelectorAll(".fem, .cmp-line, .orig-split").forEach(function (el) {
         el.style.transition = "clip-path " + s + "s cubic-bezier(.4,0,.2,1), left " + s + "s cubic-bezier(.4,0,.2,1)"
         setTimeout(function () { el.style.transition = "" }, s * 1000 + 30)
       })
@@ -379,7 +423,7 @@
     if (cmp.classList.contains("single")) return
     dragging = true
     touched = true
-    cmp.querySelectorAll(".fem, .cmp-line").forEach(function (el) { el.style.transition = "" })
+    cmp.querySelectorAll(".fem, .cmp-line, .orig-split").forEach(function (el) { el.style.transition = "" })
     try { cmp.setPointerCapture(e.pointerId) } catch (_) {}
     setX(xFrom(e))
   })

@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-11-29T11:47:26.350Z",
+  "generatedAt": "2026-11-29T15:47:39.059Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
-    "afdian": "https://ifdian.net/a/BSK_Hatk"
+    "afdian": "https://ifdian.net/a/BSK_Hatk",
+    "kofi": "https://ko-fi.com/banished_knight_hatk"
   },
   "credits": [
     {
@@ -8144,10 +8145,10 @@
             "w": 1000,
             "h": 760,
             "card": {
-              "thumb": "img/ec911dc3313edf4f-hand.webp",
-              "full": "img/ec911dc3313edf4f-inspect.webp",
-              "w": 656,
-              "h": 526
+              "thumb": "img/39a1ef37933cc7b7-hand.webp",
+              "full": "img/39a1ef37933cc7b7-inspect.webp",
+              "w": 657,
+              "h": 911
             }
           },
           "art": [
@@ -8159,11 +8160,12 @@
               "w": 884,
               "h": 1244,
               "card": {
-                "thumb": "img/e92d6e8bd21b624e-hand.webp",
-                "full": "img/e92d6e8bd21b624e-inspect.webp",
+                "thumb": "img/a35e07745ef831ce-hand.webp",
+                "full": "img/a35e07745ef831ce-inspect.webp",
                 "w": 657,
-                "h": 541
-              }
+                "h": 911
+              },
+              "splitFrames": true
             }
           ]
         },
