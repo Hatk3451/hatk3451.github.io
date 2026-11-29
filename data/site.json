@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:23:06.842Z",
+  "generatedAt": "2026-11-29T07:11:39.517Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk"
@@ -2550,9 +2550,9 @@
         "nexus": "https://www.nexusmods.com/slaythespire2/mods/936"
       },
       "stats": {
-        "total": 46,
-        "anime": 39,
-        "exempt": 41,
+        "total": 47,
+        "anime": 42,
+        "exempt": 40,
         "multiplayer": {
           "total": 5,
           "anime": 1
@@ -3021,7 +3021,7 @@
           "type": "skill",
           "rarity": "common",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/892d465ac5d43c44-480.webp",
             "full": "img/892d465ac5d43c44-1000.webp",
@@ -3034,7 +3034,22 @@
               "h": 524
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b68b17a73b51ac86-480.webp",
+              "full": "img/b68b17a73b51ac86-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/dec989a2e9a13754-hand.webp",
+                "full": "img/dec989a2e9a13754-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
+            }
+          ]
         },
         {
           "id": "DrainPower",
@@ -3042,7 +3057,7 @@
           "type": "attack",
           "rarity": "common",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/6aaf5dc194b39d94-480.webp",
             "full": "img/6aaf5dc194b39d94-1000.webp",
@@ -3055,7 +3070,22 @@
               "h": 524
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/4ec524cb96767774-480.webp",
+              "full": "img/4ec524cb96767774-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/574836e6bc948bc9-hand.webp",
+                "full": "img/574836e6bc948bc9-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
+            }
+          ]
         },
         {
           "id": "Reap",
@@ -3744,7 +3774,7 @@
           "type": "skill",
           "rarity": "uncommon",
           "tag": "exempt",
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/9adf77dc34321437-480.webp",
             "full": "img/9adf77dc34321437-1000.webp",
@@ -3757,7 +3787,22 @@
               "h": 524
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/70b4a4845986b54b-480.webp",
+              "full": "img/70b4a4845986b54b-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/3c8c662a1311b23d-hand.webp",
+                "full": "img/3c8c662a1311b23d-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
+            }
+          ]
         },
         {
           "id": "Pagestorm",
@@ -4457,7 +4502,7 @@
           "type": "skill",
           "rarity": "rare",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/e61c4fb3b3f55de1-480.webp",
             "full": "img/e61c4fb3b3f55de1-1000.webp",
@@ -4470,7 +4515,22 @@
               "h": 524
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/1d0c2bd70faba8ab-480.webp",
+              "full": "img/1d0c2bd70faba8ab-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/a8899ae09b79d57e-hand.webp",
+                "full": "img/a8899ae09b79d57e-inspect.webp",
+                "w": 658,
+                "h": 524
+              }
+            }
+          ]
         },
         {
           "id": "SpiritOfAsh",
@@ -4684,7 +4744,7 @@
           "name": "命运同担",
           "type": "skill",
           "rarity": "rare",
-          "tag": "exempt",
+          "tag": null,
           "status": "original",
           "original": {
             "thumb": "img/c864614ab5361a1b-480.webp",
