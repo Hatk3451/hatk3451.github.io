@@ -1,4 +1,5 @@
-Copyright © 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'.
+© 2023 ChillType, with Reserved Font Name 'Jinshu'.
+© 2017-2022 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 Copyright 2018 The Kreon Project Authors (https://github.com/googlefonts/kreon), with Reserved Font Name "Kreon".
 
 -----------------------------------------------------------

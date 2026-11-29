@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:01:02.529Z",
+  "generatedAt": "2026-11-29T11:47:26.350Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk"
@@ -24,7 +24,7 @@
       "className": "铁甲战士",
       "title": "卡面替换 - 铁甲战士",
       "description": "一个红裤衩卡图替换 mod，将卡面里的红裤衩替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
-      "version": "v0.3.2",
+      "version": "v0.3.3",
       "cover": {
         "thumb": "img/2351da6b9b9e6f9d-480.webp",
         "full": "img/2351da6b9b9e6f9d-1000.webp",
@@ -1337,20 +1337,6 @@
                 "w": 659,
                 "h": 530
               }
-            },
-            {
-              "kind": "legacy",
-              "label": "旧版 1",
-              "thumb": "img/12c6c6518cc59cac-480.webp",
-              "full": "img/12c6c6518cc59cac-1000.webp",
-              "w": 1000,
-              "h": 760,
-              "card": {
-                "thumb": "img/5d90f04dc59c209b-hand.webp",
-                "full": "img/5d90f04dc59c209b-inspect.webp",
-                "w": 659,
-                "h": 530
-              }
             }
           ]
         },
@@ -2038,20 +2024,6 @@
               "card": {
                 "thumb": "img/1244938b29b040bf-hand.webp",
                 "full": "img/1244938b29b040bf-inspect.webp",
-                "w": 659,
-                "h": 530
-              }
-            },
-            {
-              "kind": "legacy",
-              "label": "旧版 1",
-              "thumb": "img/2f8b84e86a84020c-480.webp",
-              "full": "img/2f8b84e86a84020c-1000.webp",
-              "w": 1000,
-              "h": 760,
-              "card": {
-                "thumb": "img/32cf6fbbcdb8538f-hand.webp",
-                "full": "img/32cf6fbbcdb8538f-inspect.webp",
                 "w": 659,
                 "h": 530
               }
