@@ -1,4 +1,4 @@
-// 卡面娘化图鉴：读 data/site.json，画三个职业的卡图网格和大图对比。纯原生 JS，不依赖任何外部文件。
+// 卡面替换图鉴：读 data/site.json，画三个职业的卡图网格和大图对比。纯原生 JS，不依赖任何外部文件。
 (function () {
   "use strict"
 
@@ -45,7 +45,7 @@
       $("mods").innerHTML = '<p class="error">卡图数据没载入成功，刷新一下试试。</p>'
     })
 
-  /** 网格里显示的那张：有主图显示主图，其余显示原版（没原版就退回第一张娘化图）。 */
+  /** 网格里显示的那张：有主图显示主图，其余显示原版（没原版就退回第一张替换图）。 */
   function gridImg(card) {
     if (card.status === "anime" && card.art[0]) return card.art[0]
     return card.original || card.art[0] || null
@@ -62,7 +62,7 @@
         icon(st, "hero-class-icon"),
         h("span", { class: "hero-class-body" }, [
           h("span", { class: "hero-class-name", text: m.className }),
-          h("span", { class: "hero-class-count", html: "已娘化 <b>" + m.stats.anime + "</b> 张" }),
+          h("span", { class: "hero-class-count", html: "已替换 <b>" + m.stats.anime + "</b> 张" }),
         ]),
       ]))
       links.appendChild(h("a", { href: href, "data-mod": m.modId }, [icon(st, "topbar-icon"), h("span", { text: st.short || m.className })]))
@@ -98,10 +98,9 @@
             m.version ? h("p", { class: "mod-ver", text: m.version }) : null,
           ]),
         ]),
-        m.description ? h("p", { class: "mod-desc", text: m.description }) : null,
         h("div", { class: "mod-progress" }, [
           h("div", { class: "mod-progress-row" }, [
-            h("span", { html: "已娘化 <b>" + m.stats.anime + "</b> / " + m.stats.total + " 张" }),
+            h("span", { html: "已替换 <b>" + m.stats.anime + "</b> / " + m.stats.total + " 张" }),
             h("span", { text: pct + "%" }),
           ]),
           h("div", { class: "mod-bar" }, [h("i", { style: "width:" + pct + "%" })]),
@@ -112,7 +111,7 @@
             ]),
             h("div", { class: "mod-bar mod-bar-mp" }, [h("i", { style: "width:" + mpPct + "%" })]),
           ]) : null,
-          m.stats.exempt ? h("p", { class: "mod-exempt", text: "另有 " + m.stats.exempt + " 张没有角色出镜，无需娘化" }) : null,
+          m.stats.exempt ? h("p", { class: "mod-exempt", text: "另有 " + m.stats.exempt + " 张没有角色出镜，无需替换" }) : null,
         ]),
         h("div", { class: "mod-btns" }, btns),
       ]),
@@ -156,8 +155,8 @@
     if (im) art.appendChild(lazyImg(im.thumb, "main", c.name))
     var exempt = c.tag === "exempt" && c.status !== "anime"
     var tags = h("span", { class: "tile-tags" }, [
-      exempt ? h("span", { class: "tag", text: "无需娘化" }) : null,
-      c.status === "original" && !exempt ? h("span", { class: "tag", text: "未娘化" }) : null,
+      exempt ? h("span", { class: "tag", text: "无需替换" }) : null,
+      c.status === "original" && !exempt ? h("span", { class: "tag", text: "未替换" }) : null,
       c.status === "legacy" && !exempt ? h("span", { class: "tag", text: "旧版" }) : null,
       variants ? h("span", { class: "tag tag-alt", text: "+" + variants + " 异画" }) : null,
     ])
@@ -192,7 +191,10 @@
     ]
     if (data.credits && data.credits.length) {
       kids.push(h("ul", { class: "credits" }, data.credits.map(function (c) {
-        return h("li", null, [
+        var pic = c.avatar ? h("img", { class: "credit-avatar", src: c.avatar, alt: "", width: 64, height: 64, loading: "lazy", decoding: "async" }) : null
+        if (pic && c.url) pic = h("a", { class: "credit-face", href: c.url, target: "_blank", rel: "noopener", tabindex: "-1", "aria-hidden": "true" }, [pic])
+        return h("li", { class: pic ? "has-avatar" : null }, [
+          pic,
           h("span", { text: c.role }),
           c.url ? h("a", { href: c.url, target: "_blank", rel: "noopener", text: c.name }) : document.createTextNode(c.name),
         ])
@@ -285,18 +287,18 @@
     var art = c.art[lb.a] || null
     var orig = c.original
     var hint
-    if (c.status === "original") hint = "这张还没娘化，先看看原版。"
+    if (c.status === "original") hint = "这张还没替换，先看看原版。"
     else if (art && orig) hint = "左右拖动对比原版 · 点「原版」「" + femLabel(art) + "」整张切换"
     else hint = ""
-    if (c.status === "legacy") hint = "这张的娘化图已降为旧版：游戏里默认显示原版，图鉴里可以切到旧版。"
-    if (c.status !== "anime" && c.tag === "exempt") hint = "这张没有角色出镜，无需娘化。"
-    if (c.status === "original" && c.tag === "multiplayer") hint = "多人卡属于以后的阶段，还没娘化，先看看原版。"
+    if (c.status === "legacy") hint = "这张的替换图已降为旧版：游戏里默认显示原版，图鉴里可以切到旧版。"
+    if (c.status !== "anime" && c.tag === "exempt") hint = "这张没有角色出镜，无需替换。"
+    if (c.status === "original" && c.tag === "multiplayer") hint = "多人卡属于以后的阶段，还没替换，先看看原版。"
     $("lb-hint").textContent = hint
 
     buildCmp(art, orig)
   }
-  var TAG_ZH = { exempt: "无需娘化", multiplayer: "多人卡" }
-  function femLabel(a) { return a.kind === "main" ? "娘化" : a.label }
+  var TAG_ZH = { exempt: "无需替换", multiplayer: "多人卡" }
+  function femLabel(a) { return a.kind === "main" ? "替换版" : a.label }
 
   function progressive(img, im) {
     img.src = im.thumb
@@ -333,7 +335,7 @@
     } else {
       cmp.appendChild(h("span", { class: "cmp-tag " + (art ? "right" : "left"), text: art ? label : "原版" }))
     }
-    // 先整张显示娘化图，停一下再把对比线滑到中间，顺便提示能拖。
+    // 先整张显示替换图，停一下再把对比线滑到中间，顺便提示能拖。
     clearTimeout(revealTimer)
     if (both) {
       var token = (lb.token = {})

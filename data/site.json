@@ -1,26 +1,28 @@
 {
-  "generatedAt": "2026-11-29T05:04:48.319Z",
+  "generatedAt": "2026-11-29T05:23:06.842Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk"
   },
   "credits": [
     {
-      "role": "卡图绘制",
+      "role": "卡图精修",
       "name": "失地骑士Hatk",
-      "url": "https://space.bilibili.com/3546631035161405"
+      "url": "https://space.bilibili.com/3546631035161405",
+      "avatar": "assets/avatars/hatk.webp"
     },
     {
       "role": "模组编程",
       "name": "绫末LingEnd",
-      "url": "https://space.bilibili.com/187863463"
+      "url": "https://space.bilibili.com/187863463",
+      "avatar": "assets/avatars/lingend.webp"
     }
   ],
   "mods": [
     {
       "modId": "IroncladFemPortraits",
       "className": "铁甲战士",
-      "title": "卡面娘化 - 铁甲战士",
+      "title": "卡面替换 - 铁甲战士",
       "description": "一个红裤衩卡图替换 mod，将卡面里的红裤衩替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
       "version": "v0.3.2",
       "cover": {
@@ -2534,7 +2536,7 @@
     {
       "modId": "NecrobinderFemPortraits",
       "className": "亡灵契约师",
-      "title": "卡面娘化 - 亡灵契约师",
+      "title": "卡面替换 - 亡灵契约师",
       "description": "一个骨妹卡图替换 mod，将卡面里的骨妹替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
       "version": "v1.1.0",
       "cover": {
@@ -5108,7 +5110,7 @@
     {
       "modId": "RegentFemPortraits",
       "className": "储君",
-      "title": "卡面娘化 - 储君",
+      "title": "卡面替换 - 储君",
       "description": "一个储君卡图替换 mod，将卡面里的君宝替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
       "version": "v1.1.2",
       "cover": {
@@ -5122,9 +5124,9 @@
         "nexus": "https://www.nexusmods.com/slaythespire2/mods/760"
       },
       "stats": {
-        "total": 65,
+        "total": 62,
         "anime": 60,
-        "exempt": 26,
+        "exempt": 29,
         "multiplayer": {
           "total": 4,
           "anime": 1
@@ -7351,7 +7353,7 @@
           "name": "轰击",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/012de71b3e49432c-480.webp",
@@ -7393,7 +7395,7 @@
           "name": "彗星",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/562e29265974f4c7-480.webp",
@@ -7543,7 +7545,7 @@
           "name": "七星",
           "type": "attack",
           "rarity": "rare",
-          "tag": null,
+          "tag": "exempt",
           "status": "original",
           "original": {
             "thumb": "img/97c50938938492c6-480.webp",
