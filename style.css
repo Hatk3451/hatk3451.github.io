@@ -203,7 +203,7 @@ img { display: block; max-width: 100%; }
 .tile.dim .tile-art.framed img.main { filter: saturate(0.3) brightness(0.5) drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45)); }
 .tile .peek { transition: opacity 0.3s; }
 .tile .peek.ok { opacity: 0; }
-.tile-tags { position: absolute; left: 0; right: 0; bottom: 6%; display: flex; justify-content: center; gap: 4px; pointer-events: none; }
+.tile-tags { position: absolute; left: 0; right: 0; bottom: 13%; display: flex; justify-content: center; gap: 4px; pointer-events: none; }
 .tag {
   padding: 1px 8px 2px; font-size: 12px; line-height: 1.5; white-space: nowrap; color: var(--text);
   background: #151e22; border: 2px solid #4f5f63; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
