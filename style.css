@@ -180,11 +180,10 @@ img { display: block; max-width: 100%; }
   .mod-btns .btn { flex: 0 1 auto; }
 }
 
-/* ---------- 卡图网格：游戏画的整卡上半部，下沿渐隐 ---------- */
+/* ---------- 卡图网格：游戏画的缎带＋内框（外框、费用球去掉），电脑上一行 4 张 ---------- */
 .grid { --cols: 2; --gx: 8px; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 10px var(--gx); align-items: start; }
 @media (min-width: 600px) { .grid { --cols: 3; --gx: 12px; row-gap: 14px; } }
-@media (min-width: 900px) { .grid { --cols: 4; } }
-@media (min-width: 1180px) { .grid { --cols: 5; --gx: 16px; row-gap: 18px; } }
+@media (min-width: 900px) { .grid { --cols: 4; --gx: 16px; row-gap: 18px; } }
 /* 先古卡、多人卡只有几张：同样的列宽，居中排 */
 .grid.few { display: flex; flex-wrap: wrap; justify-content: center; }
 .grid.few > .tile { width: calc((100% - (var(--cols) - 1) * var(--gx)) / var(--cols)); }
@@ -196,7 +195,6 @@ img { display: block; max-width: 100%; }
 }
 .tile-art img.ok { opacity: 1; }
 .tile-art.framed img {
-  -webkit-mask-image: linear-gradient(#000 68%, transparent 92%); mask-image: linear-gradient(#000 68%, transparent 92%);
   filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45));
 }
 .tile-art:not(.framed) img { object-fit: cover; border: 2px solid #11181b; outline: 2px solid #56676b; }
@@ -297,7 +295,6 @@ li.has-avatar > .credit-avatar { margin-bottom: 6px; }
   max-width: 100%; max-height: 100%; overflow: hidden; cursor: ew-resize;
 }
 .cmp:not(.framed) { background: #111; border: 2px solid #11181b; outline: 2px solid #56676b; }
-.cmp.framed img { -webkit-mask-image: linear-gradient(#000 80%, transparent 99%); mask-image: linear-gradient(#000 80%, transparent 99%); }
 .cmp.single { cursor: default; }
 .cmp img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
 .cmp .fem { clip-path: inset(0 0 0 var(--x, 50%)); }
