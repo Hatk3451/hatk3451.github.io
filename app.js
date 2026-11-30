@@ -95,7 +95,10 @@
           m.cover ? h("img", { class: "mod-cover", src: m.cover.thumb, alt: "", loading: "lazy", decoding: "async" }) : null,
           h("div", { class: "mod-titles" }, [
             h("p", { class: "mod-title", text: m.title }),
-            m.version ? h("p", { class: "mod-ver", text: m.version }) : null,
+            h("div", { class: "mod-meta" }, [
+              m.version ? h("span", { class: "mod-ver", text: m.version }) : null,
+              buildState(m.stats),
+            ]),
           ]),
         ]),
         h("div", { class: "mod-progress" }, [
@@ -178,6 +181,14 @@
     }
     tile.addEventListener("click", function () { openLb(mi, ci) })
     return tile
+  }
+
+  // 施工状态（用户 11-30 定）：单人已替换 <40% 施工中，40%–85% 部分完成，≥85% 基本完成。
+  function buildState(stats) {
+    if (!stats || !stats.total) return null
+    var r = stats.anime / stats.total
+    var s = r < 0.4 ? ["wip", "正在施工中"] : r < 0.85 ? ["part", "正在施工中，部分完成"] : ["done", "基本完成"]
+    return h("span", { class: "mod-state mod-state-" + s[0], text: s[1] })
   }
 
   // Ko-fi 官方打赏面板：点了才建 iframe（国内可能打不开，不拖慢首页），不引 Ko-fi 的脚本。
