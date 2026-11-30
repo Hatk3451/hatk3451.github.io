@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:08:47.426Z",
+  "generatedAt": "2026-11-30T12:43:31.755Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -2245,13 +2245,13 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/06bb33781ae6a34e-480.webp",
-              "full": "img/06bb33781ae6a34e-1000.webp",
+              "thumb": "img/7c682cbda5faba8c-480.webp",
+              "full": "img/7c682cbda5faba8c-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/28dd64e9ea21c94a-hand.webp",
-                "full": "img/28dd64e9ea21c94a-inspect.webp",
+                "thumb": "img/0d56d4b4ebd1f15d-hand.webp",
+                "full": "img/0d56d4b4ebd1f15d-inspect.webp",
                 "w": 658,
                 "h": 530
               }
@@ -2569,7 +2569,7 @@
       },
       "stats": {
         "total": 47,
-        "anime": 42,
+        "anime": 44,
         "exempt": 40,
         "multiplayer": {
           "total": 5,
@@ -2826,7 +2826,7 @@
           "type": "attack",
           "rarity": "common",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/5be0b036aa9cf062-480.webp",
             "full": "img/5be0b036aa9cf062-1000.webp",
@@ -2839,7 +2839,22 @@
               "h": 525
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b9d4aa689124d1b4-480.webp",
+              "full": "img/b9d4aa689124d1b4-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/f73fb9bf1c71a582-hand.webp",
+                "full": "img/f73fb9bf1c71a582-inspect.webp",
+                "w": 658,
+                "h": 525
+              }
+            }
+          ]
         },
         {
           "id": "SculptingStrike",
@@ -3056,13 +3071,13 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/b68b17a73b51ac86-480.webp",
-              "full": "img/b68b17a73b51ac86-1000.webp",
+              "thumb": "img/b21d06b73b65b600-480.webp",
+              "full": "img/b21d06b73b65b600-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/4ed080325f47881e-hand.webp",
-                "full": "img/4ed080325f47881e-inspect.webp",
+                "thumb": "img/7175675491eb688f-hand.webp",
+                "full": "img/7175675491eb688f-inspect.webp",
                 "w": 658,
                 "h": 525
               }
@@ -3516,7 +3531,7 @@
           "type": "attack",
           "rarity": "uncommon",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/8a685152ab2faead-480.webp",
             "full": "img/8a685152ab2faead-1000.webp",
@@ -3529,7 +3544,22 @@
               "h": 525
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/02eea5064a16e4bf-480.webp",
+              "full": "img/02eea5064a16e4bf-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/64a7ee24f104e3ce-hand.webp",
+                "full": "img/64a7ee24f104e3ce-inspect.webp",
+                "w": 658,
+                "h": 525
+              }
+            }
+          ]
         },
         {
           "id": "Cleanse",
@@ -4499,7 +4529,7 @@
           "type": "attack",
           "rarity": "rare",
           "tag": "exempt",
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/d8a23fd3a446185e-480.webp",
             "full": "img/d8a23fd3a446185e-1000.webp",
@@ -4512,7 +4542,22 @@
               "h": 525
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/af9a091a54b000ab-480.webp",
+              "full": "img/af9a091a54b000ab-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/7528dcd420c65431-hand.webp",
+                "full": "img/7528dcd420c65431-inspect.webp",
+                "w": 658,
+                "h": 525
+              }
+            }
+          ]
         },
         {
           "id": "Eidolon",
