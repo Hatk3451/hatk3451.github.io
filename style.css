@@ -28,7 +28,7 @@
 @media (min-width: 720px) { :root { --pad: 28px; } }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; background: var(--bg); }
+html { scroll-behavior: smooth; scroll-padding-top: 66px; -webkit-text-size-adjust: 100%; background: var(--bg); }
 body {
   margin: 0;
   color: var(--text);
@@ -95,27 +95,63 @@ img { display: block; max-width: 100%; }
 .btn-bili::before { filter: hue-rotate(148deg) saturate(1.5) brightness(1.1) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5)); }
 .btn-afd::before { filter: hue-rotate(85deg) saturate(1.2) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5)); }
 
-/* ---------- 顶栏（滚过首屏才出现） ---------- */
+/* ---------- 顶栏（一直贴在顶上）：左站名，宽屏中间职业，右边主要作者 + B站 + 支持作者 + 语言 ---------- */
+:root { --bar: 48px; }
+@media (min-width: 720px) { :root { --bar: 54px; } }
 .topbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 30;
-  display: flex; align-items: center; gap: 12px; height: 54px;
-  padding: env(safe-area-inset-top) var(--pad) 0;
-  background: #121b1f; border-bottom: 2px solid #2c3a3f; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
-  transform: translateY(-110%); transition: transform 0.25s ease;
+  display: flex; align-items: center; gap: 8px; height: calc(var(--bar) + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) max(var(--pad), env(safe-area-inset-right)) 0 max(var(--pad), env(safe-area-inset-left));
+  background: rgba(18, 27, 31, 0.96); border-bottom: 2px solid #2c3a3f; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
 }
-.topbar.show { transform: none; }
-.topbar-home { font-family: var(--f-title); font-weight: 700; font-size: 16px; color: var(--cream); text-shadow: var(--stroke); white-space: nowrap; }
-.topbar-links { margin-left: auto; display: flex; gap: 4px; }
+.topbar-home {
+  min-width: 0; flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis;
+  font-family: var(--f-title); font-weight: 700; font-size: 16px; color: var(--cream); text-shadow: var(--stroke); white-space: nowrap;
+}
+.topbar-links { display: none; margin-left: auto; gap: 4px; }
 .topbar-links a {
   display: flex; align-items: center; gap: 4px; padding: 4px 8px 4px 4px; font-size: 14px; color: var(--muted);
   border-bottom: 2px solid transparent; transition: color 0.2s;
 }
+.topbar-links a:hover { color: var(--text); }
 .topbar-links a.on { color: var(--cream); border-bottom-color: var(--accent); }
 .topbar-icon { width: 28px; height: 28px; }
-@media (max-width: 380px) { .topbar-home { font-size: 14px; } .topbar-links span { display: none; } }
+@media (min-width: 1100px) { .topbar-links { display: flex; } }
+
+.topbar-author { margin-left: auto; display: flex; align-items: center; gap: 8px; flex: none; }
+.tb-author { display: flex; align-items: center; gap: 8px; margin-right: 4px; transition: filter 0.15s; }
+a.tb-author:hover { filter: brightness(1.12); }
+.tb-avatar {
+  width: 34px; height: 34px; border-radius: 50%; background: var(--cream); border: 2px solid #c9a35e;
+  box-shadow: 0 0 0 1px #1b1410, 0 2px 5px rgba(0, 0, 0, 0.55);
+}
+.tb-name { font-family: var(--f-title); font-weight: 700; font-size: 15px; color: var(--cream); text-shadow: var(--stroke); white-space: nowrap; }
+.btn.btn-sm { min-height: 34px; padding: 2px 15px 4px; font-size: 14px; letter-spacing: 0.02em; }
+.btn.btn-sm::before { border-image-width: 11px 16px; }
+.btn-sm:hover { transform: translateY(-1px); }
+
+/* 语言切换：文字按钮，当前语言亮、另一个暗 */
+.lang { display: flex; align-items: center; flex: none; margin-left: 2px; padding-left: 8px; border-left: 1px solid #34454a; }
+.lang-btn {
+  min-width: 26px; height: 30px; padding: 0 4px; font-family: var(--f-title); font-weight: 700; font-size: 14px;
+  color: var(--dim); border-bottom: 2px solid transparent; transition: color 0.15s;
+}
+.lang-btn:hover { color: var(--text); }
+.lang-btn.on { color: var(--cream); text-shadow: var(--stroke); border-bottom-color: var(--accent); cursor: default; }
+
+@media (max-width: 599px) {
+  .tb-name { display: none; }
+  .tb-author { margin-right: 0; }
+  .tb-avatar { width: 30px; height: 30px; }
+  .topbar-home { font-size: 14px; }
+  .topbar-author { gap: 6px; }
+  .btn.btn-sm { min-height: 32px; padding: 2px 10px 4px; font-size: 13px; }
+  .lang { padding-left: 4px; }
+  .lang-btn { min-width: 22px; padding: 0 3px; font-size: 13px; }
+}
 
 /* ---------- 首屏 ---------- */
-.hero { padding: calc(40px + env(safe-area-inset-top)) var(--pad) 34px; text-align: center; }
+.hero { padding: calc(var(--bar) + 32px + env(safe-area-inset-top)) var(--pad) 34px; text-align: center; }
 .hero-kicker { margin: 0 0 10px; font-size: 13px; letter-spacing: 0.24em; color: var(--muted); }
 .hero-banner { width: min(100%, 620px); margin-bottom: clamp(12px, 2vw, 22px); }
 .hero-banner { --bs: 8.2cqw; }
@@ -132,7 +168,7 @@ img { display: block; max-width: 100%; }
 .hero-class-count { font-size: 12.5px; color: var(--muted); }
 .hero-class-count b { color: var(--accent); font-weight: 700; }
 @media (min-width: 720px) {
-  .hero { padding-top: 64px; padding-bottom: 48px; }
+  .hero { padding-top: calc(var(--bar) + 44px + env(safe-area-inset-top)); padding-bottom: 48px; }
   .hero-classes { gap: 16px; }
   .hero-class { flex-direction: row; justify-content: center; gap: 12px; padding: 16px 14px; }
   .hero-class-body { align-items: flex-start; }
@@ -358,6 +394,19 @@ li.has-avatar > .credit-avatar { margin-bottom: 6px; }
 .kofi-frame { display: block; width: 100%; height: 712px; max-height: calc(100dvh - 150px); min-height: 420px; border: 0; border-radius: 6px; background: #f9f9f9; }
 .kofi-fallback { align-self: center; font-size: 13px; color: var(--muted); border-bottom: 1px solid #56676b; }
 .kofi-fallback:hover { color: var(--cream); border-color: var(--cream); }
+.kofi-body { display: flex; flex-direction: column; gap: 10px; }
+.kofi-body:empty { display: none; }
+.support-text { margin: 4px 4px 0; font-size: 14px; color: var(--muted); text-align: center; text-wrap: pretty; }
+.support-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 4px; }
+.support-btns .btn { flex: 1 1 150px; }
+
+/* ---------- 英文模式：西文排版（字体本来就是 Kreon 在前，这里只收掉为中文加的字距） ---------- */
+html[lang="en"] .hero-kicker { letter-spacing: 0.1em; }
+html[lang="en"] .hero-banner { --bs: 7cqw; }
+html[lang="en"] .banner > * { letter-spacing: 0.03em; }
+html[lang="en"] .lb-class { letter-spacing: 0.06em; }
+html[lang="en"] .credits li.has-avatar span { letter-spacing: 0.04em; }
+html[lang="en"] .btn { letter-spacing: 0.01em; }
 
 /* ---------- mod 施工状态 ---------- */
 .mod-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 4px; }

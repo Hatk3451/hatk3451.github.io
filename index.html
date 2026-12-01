@@ -11,18 +11,23 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="topbar" id="topbar" aria-label="职业">
-  <a class="topbar-home" href="#top">卡面替换图鉴</a>
+<nav class="topbar" id="topbar" aria-label="导航" data-i18n-aria="navLabel">
+  <a class="topbar-home" href="#top" data-i18n="siteName">卡面替换图鉴</a>
   <div class="topbar-links" id="topbar-links"></div>
+  <div class="topbar-author" id="topbar-author"></div>
+  <div class="lang" role="group" aria-label="语言 / Language">
+    <button type="button" class="lang-btn" data-lang="zh" lang="zh-CN">中</button>
+    <button type="button" class="lang-btn" data-lang="en" lang="en">EN</button>
+  </div>
 </nav>
 
 <header class="hero" id="top">
-  <p class="hero-kicker">杀戮尖塔 2 · 卡图替换 mod</p>
-  <div class="banner hero-banner"><h1>卡面替换图鉴</h1></div>
+  <p class="hero-kicker" data-i18n="kicker">杀戮尖塔 2 · 卡图替换 mod</p>
+  <div class="banner hero-banner"><h1 data-i18n="siteName">卡面替换图鉴</h1></div>
   <div class="hero-classes" id="hero-classes"></div>
 </header>
 
-<main id="mods"><p class="loading">正在载入卡图……</p></main>
+<main id="mods"><p class="loading" data-i18n="loading">正在载入卡图……</p></main>
 
 <footer class="footer" id="footer"></footer>
 
@@ -30,14 +35,14 @@
   <div class="lb-backdrop" data-close></div>
   <div class="lb-panel">
     <div class="lb-head">
-      <button class="lb-close" type="button" data-close aria-label="关闭">返回</button>
+      <button class="lb-close" type="button" data-close aria-label="关闭" data-i18n="back" data-i18n-aria="close">返回</button>
       <div class="lb-titles">
         <span class="lb-class" id="lb-class"></span>
         <h2 class="lb-name" id="lb-name"></h2>
       </div>
     </div>
     <div class="lb-stage">
-      <button class="lb-nav lb-prev" type="button" id="lb-prev" aria-label="上一张"></button>
+      <button class="lb-nav lb-prev" type="button" id="lb-prev" aria-label="上一张" data-i18n-aria="prev"></button>
       <div class="lb-center" id="lb-center">
         <div class="cmp" id="cmp"></div>
         <div class="lb-under" id="lb-under">
@@ -45,13 +50,13 @@
           <p class="lb-hint" id="lb-hint"></p>
         </div>
       </div>
-      <button class="lb-nav lb-next" type="button" id="lb-next" aria-label="下一张"></button>
+      <button class="lb-nav lb-next" type="button" id="lb-next" aria-label="下一张" data-i18n-aria="next"></button>
     </div>
     <div class="lb-foot">
       <div class="lb-pager">
-        <button type="button" class="lb-arrow prev" id="lb-prev2" aria-label="上一张"></button>
+        <button type="button" class="lb-arrow prev" id="lb-prev2" aria-label="上一张" data-i18n-aria="prev"></button>
         <span class="lb-count" id="lb-count"></span>
-        <button type="button" class="lb-arrow next" id="lb-next2" aria-label="下一张"></button>
+        <button type="button" class="lb-arrow next" id="lb-next2" aria-label="下一张" data-i18n-aria="next"></button>
       </div>
     </div>
   </div>
