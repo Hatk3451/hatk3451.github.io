@@ -419,35 +419,49 @@ html[lang="en"] .btn { letter-spacing: 0.01em; }
 .mod-state-part { color: #ffe9b8; background: #3d3a16; border-color: #9a8a36; }
 .mod-state-done { color: var(--cream); background: #23524f; border-color: #3f8c86; }
 
-/* ---------- 「更直观的手牌」：首屏入口（横跨三个职业面板下面） ---------- */
-.hero-tm {
-  grid-column: 1 / -1; position: relative; display: flex; align-items: center; gap: 14px; text-align: left;
-  padding: 10px 14px 10px 10px; border: 1px solid transparent; border-image: url(assets/tab.webp) 40 fill / 12px stretch;
+/* ---------- 首屏：作者的两个作品（卡面替换、更直观的手牌），两条同样式横幅叠在职业面板上面 ---------- */
+.hero-works { display: grid; gap: 8px; max-width: 760px; margin: 0 auto 8px; }
+.hero-work {
+  position: relative; display: flex; align-items: center; gap: 12px; text-align: left;
+  padding: 10px 12px 10px 8px; border: 1px solid transparent; border-image: url(assets/tab.webp) 40 fill / 12px stretch;
   transition: transform 0.15s, filter 0.15s;
 }
-.hero-tm:hover { transform: translateY(-3px); filter: brightness(1.15); }
-.hero-tm-fan { --ch: 74px; position: relative; flex: none; width: calc(var(--ch) * 1.5); height: calc(var(--ch) + 8px); }
-.hero-tm-card {
-  position: absolute; top: 3px; left: 50%; height: var(--ch); width: auto; margin-left: calc(var(--ch) * -0.356);
-  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.6)); transition: transform 0.25s ease;
+.hero-work:hover { transform: translateY(-3px); filter: brightness(1.15); }
+/* 卡堆：竖卡（手牌）按高度排，横卡（卡面替换的卡头）矮一点；两条的卡堆占同样宽，文字左边对齐 */
+.hero-work-fan { --ch: 70px; --fw: 112px; position: relative; flex: none; width: var(--fw); height: 80px; }
+.hero-art .hero-work-fan { --ch: 44px; }
+.hero-work-card {
+  --ar: 0.712; position: absolute; top: 50%; left: 50%; height: var(--ch); width: calc(var(--ch) * var(--ar));
+  margin: calc(var(--ch) * -0.5) 0 0 calc(var(--ch) * var(--ar) * -0.5);
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.6)); transition: transform 0.25s ease; transform-origin: 50% 100%;
 }
-.hero-tm-card.c0 { transform: translateX(-34%) rotate(-11deg); transform-origin: 50% 100%; }
-.hero-tm-card.c1 { transform: translateX(34%) rotate(11deg); transform-origin: 50% 100%; }
-.hero-tm-card.c2 { z-index: 1; }
-.hero-tm:hover .hero-tm-card.c0 { transform: translateX(-44%) rotate(-15deg); }
-.hero-tm:hover .hero-tm-card.c1 { transform: translateX(44%) rotate(15deg); }
-.hero-tm-body { min-width: 0; display: flex; flex-direction: column; line-height: 1.35; }
-.hero-tm-kicker { font-size: 12px; letter-spacing: 0.14em; color: var(--muted); }
-html[lang="en"] .hero-tm-kicker { letter-spacing: 0.04em; }
-.hero-tm-name { font-family: var(--f-title); font-weight: 700; font-size: 18px; color: var(--cream); text-shadow: var(--stroke); }
-.hero-tm-line { font-size: 13px; color: var(--accent); }
-.hero-tm-go { flex: none; width: 34px; height: 34px; margin-left: auto; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.6)); }
+.hero-work-card.c0 { transform: translateX(-34%) rotate(-11deg); }
+.hero-work-card.c1 { transform: translateX(34%) rotate(11deg); }
+.hero-work-card.c2 { z-index: 1; }
+.hero-work:hover .hero-work-card.c0 { transform: translateX(-44%) rotate(-15deg); }
+.hero-work:hover .hero-work-card.c1 { transform: translateX(44%) rotate(15deg); }
+.hero-art .hero-work-card.c0 { transform: translate(-42%, -10%) rotate(-10deg); }
+.hero-art .hero-work-card.c1 { transform: translate(42%, -10%) rotate(10deg); }
+.hero-art .hero-work-card.c2 { transform: translateY(16%); }
+.hero-art:hover .hero-work-card.c0 { transform: translate(-50%, -12%) rotate(-13deg); }
+.hero-art:hover .hero-work-card.c1 { transform: translate(50%, -12%) rotate(13deg); }
+.hero-work-body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; line-height: 1.35; }
+.hero-work-kicker { font-size: 12px; letter-spacing: 0.14em; color: var(--muted); }
+html[lang="en"] .hero-work-kicker { letter-spacing: 0.04em; }
+.hero-work-name { font-family: var(--f-title); font-weight: 700; font-size: 18px; color: var(--cream); text-shadow: var(--stroke); }
+.hero-work-line { margin-top: 2px; font-size: 13px; line-height: 1.5; color: var(--accent); text-wrap: pretty; }
+.hero-work-go { flex: none; width: 30px; height: 30px; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.6)); }
 @media (min-width: 720px) {
-  .hero-tm { justify-content: center; gap: 22px; padding: 12px 24px; }
-  .hero-tm-fan { --ch: 84px; }
-  .hero-tm-name { font-size: 21px; }
-  .hero-tm-line { font-size: 14px; }
-  .hero-tm-go { margin-left: 18px; width: 40px; height: 40px; }
+  .hero-works { gap: 14px; margin-bottom: 16px; }
+  .hero-work { justify-content: center; gap: 24px; padding: 12px 22px 12px 18px; }
+  .hero-work-body { flex: 0 1 460px; }
+  .hero-work-line { text-wrap: balance; }
+  .hero-work-line > span { display: block; } /* 英文两句各占一行 */
+  .hero-work-fan { --ch: 84px; --fw: 150px; height: 96px; }
+  .hero-art .hero-work-fan { --ch: 62px; }
+  .hero-work-name { font-size: 21px; }
+  .hero-work-line { font-size: 14.5px; }
+  .hero-work-go { width: 40px; height: 40px; margin-right: 4px; }
 }
 .topbar-links a.topbar-tm { margin-left: 6px; padding-left: 8px; }
 .topbar-card { width: auto; height: 30px; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6)); }

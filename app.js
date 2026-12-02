@@ -3,10 +3,11 @@
 (function () {
   "use strict"
 
+  // pick：首页「卡面替换」横幅上这个职业亮出哪张卡（数据里 mod.featured 优先，都没有就挑第一张已替换的稀有卡）
   var STYLE = {
-    IroncladFemPortraits: { short: "铁甲", shortEn: "Ironclad", icon: "ironclad", accent: "#e0573f" },
-    NecrobinderFemPortraits: { short: "亡灵", shortEn: "Necrobinder", icon: "necrobinder", accent: "#9fa6ff" },
-    RegentFemPortraits: { short: "储君", shortEn: "Regent", icon: "regent", accent: "#f0943a" },
+    IroncladFemPortraits: { short: "铁甲", shortEn: "Ironclad", icon: "ironclad", accent: "#e0573f", pick: ["Rage", "BattleTrance"] },
+    NecrobinderFemPortraits: { short: "亡灵", shortEn: "Necrobinder", icon: "necrobinder", accent: "#9fa6ff", pick: ["Cleanse", "DanseMacabre"] },
+    RegentFemPortraits: { short: "储君", shortEn: "Regent", icon: "regent", accent: "#f0943a", pick: ["Charge", "Monologue"] },
   }
 
   // ---------------- 界面文字 ----------------
@@ -63,9 +64,12 @@
       hintLegacy: "这张的替换图已降为旧版：游戏里默认显示原版，图鉴里可以切到旧版。",
       hintExempt: "这张没有角色出镜，无需替换。",
       hintMulti: "多人卡属于以后的阶段，还没替换，先看看原版。",
-      tmKicker: "作者的另一个 mod",
-      tmTagline: "卡面描述换成图标＋数字",
-      tmDesc: "把卡牌描述换成图标加数字，扫一眼就知道这张牌做什么。下面切换显示，所有卡一起变。",
+      artKicker: "作者的 mod · 三个职业",
+      artName: "卡面替换",
+      artDesc: "使得你卡面插画的角色变成美少女，我说这就是尖塔的诅咒你能反驳我吗？",
+      tmKicker: "作者的 mod · 全部卡牌",
+      tmPageKicker: "作者的 mod",
+      tmDesc: "使得你卡面文本中的文本变成简单的图标和数字，我说这就是尖塔的诅咒你能反驳我吗？",
       tmBack: "返回卡图图鉴",
       tmModes: "显示",
       tmGroups: "分组",
@@ -129,9 +133,12 @@
       hintLegacy: "This replacement has been retired: the game shows the original by default, but you can still view the old art here.",
       hintExempt: "No character in this art, so it doesn't need replacing.",
       hintMulti: "Multiplayer cards come in a later phase. Not replaced yet. Here's the original.",
-      tmKicker: "Another mod by the author",
-      tmTagline: "Card text as icons and numbers",
-      tmDesc: "Turns card descriptions into icons and numbers, so you can read a card at a glance. Switch styles below and every card changes at once.",
+      artKicker: "By the author · three classes",
+      artName: "Card Art Replacement",
+      artDesc: "Turns the characters in your card art into cute girls. I say this is the Spire's curse — can you prove me wrong?",
+      tmKicker: "By the author · every card",
+      tmPageKicker: "A mod by the author",
+      tmDesc: "Turns the text on your cards into simple icons and numbers. I say this is the Spire's curse — can you prove me wrong?",
       tmBack: "Back to Card Art",
       tmModes: "Style",
       tmGroups: "Groups",
@@ -258,8 +265,13 @@
       var short = LANG === "en" ? m.classNameEn || st.shortEn : st.short
       links.appendChild(h("a", { href: href, "data-mod": m.modId }, [icon(st, "topbar-icon"), h("span", { text: short || loc(m, "className") })]))
     })
+    // 作者的两个作品：卡面替换（三个职业）、更直观的手牌，两条同样式的横幅叠在职业面板上面
+    var works = $("hero-works")
+    if (!works) { works = h("div", { class: "hero-works", id: "hero-works" }); hero.parentNode.insertBefore(works, hero) }
+    works.innerHTML = ""
+    if (mods.length) works.appendChild(renderArtEntry(mods))
     if (hasTm()) {
-      hero.appendChild(renderTmEntry())
+      works.appendChild(renderTmEntry())
       var sample = tmSample()
       links.appendChild(h("a", { href: TM_HASH, "data-mod": "tm", class: "topbar-tm" }, [
         sample ? h("img", { class: "topbar-card", src: tmSrc(sample, tmModeId(tmDefaultMode())), alt: "", decoding: "async" }) : null,
@@ -578,23 +590,63 @@
     return n
   }
 
-  /** 首屏入口：横跨三个职业面板下面，左边一叠三种模式的同一张卡。 */
-  function renderTmEntry() {
-    var tm = data.textMod, c = tmSample()
-    var fan = h("span", { class: "hero-tm-fan", "aria-hidden": "true" })
-    if (c) tmModes().forEach(function (m, i) {
-      var src = tmSrc(c, m.id)
-      if (src) fan.appendChild(h("img", { class: "hero-tm-card c" + i, src: src, alt: "", decoding: "async", width: c.w, height: c.h }))
+  /** 首屏的作品横幅：左边扇形叠三张卡（cards: [{src, w, h}]，第 3 张在最上面），中间小字/名字/说明，右边箭头。 */
+  function workEntry(cls, href, cards, kicker, name, line) {
+    var fan = h("span", { class: "hero-work-fan", "aria-hidden": "true" })
+    cards.forEach(function (c, i) {
+      fan.appendChild(h("img", {
+        class: "hero-work-card c" + i, src: c.src, alt: "", decoding: "async", width: c.w, height: c.h,
+        style: c.w && c.h ? "--ar:" + (c.w / c.h).toFixed(3) : null,
+      }))
     })
-    return h("a", { class: "hero-tm", href: TM_HASH }, [
+    return h("a", { class: "hero-work " + cls, href: href }, [
       fan,
-      h("span", { class: "hero-tm-body" }, [
-        h("span", { class: "hero-tm-kicker", text: t("tmKicker") }),
-        h("span", { class: "hero-tm-name", text: loc(tm, "title") }),
-        h("span", { class: "hero-tm-line", text: t("tmTagline") }),
+      h("span", { class: "hero-work-body" }, [
+        h("span", { class: "hero-work-kicker", text: kicker }),
+        h("span", { class: "hero-work-name", text: name }),
+        h("span", { class: "hero-work-line" }, sentences(line)),
       ]),
-      h("img", { class: "hero-tm-go", src: "assets/arrow-r.webp", alt: "", width: 72, height: 72 }),
+      h("img", { class: "hero-work-go", src: "assets/arrow-r.webp", alt: "", width: 72, height: 72 }),
     ])
+  }
+
+  /** 英文说明按第一个句号拆成两段（宽屏各占一行，窄屏照常折行）；中文不拆。 */
+  function sentences(s) {
+    var m = /^(.+?\.)\s+(.+)$/.exec(s)
+    return m ? [h("span", { text: m[1] + " " }), h("span", { text: m[2] })] : [s]
+  }
+
+  /** 卡面替换：每个职业亮一张已替换的卡（游戏渲染的卡面，没有就用插画本身）。 */
+  function artPick(m) {
+    var st = STYLE[m.modId] || {}
+    var ids = [m.featured].concat(st.pick || [])
+    var done = m.cards.filter(function (c) { return c.status === "anime" && c.art[0] })
+    var withCard = done.filter(function (c) { return c.art[0].card })
+    var pool = withCard.length ? withCard : done
+    for (var i = 0; i < ids.length; i++) {
+      for (var j = 0; j < pool.length; j++) if (ids[i] && pool[j].id === ids[i]) return pool[j]
+    }
+    return pool.filter(function (c) { return c.rarity === "rare" })[0] || pool[0] || null
+  }
+  function renderArtEntry(mods) {
+    var cards = []
+    mods.slice(0, 3).forEach(function (m) {
+      var c = artPick(m), im = c && face(c.art[0])
+      if (im && im.thumb) cards.push({ src: im.thumb, w: im.w, h: im.h })
+    })
+    // 中间那张放最上面：按 左、右、中 的顺序叠
+    if (cards.length === 3) cards = [cards[0], cards[2], cards[1]]
+    return workEntry("hero-art", "#" + mods[0].modId, cards, t("artKicker"), t("artName"), t("artDesc"))
+  }
+
+  /** 更直观的手牌：一叠三种模式的同一张卡。 */
+  function renderTmEntry() {
+    var tm = data.textMod, c = tmSample(), cards = []
+    if (c) tmModes().forEach(function (m) {
+      var src = tmSrc(c, m.id)
+      if (src) cards.push({ src: src, w: c.w, h: c.h })
+    })
+    return workEntry("hero-tm", TM_HASH, cards, t("tmKicker"), loc(tm, "title"), t("tmDesc"))
   }
 
   /** 按网址决定显示哪个视图；rerender：数据或语言变了，在原地重画不滚动。 */
@@ -640,7 +692,7 @@
     var head = h("div", { class: "mod-head tm-head" }, [
       h("div", { class: "banner mod-banner tm-banner" }, [h("h1", { text: loc(tm, "title") })]),
       h("div", { class: "panel mod-panel tm-panel" }, [
-        h("p", { class: "tm-kicker", text: t("tmKicker") + (tm.version ? " · v" + String(tm.version).replace(/^v/i, "") : "") }),
+        h("p", { class: "tm-kicker", text: t("tmPageKicker") + (tm.version ? " · v" + String(tm.version).replace(/^v/i, "") : "") }),
         h("p", { class: "tm-desc", text: t("tmDesc") }),
         h("div", { class: "mod-btns tm-btns" }, [
           tm.workshopUrl ? h("a", { class: "btn", href: tm.workshopUrl, target: "_blank", rel: "noopener", text: t("workshop") }) : null,
