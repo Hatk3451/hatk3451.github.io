@@ -63,6 +63,20 @@
       hintLegacy: "这张的替换图已降为旧版：游戏里默认显示原版，图鉴里可以切到旧版。",
       hintExempt: "这张没有角色出镜，无需替换。",
       hintMulti: "多人卡属于以后的阶段，还没替换，先看看原版。",
+      tmKicker: "作者的另一个 mod",
+      tmTagline: "卡面描述换成图标＋数字",
+      tmDesc: "把卡牌描述换成图标加数字，扫一眼就知道这张牌做什么。下面切换显示，所有卡一起变。",
+      tmBack: "返回卡图图鉴",
+      tmModes: "显示",
+      tmGroups: "分组",
+      tmFilter: "只看有变化的牌",
+      tmChanged: function (n) { return "有变化 <b>" + n + "</b>" },
+      tmAll: function (n) { return "全部 <b>" + n + "</b>" },
+      tmKeys: "键盘 1 / 2 / 3 快速切换",
+      tmSame: "无变化",
+      tmEmpty: "这一组的牌几种显示都一样。",
+      tmHintSame: "这张牌几种显示都一样。",
+      tmHintPick: "点一张，全页都换成这种显示",
     },
     en: {
       siteName: "Card Art Gallery",
@@ -115,6 +129,20 @@
       hintLegacy: "This replacement has been retired: the game shows the original by default, but you can still view the old art here.",
       hintExempt: "No character in this art, so it doesn't need replacing.",
       hintMulti: "Multiplayer cards come in a later phase. Not replaced yet. Here's the original.",
+      tmKicker: "Another mod by the author",
+      tmTagline: "Card text as icons and numbers",
+      tmDesc: "Turns card descriptions into icons and numbers, so you can read a card at a glance. Switch styles below and every card changes at once.",
+      tmBack: "Back to Card Art",
+      tmModes: "Style",
+      tmGroups: "Groups",
+      tmFilter: "Only cards that change",
+      tmChanged: function (n) { return "Changed <b>" + n + "</b>" },
+      tmAll: function (n) { return "All <b>" + n + "</b>" },
+      tmKeys: "Press 1 / 2 / 3 to switch",
+      tmSame: "Unchanged",
+      tmEmpty: "Every card in this group looks the same in all styles.",
+      tmHintSame: "This card looks the same in every style.",
+      tmHintPick: "Click one to use that style for the whole page",
     },
   }
   var LANG_KEY = "site-lang"
@@ -230,6 +258,14 @@
       var short = LANG === "en" ? m.classNameEn || st.shortEn : st.short
       links.appendChild(h("a", { href: href, "data-mod": m.modId }, [icon(st, "topbar-icon"), h("span", { text: short || loc(m, "className") })]))
     })
+    if (hasTm()) {
+      hero.appendChild(renderTmEntry())
+      var sample = tmSample()
+      links.appendChild(h("a", { href: TM_HASH, "data-mod": "tm", class: "topbar-tm" }, [
+        sample ? h("img", { class: "topbar-card", src: tmSrc(sample, tmModeId(tmDefaultMode())), alt: "", decoding: "async" }) : null,
+        h("span", { text: loc(data.textMod, "title") }),
+      ]))
+    }
 
     var main = $("mods")
     main.innerHTML = ""
@@ -238,6 +274,7 @@
     renderFooter()
     watchSections()
     if (lb.open) renderLb()
+    route(true)
   }
 
   function renderMod(m, mi) {
@@ -494,6 +531,385 @@
     }, { rootMargin: "-45% 0px -50% 0px" })
     Array.prototype.forEach.call(document.querySelectorAll("section.mod"), function (s) { sectionIo.observe(s) })
   }
+
+  // ---------------- 「更直观的手牌」展示页（#clearer-hand） ----------------
+  // 数据在 data.textMod（格式见 .outsource/textmod-contract.md），没有就不显示入口。
+  // 同一页里换视图：首屏和职业网格藏起来，显示 <main id="tm">。
+  // 每张卡把几种模式的图叠在一起（同一网址只放一张），切模式只改网格上的 data-m，不重新载图，所以不闪。
+  var TM_HASH = "#clearer-hand"
+  var TM_MODE_KEY = "tm-mode"
+  var tmState = { mode: -1, group: 0, only: true, view: "gallery", galleryY: 0 }
+  var tmEls = null // { grid, groups, filter, modes, count }
+
+  function hasTm() { var tm = data && data.textMod; return !!(tm && tm.groups && tm.groups.length && tm.modes && tm.modes.length) }
+  function tmModes() { return data.textMod.modes }
+  function tmModeId(i) { var m = tmModes()[i]; return m ? m.id : null }
+  function tmDefaultMode() {
+    var ms = tmModes(), want = data.textMod.defaultMode
+    for (var i = 0; i < ms.length; i++) if (ms[i].id === want) return i
+    return ms.length - 1
+  }
+  function tmMode() {
+    if (tmState.mode < 0 || tmState.mode >= tmModes().length) {
+      var saved = null
+      try { saved = localStorage.getItem(TM_MODE_KEY) } catch (_) {}
+      var i = tmModes().map(function (m) { return m.id }).indexOf(saved)
+      tmState.mode = i >= 0 ? i : tmDefaultMode()
+    }
+    return tmState.mode
+  }
+  /** 英文模式用 imgEn，整张缺或缺某种模式都退回 img。 */
+  function tmSrc(card, modeId) {
+    var en = LANG === "en" && card.imgEn && card.imgEn[modeId]
+    return en || (card.img && card.img[modeId]) || null
+  }
+  function tmSample() {
+    var g = data.textMod.groups
+    for (var i = 0; i < g.length; i++) for (var j = 0; j < (g[i].cards || []).length; j++) if (g[i].cards[j].changed) return g[i].cards[j]
+    return g[0].cards && g[0].cards[0]
+  }
+  function tmGroupCards(gi) {
+    var cards = (data.textMod.groups[gi] || {}).cards || []
+    return tmState.only ? cards.filter(function (c) { return c.changed }) : cards
+  }
+  function tmCount(g) {
+    var n = 0
+    ;(g.cards || []).forEach(function (c) { if (c.changed) n++ })
+    return n
+  }
+
+  /** 首屏入口：横跨三个职业面板下面，左边一叠三种模式的同一张卡。 */
+  function renderTmEntry() {
+    var tm = data.textMod, c = tmSample()
+    var fan = h("span", { class: "hero-tm-fan", "aria-hidden": "true" })
+    if (c) tmModes().forEach(function (m, i) {
+      var src = tmSrc(c, m.id)
+      if (src) fan.appendChild(h("img", { class: "hero-tm-card c" + i, src: src, alt: "", decoding: "async", width: c.w, height: c.h }))
+    })
+    return h("a", { class: "hero-tm", href: TM_HASH }, [
+      fan,
+      h("span", { class: "hero-tm-body" }, [
+        h("span", { class: "hero-tm-kicker", text: t("tmKicker") }),
+        h("span", { class: "hero-tm-name", text: loc(tm, "title") }),
+        h("span", { class: "hero-tm-line", text: t("tmTagline") }),
+      ]),
+      h("img", { class: "hero-tm-go", src: "assets/arrow-r.webp", alt: "", width: 72, height: 72 }),
+    ])
+  }
+
+  /** 按网址决定显示哪个视图；rerender：数据或语言变了，在原地重画不滚动。 */
+  function route(rerender) {
+    var want = hasTm() && location.hash === TM_HASH ? "tm" : "gallery"
+    var was = tmState.view
+    if (want === "tm") {
+      if (was !== "tm") tmState.galleryY = scrollY
+      $("top").hidden = true
+      $("mods").hidden = true
+      $("tm").hidden = false
+      tmState.view = "tm"
+      if (rerender || was !== "tm" || !tmEls) renderTm()
+      document.title = loc(data.textMod, "title") + " · " + t("siteName")
+      if (was !== "tm") scrollTo(0, 0)
+    } else {
+      $("top").hidden = false
+      $("mods").hidden = false
+      $("tm").hidden = true
+      tmState.view = "gallery"
+      if (tmLb.open) hideTmLb()
+      document.title = t("docTitle")
+      if (was === "tm") {
+        var id = location.hash.slice(1)
+        var target = id && id !== "top" ? document.getElementById(id) : null
+        if (target) target.scrollIntoView()
+        else scrollTo(0, location.hash === "#top" ? 0 : tmState.galleryY)
+      }
+    }
+    Array.prototype.forEach.call(document.querySelectorAll(".topbar-links a"), function (a) {
+      if (tmState.view === "tm" || a.dataset.mod === "tm") a.classList.toggle("on", tmState.view === "tm" && a.dataset.mod === "tm")
+    })
+  }
+  window.addEventListener("hashchange", function () { if (data) route(false) })
+  if (location.hash === TM_HASH) $("top").hidden = true // 数据到之前先别闪出首屏
+
+  function renderTm() {
+    var tm = data.textMod
+    var main = $("tm")
+    main.innerHTML = ""
+    if (tmState.group >= tm.groups.length) tmState.group = 0
+
+    var head = h("div", { class: "mod-head tm-head" }, [
+      h("div", { class: "banner mod-banner tm-banner" }, [h("h1", { text: loc(tm, "title") })]),
+      h("div", { class: "panel mod-panel tm-panel" }, [
+        h("p", { class: "tm-kicker", text: t("tmKicker") + (tm.version ? " · v" + String(tm.version).replace(/^v/i, "") : "") }),
+        h("p", { class: "tm-desc", text: t("tmDesc") }),
+        h("div", { class: "mod-btns tm-btns" }, [
+          tm.workshopUrl ? h("a", { class: "btn", href: tm.workshopUrl, target: "_blank", rel: "noopener", text: t("workshop") }) : null,
+          h("a", { class: "btn btn-alt", href: "#top", text: t("tmBack") }),
+        ]),
+      ]),
+    ])
+
+    var modes = h("div", { class: "tm-modes", role: "group", "aria-label": t("tmModes") })
+    tmModes().forEach(function (m, i) {
+      var b = h("button", { type: "button", class: "lb-tab tm-mode", "data-i": i, text: loc(m, "name") })
+      b.addEventListener("click", function () { setTmMode(i) })
+      modes.appendChild(b)
+    })
+    var filter = h("div", { class: "tm-filter", role: "group", "aria-label": t("tmFilter") })
+    var groups = h("div", { class: "tm-groups", role: "group", "aria-label": t("tmGroups") })
+    var grid = h("div", { class: "tm-grid" })
+    var bar = h("div", { class: "tm-bar" }, [h("div", { class: "tm-bar-inner" }, [
+      modes,
+      filter,
+      h("span", { class: "tm-keys", text: t("tmKeys") }),
+    ])])
+    main.appendChild(h("div", { class: "tm-inner" }, [head]))
+    main.appendChild(bar)
+    main.appendChild(h("div", { class: "tm-inner" }, [groups, grid]))
+    tmEls = { grid: grid, groups: groups, filter: filter, modes: modes }
+    renderTmFilter()
+    renderTmGroups()
+    renderTmGrid()
+    setTmMode(tmMode(), true)
+    if (tmLb.open) renderTmLb()
+  }
+
+  function renderTmFilter() {
+    var f = tmEls.filter, g = data.textMod.groups[tmState.group]
+    f.innerHTML = ""
+    ;[[true, t("tmChanged", tmCount(g))], [false, t("tmAll", (g.cards || []).length)]].forEach(function (o) {
+      var b = h("button", { type: "button", class: "tm-chip" + (tmState.only === o[0] ? " on" : ""), "aria-pressed": tmState.only === o[0] ? "true" : "false", html: o[1] })
+      b.addEventListener("click", function () {
+        if (tmState.only === o[0]) return
+        tmState.only = o[0]
+        renderTmFilter(); renderTmGroups(); renderTmGrid(); tmKeepInView()
+      })
+      f.appendChild(b)
+    })
+  }
+
+  function renderTmGroups() {
+    var box = tmEls.groups
+    box.innerHTML = ""
+    data.textMod.groups.forEach(function (g, gi) {
+      var n = tmState.only ? tmCount(g) : (g.cards || []).length
+      var on = gi === tmState.group
+      var b = h("button", { type: "button", class: "lb-tab tm-group" + (on ? " on" : ""), "aria-pressed": on ? "true" : "false" }, [
+        g.icon ? h("img", { class: "tm-group-icon", src: g.icon, alt: "", width: 85, height: 85, decoding: "async" }) : null,
+        h("span", { text: loc(g, "name") }),
+        h("span", { class: "tm-group-n", text: String(n) }),
+      ])
+      b.addEventListener("click", function () {
+        if (tmState.group === gi) return
+        tmState.group = gi
+        renderTmFilter(); renderTmGroups(); renderTmGrid(); tmKeepInView()
+      })
+      box.appendChild(b)
+    })
+  }
+
+  function renderTmGrid() {
+    var grid = tmEls.grid
+    var cards = tmGroupCards(tmState.group)
+    grid.innerHTML = ""
+    grid.classList.toggle("empty", !cards.length)
+    if (!cards.length) { grid.appendChild(h("p", { class: "tm-empty", text: t("tmEmpty") })); return }
+    var ids = tmModes().map(function (m) { return m.id })
+    cards.forEach(function (c, ci) {
+      var name = loc(c, "name")
+      var art = h("span", { class: "tm-card-art", style: c.w && c.h ? "aspect-ratio:" + c.w + "/" + c.h : null })
+      // 同一网址只放一张，class 里记下它属于哪几种模式（m0 m1 …）
+      var byUrl = {}
+      ids.forEach(function (id, i) {
+        var src = tmSrc(c, id)
+        if (!src) return
+        if (byUrl[src]) { byUrl[src].classList.add("m" + i); return }
+        var img = lazyImg(src, "tm-img m" + i, name)
+        byUrl[src] = img
+        art.appendChild(img)
+      })
+      var tile = h("button", { type: "button", class: "tm-card" + (c.changed ? "" : " same"), "data-i": ci, title: name, "aria-label": name }, [
+        art,
+        c.changed ? null : h("span", { class: "tile-tags" }, [h("span", { class: "tag", text: t("tmSame") })]),
+      ])
+      tile.addEventListener("click", function () { openTmLb(ci) })
+      grid.appendChild(tile)
+    })
+    grid.dataset.m = tmMode()
+  }
+
+  /** 换分组或筛选后，如果已经滚过了分组按钮，就把分组按钮拉回到控制条下面。 */
+  function tmKeepInView() {
+    var bar = document.querySelector(".tm-bar")
+    var top = tmEls.groups.getBoundingClientRect().top
+    var off = (bar ? bar.offsetHeight : 0) + document.getElementById("topbar").offsetHeight + 8
+    if (top < off) scrollTo(0, top + scrollY - off)
+  }
+
+  function setTmMode(i, quiet) {
+    if (!hasTm() || i < 0 || i >= tmModes().length) return
+    tmState.mode = i
+    if (!quiet) try { localStorage.setItem(TM_MODE_KEY, tmModeId(i)) } catch (_) {}
+    if (tmEls) {
+      tmEls.grid.dataset.m = i
+      Array.prototype.forEach.call(tmEls.modes.children, function (b) {
+        var on = +b.dataset.i === i
+        b.classList.toggle("on", on)
+        b.setAttribute("aria-pressed", on ? "true" : "false")
+      })
+    }
+    if (tmLb.open) tmLbMode()
+  }
+
+  // 键盘 1 / 2 / 3 切模式（展示页和它的大图里都管用）
+  document.addEventListener("keydown", function (e) {
+    if (tmState.view !== "tm" || dlg || e.ctrlKey || e.metaKey || e.altKey) return
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return
+    var n = +e.key
+    if (n >= 1 && n <= tmModes().length) { setTmMode(n - 1); return }
+    if (!tmLb.open) return
+    if (e.key === "Escape") { e.preventDefault(); closeTmLb() }
+    else if (e.key === "ArrowLeft") tmStep(-1)
+    else if (e.key === "ArrowRight") tmStep(1)
+  })
+
+  // ---------- 展示页的大图：几种模式并排（窄屏一次一张，用按钮切） ----------
+  var tmLb = { open: false, i: 0, el: null }
+  function tmLbEl() {
+    if (tmLb.el) return tmLb.el
+    var q = {}
+    var mk = function (k, el) { q[k] = el; return el }
+    var root = h("div", { class: "lb tm-lb", role: "dialog", "aria-modal": "true", hidden: true }, [
+      h("div", { class: "lb-backdrop", "data-close": "" }),
+      h("div", { class: "lb-panel" }, [
+        h("div", { class: "lb-head" }, [
+          mk("close", h("button", { class: "lb-close", type: "button", "data-close": "" })),
+          h("div", { class: "lb-titles" }, [mk("group", h("span", { class: "lb-class" })), mk("name", h("h2", { class: "lb-name" }))]),
+        ]),
+        h("div", { class: "lb-stage" }, [
+          mk("prev", h("button", { class: "lb-nav lb-prev", type: "button" })),
+          mk("center", h("div", { class: "lb-center tm-lb-center" }, [
+            mk("trio", h("div", { class: "tm-trio" })),
+            mk("under", h("div", { class: "lb-under" }, [mk("tabs", h("div", { class: "lb-tabs tm-lb-tabs" })), mk("hint", h("p", { class: "lb-hint" }))])),
+          ])),
+          mk("next", h("button", { class: "lb-nav lb-next", type: "button" })),
+        ]),
+        h("div", { class: "lb-foot" }, [h("div", { class: "lb-pager" }, [
+          mk("prev2", h("button", { class: "lb-arrow prev", type: "button" })),
+          mk("count", h("span", { class: "lb-count" })),
+          mk("next2", h("button", { class: "lb-arrow next", type: "button" })),
+        ])]),
+      ]),
+    ])
+    root.addEventListener("click", function (e) { if (e.target.closest("[data-close]")) closeTmLb() })
+    ;[q.prev, q.prev2].forEach(function (b) { b.addEventListener("click", function () { tmStep(-1) }) })
+    ;[q.next, q.next2].forEach(function (b) { b.addEventListener("click", function () { tmStep(1) }) })
+    // 窄屏一次一张：左右滑动换模式
+    var sx = null
+    q.trio.addEventListener("pointerdown", function (e) { sx = e.clientX })
+    q.trio.addEventListener("pointerup", function (e) {
+      if (sx == null || !tmNarrow()) return
+      var dx = e.clientX - sx
+      sx = null
+      if (Math.abs(dx) > 40) setTmMode((tmMode() + (dx < 0 ? 1 : -1) + tmModes().length) % tmModes().length)
+    })
+    q.trio.addEventListener("pointercancel", function () { sx = null })
+    document.body.appendChild(root)
+    tmLb.el = root
+    tmLb.q = q
+    return root
+  }
+  function openTmLb(i) {
+    var root = tmLbEl()
+    tmLb.i = i
+    if (!tmLb.open) {
+      tmLb.open = true
+      root.hidden = false
+      document.body.classList.add("lb-open")
+      history.pushState({ tmlb: true }, "")
+    }
+    renderTmLb()
+  }
+  function closeTmLb() {
+    if (!tmLb.open) return
+    if (history.state && history.state.tmlb) history.back()
+    else hideTmLb()
+  }
+  function hideTmLb() {
+    tmLb.open = false
+    tmLb.el.hidden = true
+    document.body.classList.remove("lb-open")
+    var tile = tmEls && tmEls.grid.querySelector('.tm-card[data-i="' + tmLb.i + '"]')
+    if (tile && tmState.view === "tm") tile.focus({ preventScroll: true })
+  }
+  window.addEventListener("popstate", function () { if (tmLb.open && !(history.state && history.state.tmlb)) hideTmLb() })
+  if (history.state && history.state.tmlb) history.replaceState(null, "")
+
+  function tmStep(d) {
+    var n = tmLb.i + d
+    if (n < 0 || n >= tmGroupCards(tmState.group).length) return
+    tmLb.i = n
+    renderTmLb()
+  }
+
+  function renderTmLb() {
+    var q = tmLb.q, g = data.textMod.groups[tmState.group]
+    var cards = tmGroupCards(tmState.group)
+    var c = cards[tmLb.i]
+    if (!c) return hideTmLb()
+    q.close.textContent = t("back")
+    q.close.setAttribute("aria-label", t("close"))
+    ;[q.prev, q.prev2].forEach(function (b) { b.disabled = tmLb.i === 0; b.setAttribute("aria-label", t("prev")) })
+    ;[q.next, q.next2].forEach(function (b) { b.disabled = tmLb.i === cards.length - 1; b.setAttribute("aria-label", t("next")) })
+    q.group.textContent = loc(g, "name")
+    q.name.textContent = loc(c, "name")
+    tmLb.el.setAttribute("aria-label", loc(c, "name"))
+    q.count.textContent = tmLb.i + 1 + " / " + cards.length
+
+    q.trio.innerHTML = ""
+    q.tabs.innerHTML = ""
+    tmModes().forEach(function (m, i) {
+      var src = tmSrc(c, m.id)
+      var img = h("img", { class: "tm-fig-img", alt: loc(c, "name") + " · " + loc(m, "name"), decoding: "async", draggable: "false" })
+      if (src) img.src = src
+      var fig = h("button", { type: "button", class: "tm-fig", "data-i": i, title: loc(m, "name") }, [img, h("span", { class: "tm-cap", text: loc(m, "name") })])
+      fig.addEventListener("click", function () { if (!tmNarrow()) setTmMode(i) })
+      q.trio.appendChild(fig)
+      var tab = h("button", { type: "button", class: "lb-tab", "data-i": i, text: loc(m, "name") })
+      tab.addEventListener("click", function () { setTmMode(i) })
+      q.tabs.appendChild(tab)
+    })
+    q.trio.dataset.w = c.w || 300
+    q.trio.dataset.h = c.h || 422
+    q.hint.textContent = !c.changed ? t("tmHintSame") : tmNarrow() ? "" : t("tmHintPick")
+    tmLbMode()
+    fitTm()
+  }
+  function tmLbMode() {
+    var q = tmLb.q, mi = tmMode()
+    ;[q.trio, q.tabs].forEach(function (box) {
+      Array.prototype.forEach.call(box.children, function (b) {
+        var on = +b.dataset.i === mi
+        b.classList.toggle("on", on)
+        b.setAttribute("aria-pressed", on ? "true" : "false")
+      })
+    })
+  }
+  function tmNarrow() { return window.matchMedia("(max-width: 719px)").matches }
+  function fitTm() {
+    if (!tmLb.open) return
+    var q = tmLb.q
+    var n = tmNarrow() ? 1 : q.trio.children.length
+    var gap = n > 1 ? 18 : 0
+    var cap = 40 // 每张下面的模式名
+    var aw = q.center.clientWidth
+    var ah = q.center.clientHeight - (q.under.offsetHeight ? q.under.offsetHeight + 14 : 0) - (n > 1 ? cap : 0)
+    var r = q.trio.dataset.w / q.trio.dataset.h
+    var w = Math.floor(Math.max(60, Math.min((aw - gap * (n - 1)) / n, ah * r, +q.trio.dataset.w * 1.6)))
+    q.trio.style.setProperty("--fw", w + "px")
+    q.trio.style.setProperty("--fh", Math.floor(w / r) + "px")
+  }
+  window.addEventListener("resize", fitTm)
 
   // ---------------- 大图对比 ----------------
   var lb = { open: false, m: 0, c: 0, a: 0, x: 50 }
