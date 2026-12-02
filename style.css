@@ -463,6 +463,23 @@ html[lang="en"] .hero-work-kicker { letter-spacing: 0.04em; }
   .hero-work-line { font-size: 14.5px; }
   .hero-work-go { width: 40px; height: 40px; margin-right: 4px; }
 }
+/* 当前页那条（展示页上的「更直观的手牌」）：不可点，金边描一圈，箭头换成「当前页」小牌 */
+.hero-work.here { cursor: default; box-shadow: 0 0 0 2px rgba(230, 194, 122, 0.85), 0 0 16px rgba(230, 194, 122, 0.25); }
+.hero-work.here:hover { transform: none; filter: none; }
+.hero-work.here.hero-tm:hover .hero-work-card.c0 { transform: translateX(-34%) rotate(-11deg); }
+.hero-work.here.hero-tm:hover .hero-work-card.c1 { transform: translateX(34%) rotate(11deg); }
+.hero-work-here {
+  flex: none; padding: 2px 9px 3px; font-size: 12px; line-height: 1.4; white-space: nowrap;
+  color: var(--ink); background: var(--accent); border: 2px solid #8a6a2a; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+/* 展示页：两条在标题面板下面，宽屏并排（只占一排高，不把卡面往下挤太多），窄屏上下叠 */
+.tm-works { max-width: none; margin: -6px 0 22px; }
+@media (min-width: 960px) {
+  .tm-works { grid-template-columns: 1fr 1fr; }
+  .tm-works .hero-work { gap: 16px; padding: 10px 16px 10px 12px; }
+  .tm-works .hero-work-body { flex: 1 1 0; }
+  .tm-works .hero-work-line { font-size: 13.5px; text-wrap: pretty; }
+}
 .topbar-links a.topbar-tm { margin-left: 6px; padding-left: 8px; }
 .topbar-card { width: auto; height: 30px; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6)); }
 
