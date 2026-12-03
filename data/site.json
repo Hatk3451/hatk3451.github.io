@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:42:34.417Z",
+  "generatedAt": "2026-12-03T18:30:57.367Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -1624,19 +1624,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/f73e2e2964126c02-480.webp",
-              "full": "img/f73e2e2964126c02-1000.webp",
+              "thumb": "img/5a99df0416559464-480.webp",
+              "full": "img/5a99df0416559464-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/8e60b51e92c6aeb1-hand.webp",
-                "full": "img/8e60b51e92c6aeb1-inspect.webp",
+                "thumb": "img/089ad4eda9dfe0e3-hand.webp",
+                "full": "img/089ad4eda9dfe0e3-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/6a181ae799a16212-hand.webp",
-                "full": "img/6a181ae799a16212-inspect.webp",
+                "thumb": "img/de1c23ff25024d37-hand.webp",
+                "full": "img/de1c23ff25024d37-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -7646,19 +7646,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/0be2006fca22acf2-480.webp",
-              "full": "img/0be2006fca22acf2-1000.webp",
+              "thumb": "img/dd1f41a5c58da8a6-480.webp",
+              "full": "img/dd1f41a5c58da8a6-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/58e9838f936798ed-hand.webp",
-                "full": "img/58e9838f936798ed-inspect.webp",
+                "thumb": "img/462ba09a109a4b1a-hand.webp",
+                "full": "img/462ba09a109a4b1a-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/0d688f23eab03556-hand.webp",
-                "full": "img/0d688f23eab03556-inspect.webp",
+                "thumb": "img/6860dd2c97138e0f-hand.webp",
+                "full": "img/6860dd2c97138e0f-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -7792,19 +7792,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/5f993a349ca6451f-480.webp",
-              "full": "img/5f993a349ca6451f-1000.webp",
+              "thumb": "img/84a94a59702c734a-480.webp",
+              "full": "img/84a94a59702c734a-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/0bc9e316ec06f5a5-hand.webp",
-                "full": "img/0bc9e316ec06f5a5-inspect.webp",
+                "thumb": "img/8538a3dec8925517-hand.webp",
+                "full": "img/8538a3dec8925517-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/c87e7f2f09ca6eaf-hand.webp",
-                "full": "img/c87e7f2f09ca6eaf-inspect.webp",
+                "thumb": "img/6e58446637604e10-hand.webp",
+                "full": "img/6e58446637604e10-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -8161,19 +8161,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/5711aea172d0906c-480.webp",
+              "full": "img/5711aea172d0906c-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/8c9e7692e0da879e-hand.webp",
+                "full": "img/8c9e7692e0da879e-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/f193702b797a1dea-hand.webp",
+                "full": "img/f193702b797a1dea-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/fceb3af2c571193a-480.webp",
               "full": "img/fceb3af2c571193a-1000.webp",
               "w": 1000,
               "h": 778,
               "card": {
-                "thumb": "img/2cd77ec09c4a360e-hand.webp",
-                "full": "img/2cd77ec09c4a360e-inspect.webp",
+                "thumb": "img/2450e60852783bfb-hand.webp",
+                "full": "img/2450e60852783bfb-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/71fb7d451c1175c1-hand.webp",
-                "full": "img/71fb7d451c1175c1-inspect.webp",
+                "thumb": "img/dcbe3ae34372937d-hand.webp",
+                "full": "img/dcbe3ae34372937d-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -8713,19 +8733,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/83b27e3b769b28ad-480.webp",
-              "full": "img/83b27e3b769b28ad-1000.webp",
+              "thumb": "img/8a29d0666dd58495-480.webp",
+              "full": "img/8a29d0666dd58495-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/42d176ca8182098c-hand.webp",
-                "full": "img/42d176ca8182098c-inspect.webp",
+                "thumb": "img/7a754f6f65d83ae5-hand.webp",
+                "full": "img/7a754f6f65d83ae5-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/766840749c9485b6-hand.webp",
-                "full": "img/766840749c9485b6-inspect.webp",
+                "thumb": "img/a2312b6a65d16729-hand.webp",
+                "full": "img/a2312b6a65d16729-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -9013,19 +9033,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/2f07361d65b77735-480.webp",
-              "full": "img/2f07361d65b77735-1000.webp",
+              "thumb": "img/faaa921d25f19893-480.webp",
+              "full": "img/faaa921d25f19893-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/07c9b6b5606c8966-hand.webp",
-                "full": "img/07c9b6b5606c8966-inspect.webp",
+                "thumb": "img/73ebcb48ea61f52e-hand.webp",
+                "full": "img/73ebcb48ea61f52e-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/8fdbcb9c2736346d-hand.webp",
-                "full": "img/8fdbcb9c2736346d-inspect.webp",
+                "thumb": "img/2badd38b421166e8-hand.webp",
+                "full": "img/2badd38b421166e8-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -11518,6 +11538,2668 @@
               }
             }
           ]
+        }
+      ]
+    },
+    {
+      "modId": "FoolFemPortraits",
+      "className": "愚者",
+      "title": "卡面替换 - 愚者",
+      "description": "愚者卡图替换 mod（测试中）",
+      "version": "v0.1.0",
+      "classNameEn": "Fool",
+      "titleEn": "Card Art Replacement - Fool",
+      "cover": {
+        "thumb": "img/f0847b00dc99b7f2-480.webp",
+        "full": "img/f0847b00dc99b7f2-1000.webp",
+        "w": 400,
+        "h": 400
+      },
+      "links": {
+        "workshop": null,
+        "nexus": null
+      },
+      "stats": {
+        "total": 91,
+        "anime": 4,
+        "exempt": 0,
+        "multiplayer": {
+          "total": 0,
+          "anime": 0
+        }
+      },
+      "cards": [
+        {
+          "id": "StrikeFool",
+          "name": "打击",
+          "nameEn": "Strike",
+          "type": "attack",
+          "rarity": "basic",
+          "tag": null,
+          "status": "anime",
+          "original": {
+            "thumb": "img/81743d73e6652903-480.webp",
+            "full": "img/81743d73e6652903-1000.webp",
+            "w": 1000,
+            "h": 760,
+            "card": {
+              "thumb": "img/3ba3ac12ee114dbd-hand.webp",
+              "full": "img/3ba3ac12ee114dbd-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/fb8755dff8a1f253-hand.webp",
+              "full": "img/fb8755dff8a1f253-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/ba57ec8175e44f5e-480.webp",
+              "full": "img/ba57ec8175e44f5e-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/88da56783e3fcf86-hand.webp",
+                "full": "img/88da56783e3fcf86-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/1af3b454f38e8815-hand.webp",
+                "full": "img/1af3b454f38e8815-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
+        },
+        {
+          "id": "DefendFool",
+          "name": "防御",
+          "nameEn": "Defend",
+          "type": "skill",
+          "rarity": "basic",
+          "tag": null,
+          "status": "anime",
+          "original": {
+            "thumb": "img/4d2f04fc3f7e5ade-480.webp",
+            "full": "img/4d2f04fc3f7e5ade-1000.webp",
+            "w": 1000,
+            "h": 760,
+            "card": {
+              "thumb": "img/a4bdf3a6534ba756-hand.webp",
+              "full": "img/a4bdf3a6534ba756-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/4f41fb002fe4dcda-hand.webp",
+              "full": "img/4f41fb002fe4dcda-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/7ff1bd64fe14bacd-480.webp",
+              "full": "img/7ff1bd64fe14bacd-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/4542c0cda96a5777-hand.webp",
+                "full": "img/4542c0cda96a5777-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/a9ae2691336cf63e-hand.webp",
+                "full": "img/a9ae2691336cf63e-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
+        },
+        {
+          "id": "FoolishShot",
+          "name": "愚蠢射击",
+          "nameEn": "Foolish Shot",
+          "type": "attack",
+          "rarity": "basic",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/976b49aa9f072c94-480.webp",
+            "full": "img/976b49aa9f072c94-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/b60c24f0908f72a3-hand.webp",
+              "full": "img/b60c24f0908f72a3-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/53692396c7e06d5e-hand.webp",
+              "full": "img/53692396c7e06d5e-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "SorrowfulStrike",
+          "name": "哀伤打击",
+          "nameEn": "Sorrowful Strike",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/293fd503de08d8c1-480.webp",
+            "full": "img/293fd503de08d8c1-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/a23017f7b2693b7c-hand.webp",
+              "full": "img/a23017f7b2693b7c-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/2b37ecc61325c99f-hand.webp",
+              "full": "img/2b37ecc61325c99f-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "MourningBlow",
+          "name": "悲痛一击",
+          "nameEn": "Mourning Blow",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/c15507eb201a0a8a-480.webp",
+            "full": "img/c15507eb201a0a8a-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/f28ac2793dcad4d2-hand.webp",
+              "full": "img/f28ac2793dcad4d2-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/fa1e7e22b5f1ebca-hand.webp",
+              "full": "img/fa1e7e22b5f1ebca-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "BowSmack",
+          "name": "持弓猛击",
+          "nameEn": "Bow Smack",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/b638516cfcbd3c06-480.webp",
+            "full": "img/b638516cfcbd3c06-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/56afb8ad19bfc447-hand.webp",
+              "full": "img/56afb8ad19bfc447-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/bb0f48f06931876f-hand.webp",
+              "full": "img/bb0f48f06931876f-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Nock",
+          "name": "搭箭",
+          "nameEn": "Nock",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a064b4bb589c347c-480.webp",
+            "full": "img/a064b4bb589c347c-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/3a56a79b994bba8b-hand.webp",
+              "full": "img/3a56a79b994bba8b-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/aae044fdd2997b2a-hand.webp",
+              "full": "img/aae044fdd2997b2a-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "KiChant",
+          "name": "叽 唱诵",
+          "nameEn": "Ki Chant",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/41d9c86a6b108a09-480.webp",
+            "full": "img/41d9c86a6b108a09-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/fc48ec16d11aae76-hand.webp",
+              "full": "img/fc48ec16d11aae76-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/11effaae2481e9ae-hand.webp",
+              "full": "img/11effaae2481e9ae-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "KiHop",
+          "name": "叽 跳跃",
+          "nameEn": "Ki Hop",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/e2a12cd09bc0a163-480.webp",
+            "full": "img/e2a12cd09bc0a163-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/04cb2fbf7e02d705-hand.webp",
+              "full": "img/04cb2fbf7e02d705-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d2c9a592c46c2c3e-hand.webp",
+              "full": "img/d2c9a592c46c2c3e-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "KiWhip",
+          "name": "叽 长鞭",
+          "nameEn": "Ki Whip",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/6355c0fcc6fe552f-480.webp",
+            "full": "img/6355c0fcc6fe552f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/08136a3e2057d018-hand.webp",
+              "full": "img/08136a3e2057d018-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/60e5409ab24fffec-hand.webp",
+              "full": "img/60e5409ab24fffec-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ArrowStab",
+          "name": "箭矢戳击",
+          "nameEn": "Arrow Stab",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/04aec8c9998b8f37-480.webp",
+            "full": "img/04aec8c9998b8f37-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/5d6b2c2ddfce6e71-hand.webp",
+              "full": "img/5d6b2c2ddfce6e71-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/f475865b4e1da82c-hand.webp",
+              "full": "img/f475865b4e1da82c-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ChoBarbs",
+          "name": "啾 尖刺",
+          "nameEn": "Cho Barbs",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/158294875ecabc6b-480.webp",
+            "full": "img/158294875ecabc6b-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/f8c484b86f697d54-hand.webp",
+              "full": "img/f8c484b86f697d54-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/2a843f04a15932be-hand.webp",
+              "full": "img/2a843f04a15932be-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ChoFirm",
+          "name": "啾 坚定",
+          "nameEn": "Cho Firm",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/284585b1db652081-480.webp",
+            "full": "img/284585b1db652081-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/ede1cfa8cd4dcb29-hand.webp",
+              "full": "img/ede1cfa8cd4dcb29-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/836714bf51a8a7cd-hand.webp",
+              "full": "img/836714bf51a8a7cd-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ChoReady",
+          "name": "啾 就绪",
+          "nameEn": "Cho Ready",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/6a902c5ea66be457-480.webp",
+            "full": "img/6a902c5ea66be457-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/3c089b4f61e5b4bc-hand.webp",
+              "full": "img/3c089b4f61e5b4bc-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/9198a602e1aa78c2-hand.webp",
+              "full": "img/9198a602e1aa78c2-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "QuickShot",
+          "name": "快速射击",
+          "nameEn": "Quick Shot",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/c5dd79b5d01817b8-480.webp",
+            "full": "img/c5dd79b5d01817b8-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/d7c5c5dd77b8d041-hand.webp",
+              "full": "img/d7c5c5dd77b8d041-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/e1e3e365bc8a4301-hand.webp",
+              "full": "img/e1e3e365bc8a4301-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "RainShot",
+          "name": "散雨射击",
+          "nameEn": "Rain Shot",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a3776774ef6b0742-480.webp",
+            "full": "img/a3776774ef6b0742-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e397c76307ee5db8-hand.webp",
+              "full": "img/e397c76307ee5db8-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/f3b2aafe5f40df4a-hand.webp",
+              "full": "img/f3b2aafe5f40df4a-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "DeepStretch",
+          "name": "深度拉伸",
+          "nameEn": "Deep Stretch",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/ffca8547c5c0adaf-480.webp",
+            "full": "img/ffca8547c5c0adaf-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/044c0f8dd8999beb-hand.webp",
+              "full": "img/044c0f8dd8999beb-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/3dacbf7de985a4a1-hand.webp",
+              "full": "img/3dacbf7de985a4a1-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "TwinShot",
+          "name": "双重射击",
+          "nameEn": "Twin Shot",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/9d536c2c23ba01fb-480.webp",
+            "full": "img/9d536c2c23ba01fb-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e8b812f2a5056713-hand.webp",
+              "full": "img/e8b812f2a5056713-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d0151c6fc21e7143-hand.webp",
+              "full": "img/d0151c6fc21e7143-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Jest",
+          "name": "说笑",
+          "nameEn": "Jest",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/768961ee8a0ffebe-480.webp",
+            "full": "img/768961ee8a0ffebe-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/7cd8251a9333ba34-hand.webp",
+              "full": "img/7cd8251a9333ba34-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/fa1db76d253ff66d-hand.webp",
+              "full": "img/fa1db76d253ff66d-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahTouch",
+          "name": "哇 触碰",
+          "nameEn": "Wah Touch",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/c1d54cf29712a59c-480.webp",
+            "full": "img/c1d54cf29712a59c-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/4912e27ae012c2f9-hand.webp",
+              "full": "img/4912e27ae012c2f9-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/ada11ac02b59fa9c-hand.webp",
+              "full": "img/ada11ac02b59fa9c-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahSweep",
+          "name": "哇 横扫",
+          "nameEn": "Wah Sweep",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/4ce9e7900fd7b1b8-480.webp",
+            "full": "img/4ce9e7900fd7b1b8-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/1e8500db0db7f314-hand.webp",
+              "full": "img/1e8500db0db7f314-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/94d94b8986495ed1-hand.webp",
+              "full": "img/94d94b8986495ed1-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahHammer",
+          "name": "哇 战锤",
+          "nameEn": "Wah Hammer",
+          "type": "attack",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/9d31740af158c685-480.webp",
+            "full": "img/9d31740af158c685-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/1d27ef8580345cf6-hand.webp",
+              "full": "img/1d27ef8580345cf6-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/4ef2f84e8867fa3e-hand.webp",
+              "full": "img/4ef2f84e8867fa3e-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Recall",
+          "name": "召回",
+          "nameEn": "Recall",
+          "type": "skill",
+          "rarity": "common",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/88ae74c129b64c0d-480.webp",
+            "full": "img/88ae74c129b64c0d-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/ae5ad48d5ae7e9cc-hand.webp",
+              "full": "img/ae5ad48d5ae7e9cc-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/68521f700bebcf26-hand.webp",
+              "full": "img/68521f700bebcf26-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ViolentChord",
+          "name": "暴力和弦",
+          "nameEn": "Violent Chord",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/b6af8bbb5dcf7daa-480.webp",
+            "full": "img/b6af8bbb5dcf7daa-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/285fd8c519e41ff7-hand.webp",
+              "full": "img/285fd8c519e41ff7-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/76ba7306000b463a-hand.webp",
+              "full": "img/76ba7306000b463a-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ExplosiveArrows",
+          "name": "爆炸箭矢",
+          "nameEn": "Explosive Arrows",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/9fdc1320ff450b25-480.webp",
+            "full": "img/9fdc1320ff450b25-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/71b57bb9222346fd-hand.webp",
+              "full": "img/71b57bb9222346fd-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/46e317d636e59cde-hand.webp",
+              "full": "img/46e317d636e59cde-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Brace",
+          "name": "绷紧",
+          "nameEn": "Brace",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/0576cb53a9bf37fc-480.webp",
+            "full": "img/0576cb53a9bf37fc-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/4b67c0d49212c213-hand.webp",
+              "full": "img/4b67c0d49212c213-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/7f93c1df16e82894-hand.webp",
+              "full": "img/7f93c1df16e82894-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "DislikeYou",
+          "name": "不喜欢你",
+          "nameEn": "Dislike You",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/3a45673b24440e85-480.webp",
+            "full": "img/3a45673b24440e85-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/6f5dd0f84f2e8aaa-hand.webp",
+              "full": "img/6f5dd0f84f2e8aaa-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/44e91ee83c733411-hand.webp",
+              "full": "img/44e91ee83c733411-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "HeavyShot",
+          "name": "沉重射击",
+          "nameEn": "Heavy Shot",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/0e46d7aa3cd30e56-480.webp",
+            "full": "img/0e46d7aa3cd30e56-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/5ca45761fe0c41b2-hand.webp",
+              "full": "img/5ca45761fe0c41b2-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/1347824952bae1a6-hand.webp",
+              "full": "img/1347824952bae1a6-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Timber",
+          "name": "大树将倾",
+          "nameEn": "Timber",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/facd5c360af5a12b-480.webp",
+            "full": "img/facd5c360af5a12b-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/8bb2a6829fb605d4-hand.webp",
+              "full": "img/8bb2a6829fb605d4-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/157157ccb3509ce1-hand.webp",
+              "full": "img/157157ccb3509ce1-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Tune",
+          "name": "调音",
+          "nameEn": "Tune",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/57fc455949964f24-480.webp",
+            "full": "img/57fc455949964f24-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/60b7562cdbf1c90a-hand.webp",
+              "full": "img/60b7562cdbf1c90a-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/7b95b77ef55267d7-hand.webp",
+              "full": "img/7b95b77ef55267d7-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Compost",
+          "name": "堆肥",
+          "nameEn": "Compost",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/d2e67f37e8c7c029-480.webp",
+            "full": "img/d2e67f37e8c7c029-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/b66dbd081f41053c-hand.webp",
+              "full": "img/b66dbd081f41053c-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/8eff516418c9b487-hand.webp",
+              "full": "img/8eff516418c9b487-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Rummage",
+          "name": "翻找",
+          "nameEn": "Rummage",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/648c05cde493285c-480.webp",
+            "full": "img/648c05cde493285c-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/4dd2b0f73474ce23-hand.webp",
+              "full": "img/4dd2b0f73474ce23-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/c2cdc8057b404c2e-hand.webp",
+              "full": "img/c2cdc8057b404c2e-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "SongPath",
+          "name": "歌之道",
+          "nameEn": "Song Path",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/dec5e67d40ac6e9e-480.webp",
+            "full": "img/dec5e67d40ac6e9e-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/11adc9b828284e85-hand.webp",
+              "full": "img/11adc9b828284e85-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/7bca25586a664ceb-hand.webp",
+              "full": "img/7bca25586a664ceb-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "HarmonicShield",
+          "name": "和声之盾",
+          "nameEn": "Harmonic Shield",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/df5fd680360ec80b-480.webp",
+            "full": "img/df5fd680360ec80b-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/6541208192ad84da-hand.webp",
+              "full": "img/6541208192ad84da-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/f6cdde7183dfb02b-hand.webp",
+              "full": "img/f6cdde7183dfb02b-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WhistlingArrows",
+          "name": "呼哨箭矢",
+          "nameEn": "Whistling Arrows",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/121ffc932a94e72d-480.webp",
+            "full": "img/121ffc932a94e72d-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/a5e765f3ebfabdda-hand.webp",
+              "full": "img/a5e765f3ebfabdda-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/7710298a9a858b3b-hand.webp",
+              "full": "img/7710298a9a858b3b-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "TrickShot",
+          "name": "花样射击",
+          "nameEn": "Trick Shot",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/cd7448f1f117c34a-480.webp",
+            "full": "img/cd7448f1f117c34a-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/ec99d54696ebc718-hand.webp",
+              "full": "img/ec99d54696ebc718-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/74d3bd2ea8c53819-hand.webp",
+              "full": "img/74d3bd2ea8c53819-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "KiRest",
+          "name": "叽 休止符",
+          "nameEn": "Ki Rest",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/c1915c2f989dd065-480.webp",
+            "full": "img/c1915c2f989dd065-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e719f52dda7e5952-hand.webp",
+              "full": "img/e719f52dda7e5952-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/3903bb0bba0564a6-hand.webp",
+              "full": "img/3903bb0bba0564a6-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Quiver",
+          "name": "箭袋",
+          "nameEn": "Quiver",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/1d12b28bb5b34270-480.webp",
+            "full": "img/1d12b28bb5b34270-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/fb4705a15dbeacf0-hand.webp",
+              "full": "img/fb4705a15dbeacf0-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d40cfb44089778a4-hand.webp",
+              "full": "img/d40cfb44089778a4-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "RhythmStrike",
+          "name": "节奏打击",
+          "nameEn": "Rhythm Strike",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/00b2c14e467943cd-480.webp",
+            "full": "img/00b2c14e467943cd-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/ec9160e233d09005-hand.webp",
+              "full": "img/ec9160e233d09005-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/88428504ad5dfbde-hand.webp",
+              "full": "img/88428504ad5dfbde-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ChoKi",
+          "name": "啾 叽",
+          "nameEn": "Cho Ki",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/ba3dbb7737719e7d-480.webp",
+            "full": "img/ba3dbb7737719e7d-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/be23aa051162e272-hand.webp",
+              "full": "img/be23aa051162e272-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/e477cbf554e12a36-hand.webp",
+              "full": "img/e477cbf554e12a36-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ChoLimbs",
+          "name": "啾 四肢",
+          "nameEn": "Cho Limbs",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/f6f7b167f0d0e34f-480.webp",
+            "full": "img/f6f7b167f0d0e34f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/13f9193ecbb1d493-hand.webp",
+              "full": "img/13f9193ecbb1d493-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/96fab508c1707a90-hand.webp",
+              "full": "img/96fab508c1707a90-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "SerratedArrows",
+          "name": "锯齿箭矢",
+          "nameEn": "Serrated Arrows",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/2e59cac6a00b87b3-480.webp",
+            "full": "img/2e59cac6a00b87b3-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/bf20df1c945b90b8-hand.webp",
+              "full": "img/bf20df1c945b90b8-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/0f9f9219dac7067b-hand.webp",
+              "full": "img/0f9f9219dac7067b-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Vitriol",
+          "name": "刻薄",
+          "nameEn": "Vitriol",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/198b2d3dea159af9-480.webp",
+            "full": "img/198b2d3dea159af9-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/15221c9ca4818516-hand.webp",
+              "full": "img/15221c9ca4818516-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/419b8775b87990cb-hand.webp",
+              "full": "img/419b8775b87990cb-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Anguish",
+          "name": "苦闷",
+          "nameEn": "Anguish",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/845237c0aff9bda2-480.webp",
+            "full": "img/845237c0aff9bda2-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/4b1c86a7ea922f59-hand.webp",
+              "full": "img/4b1c86a7ea922f59-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/638891eb37203b39-hand.webp",
+              "full": "img/638891eb37203b39-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Uproot",
+          "name": "连根拔起",
+          "nameEn": "Uproot",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/cb02ff56be42343c-480.webp",
+            "full": "img/cb02ff56be42343c-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/9abb087d73ac1d09-hand.webp",
+              "full": "img/9abb087d73ac1d09-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/b9307f837ab4f9f8-hand.webp",
+              "full": "img/b9307f837ab4f9f8-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Wrest",
+          "name": "拧下",
+          "nameEn": "Wrest",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/2ee3145f27e57cc9-480.webp",
+            "full": "img/2ee3145f27e57cc9-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/eaf293d7d2f1af42-hand.webp",
+              "full": "img/eaf293d7d2f1af42-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/2674c6730c2f6b99-hand.webp",
+              "full": "img/2674c6730c2f6b99-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "LockedIn",
+          "name": "凝神",
+          "nameEn": "Locked In",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/9b5f23c63c9b7ba3-480.webp",
+            "full": "img/9b5f23c63c9b7ba3-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/aa282acb1f376531-hand.webp",
+              "full": "img/aa282acb1f376531-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d796208f40898dcf-hand.webp",
+              "full": "img/d796208f40898dcf-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "HobblingShot",
+          "name": "蹒跚射击",
+          "nameEn": "Hobbling Shot",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/466258dd091897aa-480.webp",
+            "full": "img/466258dd091897aa-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/bacbf7042dd7103a-hand.webp",
+              "full": "img/bacbf7042dd7103a-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/418bd62dab5c4039-hand.webp",
+              "full": "img/418bd62dab5c4039-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "SteadyCadence",
+          "name": "平稳韵律",
+          "nameEn": "Steady Cadence",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/969816e2783902e9-480.webp",
+            "full": "img/969816e2783902e9-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/79f7331750db9b2a-hand.webp",
+              "full": "img/79f7331750db9b2a-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/516efbdbc91cf304-hand.webp",
+              "full": "img/516efbdbc91cf304-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "HiddenRoots",
+          "name": "潜伏根系",
+          "nameEn": "Hidden Roots",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/8f516c1e7f8925ad-480.webp",
+            "full": "img/8f516c1e7f8925ad-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/d3ed6d8dd2ed6fdc-hand.webp",
+              "full": "img/d3ed6d8dd2ed6fdc-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d6d38c0c8de7ff6f-hand.webp",
+              "full": "img/d6d38c0c8de7ff6f-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "EpicRetrieval",
+          "name": "取箭神技",
+          "nameEn": "Epic Retrieval",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a7d395b29ed75cf7-480.webp",
+            "full": "img/a7d395b29ed75cf7-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/85201d1e22178b0e-hand.webp",
+              "full": "img/85201d1e22178b0e-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/a8f80a97d43edfa2-hand.webp",
+              "full": "img/a8f80a97d43edfa2-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Growth",
+          "name": "生长",
+          "nameEn": "Growth",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/22638b19a09a13d6-480.webp",
+            "full": "img/22638b19a09a13d6-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/876f06adf02e2600-hand.webp",
+              "full": "img/876f06adf02e2600-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/cd7652b12e3608ce-hand.webp",
+              "full": "img/cd7652b12e3608ce-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahBlast",
+          "name": "哇 爆破",
+          "nameEn": "Wah Blast",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/f2c3d335aa9f5272-480.webp",
+            "full": "img/f2c3d335aa9f5272-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/311a3baab1c3bfc9-hand.webp",
+              "full": "img/311a3baab1c3bfc9-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/f4604f86ec6926de-hand.webp",
+              "full": "img/f4604f86ec6926de-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahKi",
+          "name": "哇 叽",
+          "nameEn": "Wah Ki",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/17aa95dbc73deedc-480.webp",
+            "full": "img/17aa95dbc73deedc-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/a3527fa1be6b6378-hand.webp",
+              "full": "img/a3527fa1be6b6378-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/a89dfa0585690a6e-hand.webp",
+              "full": "img/a89dfa0585690a6e-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahCho",
+          "name": "哇 啾",
+          "nameEn": "Wah Cho",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/9a79071ba11ea01f-480.webp",
+            "full": "img/9a79071ba11ea01f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/cd222038a3802b25-hand.webp",
+              "full": "img/cd222038a3802b25-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/beeda2fbefd3e6c5-hand.webp",
+              "full": "img/beeda2fbefd3e6c5-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "AllIsWell",
+          "name": "万事无忧",
+          "nameEn": "All Is Well",
+          "type": "power",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "anime",
+          "original": {
+            "thumb": "img/82cd56a832297137-480.webp",
+            "full": "img/82cd56a832297137-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e4fd4c80f23c362a-hand.webp",
+              "full": "img/e4fd4c80f23c362a-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/04de59668715a607-hand.webp",
+              "full": "img/04de59668715a607-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/b73bedfd8e59a699-480.webp",
+              "full": "img/b73bedfd8e59a699-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/fdb9a24da5d19315-hand.webp",
+                "full": "img/fdb9a24da5d19315-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/174f34821a8effb8-hand.webp",
+                "full": "img/174f34821a8effb8-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
+        },
+        {
+          "id": "PunchOfJoy",
+          "name": "喜悦之拳",
+          "nameEn": "Punch of Joy",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/ae74b5b0b7f0c135-480.webp",
+            "full": "img/ae74b5b0b7f0c135-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/9211722a0c42a4e6-hand.webp",
+              "full": "img/9211722a0c42a4e6-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/21be553adc0e447c-hand.webp",
+              "full": "img/21be553adc0e447c-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Enrapture",
+          "name": "欣喜若狂",
+          "nameEn": "Enrapture",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/5bf0687b693d0cac-480.webp",
+            "full": "img/5bf0687b693d0cac-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/9c296f8acb7537e6-hand.webp",
+              "full": "img/9c296f8acb7537e6-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/2465c876c8c8228e-hand.webp",
+              "full": "img/2465c876c8c8228e-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Yoga",
+          "name": "瑜伽",
+          "nameEn": "Yoga",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/928e363a1ba29731-480.webp",
+            "full": "img/928e363a1ba29731-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/4c51686de5748dee-hand.webp",
+              "full": "img/4c51686de5748dee-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d21253859d5bae3d-hand.webp",
+              "full": "img/d21253859d5bae3d-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "BlossomShot",
+          "name": "绽放射击",
+          "nameEn": "Blossom Shot",
+          "type": "attack",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/d5f17bf05bf2aa93-480.webp",
+            "full": "img/d5f17bf05bf2aa93-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e8e5151ddc19928b-hand.webp",
+              "full": "img/e8e5151ddc19928b-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/48dfe8c06de0116d-hand.webp",
+              "full": "img/48dfe8c06de0116d-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "BlotOutTheSky",
+          "name": "遮天蔽日",
+          "nameEn": "Blot out the Sky",
+          "type": "skill",
+          "rarity": "uncommon",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a3f0e393f72460ef-480.webp",
+            "full": "img/a3f0e393f72460ef-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/1493a33c103adca1-hand.webp",
+              "full": "img/1493a33c103adca1-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/daba85893f5c3b20-hand.webp",
+              "full": "img/daba85893f5c3b20-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Encore",
+          "name": "安可",
+          "nameEn": "Encore",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/8547cc7eac89fbf8-480.webp",
+            "full": "img/8547cc7eac89fbf8-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/d626d900e87af4eb-hand.webp",
+              "full": "img/d626d900e87af4eb-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/b10cda8ab3edfa5b-hand.webp",
+              "full": "img/b10cda8ab3edfa5b-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Ensemble",
+          "name": "大合唱",
+          "nameEn": "Ensemble",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/97d872b921e27e13-480.webp",
+            "full": "img/97d872b921e27e13-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/6cc770effd0bad8c-hand.webp",
+              "full": "img/6cc770effd0bad8c-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/331aaf61bca9b814-hand.webp",
+              "full": "img/331aaf61bca9b814-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Bounce",
+          "name": "弹跳",
+          "nameEn": "Bounce",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/ce17a37c3206cac9-480.webp",
+            "full": "img/ce17a37c3206cac9-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/dca0445d56af0c51-hand.webp",
+              "full": "img/dca0445d56af0c51-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/9bb8e09d6995e411-hand.webp",
+              "full": "img/9bb8e09d6995e411-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Nail",
+          "name": "钉住",
+          "nameEn": "Nail",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/f16f59436ba44e8a-480.webp",
+            "full": "img/f16f59436ba44e8a-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/133b976be6c530b9-hand.webp",
+              "full": "img/133b976be6c530b9-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/6f495e1516689d39-hand.webp",
+              "full": "img/6f495e1516689d39-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "BrightenUp",
+          "name": "活跃气氛",
+          "nameEn": "Brighten Up",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/b8281c46ae84c50f-480.webp",
+            "full": "img/b8281c46ae84c50f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/5812aaa39e10d37f-hand.webp",
+              "full": "img/5812aaa39e10d37f-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/4a540620122f41eb-hand.webp",
+              "full": "img/4a540620122f41eb-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "CoveringFire",
+          "name": "火力掩护",
+          "nameEn": "Covering Fire",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/f144341bc5e4dbc7-480.webp",
+            "full": "img/f144341bc5e4dbc7-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/2be37c8be1759539-hand.webp",
+              "full": "img/2be37c8be1759539-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d3a5155733f4839d-hand.webp",
+              "full": "img/d3a5155733f4839d-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "KiVerse",
+          "name": "叽 诗句",
+          "nameEn": "Ki Verse",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/087d4e27f9eb189f-480.webp",
+            "full": "img/087d4e27f9eb189f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/3da253d844c4091b-hand.webp",
+              "full": "img/3da253d844c4091b-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/6417840d0d6b04b9-hand.webp",
+              "full": "img/6417840d0d6b04b9-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Quietus",
+          "name": "寂灭",
+          "nameEn": "Quietus",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a27a10f08e4b9ea7-480.webp",
+            "full": "img/a27a10f08e4b9ea7-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/d965a972f3c9d144-hand.webp",
+              "full": "img/d965a972f3c9d144-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/a21bd53fceb7815c-hand.webp",
+              "full": "img/a21bd53fceb7815c-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Archery",
+          "name": "箭术",
+          "nameEn": "Archery",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/1553f44483072a77-480.webp",
+            "full": "img/1553f44483072a77-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/cd9907defebe65f0-hand.webp",
+              "full": "img/cd9907defebe65f0-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/24a55061e8472afe-hand.webp",
+              "full": "img/24a55061e8472afe-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ChoChorus",
+          "name": "啾 副歌",
+          "nameEn": "Cho Chorus",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/93e151bc67fa9160-480.webp",
+            "full": "img/93e151bc67fa9160-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/60dde2e38369e42f-hand.webp",
+              "full": "img/60dde2e38369e42f-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/d2cd89c0f6ce17c7-hand.webp",
+              "full": "img/d2cd89c0f6ce17c7-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Ennui",
+          "name": "倦怠",
+          "nameEn": "Ennui",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/f372953943e65bd4-480.webp",
+            "full": "img/f372953943e65bd4-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/1b8748af3bb9e9ac-hand.webp",
+              "full": "img/1b8748af3bb9e9ac-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/65feb09eb59f34eb-hand.webp",
+              "full": "img/65feb09eb59f34eb-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Ecstasy",
+          "name": "狂喜",
+          "nameEn": "Ecstasy",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/da68326c123a5d20-480.webp",
+            "full": "img/da68326c123a5d20-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e5883ef60040944d-hand.webp",
+              "full": "img/e5883ef60040944d-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/773290391d130701-hand.webp",
+              "full": "img/773290391d130701-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Optimism",
+          "name": "乐观",
+          "nameEn": "Optimism",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/b3babf8125d6142f-480.webp",
+            "full": "img/b3babf8125d6142f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/fd242f90e971d675-hand.webp",
+              "full": "img/fd242f90e971d675-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/e76e4849b80638c3-hand.webp",
+              "full": "img/e76e4849b80638c3-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Honing",
+          "name": "磨砺",
+          "nameEn": "Honing",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a3a6e861bedf9f46-480.webp",
+            "full": "img/a3a6e861bedf9f46-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/d4d5728e9460e269-hand.webp",
+              "full": "img/d4d5728e9460e269-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/554a22f672f128a6-hand.webp",
+              "full": "img/554a22f672f128a6-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Florescence",
+          "name": "怒放",
+          "nameEn": "Florescence",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "anime",
+          "original": {
+            "thumb": "img/25da569dd2f2991a-480.webp",
+            "full": "img/25da569dd2f2991a-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/27c8a7a5a1440a22-hand.webp",
+              "full": "img/27c8a7a5a1440a22-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/0f9e5c5898abd4da-hand.webp",
+              "full": "img/0f9e5c5898abd4da-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/c7b320e4c02d8958-480.webp",
+              "full": "img/c7b320e4c02d8958-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/ca15f82641757d7d-hand.webp",
+                "full": "img/ca15f82641757d7d-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/fd51e0640808a80c-hand.webp",
+                "full": "img/fd51e0640808a80c-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
+        },
+        {
+          "id": "Motif",
+          "name": "曲中意",
+          "nameEn": "Motif",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/af72d2d62e9fb285-480.webp",
+            "full": "img/af72d2d62e9fb285-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/5e3741f726900b1f-hand.webp",
+              "full": "img/5e3741f726900b1f-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/65317d2c64b8261f-hand.webp",
+              "full": "img/65317d2c64b8261f-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Simpleton",
+          "name": "傻瓜",
+          "nameEn": "Simpleton",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/b3300c729a90f99a-480.webp",
+            "full": "img/b3300c729a90f99a-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/3d2534c972b45102-hand.webp",
+              "full": "img/3d2534c972b45102-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/6eae4776edb663e7-hand.webp",
+              "full": "img/6eae4776edb663e7-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "MythicForm",
+          "name": "神话形态",
+          "nameEn": "Mythic Form",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/e2b7249fd940d99e-480.webp",
+            "full": "img/e2b7249fd940d99e-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/ed769c3d64a626d9-hand.webp",
+              "full": "img/ed769c3d64a626d9-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/fdd361073dabb6af-hand.webp",
+              "full": "img/fdd361073dabb6af-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "SkyShot",
+          "name": "天空射击",
+          "nameEn": "Sky Shot",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/c495e9fc507debb9-480.webp",
+            "full": "img/c495e9fc507debb9-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/1f94e57f5d088fe7-hand.webp",
+              "full": "img/1f94e57f5d088fe7-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/6e9d142b384054e7-hand.webp",
+              "full": "img/6e9d142b384054e7-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahSymphony",
+          "name": "哇 交响乐",
+          "nameEn": "Wah Symphony",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/58e6e106e088b23d-480.webp",
+            "full": "img/58e6e106e088b23d-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/252097e1d3a4ca9e-hand.webp",
+              "full": "img/252097e1d3a4ca9e-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/4e6255678c5daaca-hand.webp",
+              "full": "img/4e6255678c5daaca-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "WahChoKi",
+          "name": "哇 啾 叽",
+          "nameEn": "Wah Cho Ki",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/192fd57055a1245f-480.webp",
+            "full": "img/192fd57055a1245f-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/0a30c7afb891041c-hand.webp",
+              "full": "img/0a30c7afb891041c-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/1308929c1ff85a17-hand.webp",
+              "full": "img/1308929c1ff85a17-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "MelodicShot",
+          "name": "旋律射击",
+          "nameEn": "Melodic Shot",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/9310d61561510a95-480.webp",
+            "full": "img/9310d61561510a95-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/c0808c6329877f04-hand.webp",
+              "full": "img/c0808c6329877f04-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/60394d90018c8fa1-hand.webp",
+              "full": "img/60394d90018c8fa1-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "ShowOff",
+          "name": "炫技",
+          "nameEn": "Show Off",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/458a63e7d4444230-480.webp",
+            "full": "img/458a63e7d4444230-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/57d2a1deda5ab5f8-hand.webp",
+              "full": "img/57d2a1deda5ab5f8-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/162bba8c307c1853-hand.webp",
+              "full": "img/162bba8c307c1853-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Yah",
+          "name": "呀！",
+          "nameEn": "Yah!",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/bcd6443d63905f83-480.webp",
+            "full": "img/bcd6443d63905f83-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/6edb3383c0e8b667-hand.webp",
+              "full": "img/6edb3383c0e8b667-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/04253700059c2246-hand.webp",
+              "full": "img/04253700059c2246-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Lullaby",
+          "name": "摇篮曲",
+          "nameEn": "Lullaby",
+          "type": "power",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/a3c4d6bbcbc6eb45-480.webp",
+            "full": "img/a3c4d6bbcbc6eb45-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/4b410703c0d234e5-hand.webp",
+              "full": "img/4b410703c0d234e5-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/586067b7be0e3d9a-hand.webp",
+              "full": "img/586067b7be0e3d9a-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "Coda",
+          "name": "终曲",
+          "nameEn": "Coda",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/b80438dfc870d864-480.webp",
+            "full": "img/b80438dfc870d864-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/5179bca6628ed465-hand.webp",
+              "full": "img/5179bca6628ed465-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/fbe4d6b5fd86b5af-hand.webp",
+              "full": "img/fbe4d6b5fd86b5af-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "RepeatShot",
+          "name": "重复射击",
+          "nameEn": "Repeat Shot",
+          "type": "attack",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/8b8ba4dba9e5d7b4-480.webp",
+            "full": "img/8b8ba4dba9e5d7b4-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/7133223ab28f439c-hand.webp",
+              "full": "img/7133223ab28f439c-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/78879cb73e051055-hand.webp",
+              "full": "img/78879cb73e051055-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "SelfDeprecate",
+          "name": "自贬",
+          "nameEn": "Self Deprecate",
+          "type": "skill",
+          "rarity": "rare",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/c33feb79de3027bf-480.webp",
+            "full": "img/c33feb79de3027bf-1000.webp",
+            "w": 668,
+            "h": 508,
+            "card": {
+              "thumb": "img/e1bc43ebc01dc8ef-hand.webp",
+              "full": "img/e1bc43ebc01dc8ef-inspect.webp",
+              "w": 650,
+              "h": 459
+            },
+            "cardEn": {
+              "thumb": "img/6df6a89f45b6c106-hand.webp",
+              "full": "img/6df6a89f45b6c106-inspect.webp",
+              "w": 650,
+              "h": 459
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "DivineShot",
+          "name": "神力射击",
+          "nameEn": "Divine Shot",
+          "type": "attack",
+          "rarity": "ancient",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/8c9a5026fbdbcf07-480.webp",
+            "full": "img/8c9a5026fbdbcf07-1000.webp",
+            "w": 606,
+            "h": 852,
+            "card": {
+              "thumb": "img/a8a77b82edfee869-hand.webp",
+              "full": "img/a8a77b82edfee869-inspect.webp",
+              "w": 657,
+              "h": 904
+            },
+            "cardEn": {
+              "thumb": "img/679f429f1bfe8948-hand.webp",
+              "full": "img/679f429f1bfe8948-inspect.webp",
+              "w": 657,
+              "h": 904
+            }
+          },
+          "art": []
+        },
+        {
+          "id": "LostLute",
+          "name": "失落鲁特琴",
+          "nameEn": "Lost Lute",
+          "type": "power",
+          "rarity": "ancient",
+          "tag": null,
+          "status": "original",
+          "original": {
+            "thumb": "img/76406a0c65547e91-480.webp",
+            "full": "img/76406a0c65547e91-1000.webp",
+            "w": 608,
+            "h": 852,
+            "card": {
+              "thumb": "img/79511f57a1979f18-hand.webp",
+              "full": "img/79511f57a1979f18-inspect.webp",
+              "w": 657,
+              "h": 911
+            },
+            "cardEn": {
+              "thumb": "img/7705ff9b7431737b-hand.webp",
+              "full": "img/7705ff9b7431737b-inspect.webp",
+              "w": 657,
+              "h": 911
+            }
+          },
+          "art": []
         }
       ]
     }

@@ -1,4 +1,4 @@
-// 卡面替换图鉴：读 data/site.json，画三个职业的卡图网格和大图对比。纯原生 JS，不依赖任何外部文件。
+// 卡面替换图鉴：读 data/site.json，画各职业的卡图网格和大图对比。纯原生 JS，不依赖任何外部文件。
 // 中英双语：首次按浏览器语言（任一项 zh 开头就中文），顶栏可切换，选过记在 localStorage。
 (function () {
   "use strict"
@@ -8,7 +8,13 @@
     IroncladFemPortraits: { short: "铁甲", shortEn: "Ironclad", icon: "ironclad", accent: "#e0573f", pick: ["Feed", "Rage", "BattleTrance"] },
     NecrobinderFemPortraits: { short: "亡灵", shortEn: "Necrobinder", icon: "necrobinder", accent: "#9fa6ff", pick: ["Fear", "Cleanse", "DanseMacabre"] },
     RegentFemPortraits: { short: "储君", shortEn: "Regent", icon: "regent", accent: "#f0943a", pick: ["Comet", "Charge", "Monologue"] },
+    FoolFemPortraits: { short: "愚者", shortEn: "Fool", icon: "fool", accent: "#86d16b", pick: ["Florescence", "AllIsWell"] },
   }
+  // 职业面板、顶栏导航的顺序（用户 12-04 定）；数据里多出来的 mod 排在最后
+  var MOD_ORDER = Object.keys(STYLE)
+  /** 数字写成「四个」「four」；超出就直接写数字。 */
+  var NUM_ZH = ["零", "一", "两", "三", "四", "五", "六", "七", "八", "九", "十"]
+  var NUM_EN = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
 
   // ---------------- 界面文字 ----------------
   // 用词规矩：中文统一说「替换」；英文说 replace / replaced art。
@@ -16,27 +22,25 @@
     zh: {
       siteName: "卡面替换图鉴",
       docTitle: "卡面替换图鉴 · 杀戮尖塔 2",
-      desc: "杀戮尖塔 2 卡图替换 mod（铁甲战士、亡灵契约师、储君）的全部卡图，可与原版对比。",
+      desc: "杀戮尖塔 2 卡图替换 mod（铁甲战士、亡灵契约师、储君、愚者）的全部卡图，可与原版对比。",
       kicker: "杀戮尖塔 2 · 卡图替换 mod",
       navLabel: "导航",
       loading: "正在载入卡图……",
       loadError: "卡图数据没载入成功，刷新一下试试。",
       heroCount: function (n) { return "已替换 <b>" + n + "</b> 张" },
       workshop: "Steam 创意工坊",
-      progress: function (a, t) { return "已替换 <b>" + a + "</b> / " + t + " 张" },
-      progressMp: function (a, t) { return "多人卡 <b>" + a + "</b> / " + t + " 张 · 以后的阶段" },
-      exemptNote: function (n) { return "另有 " + n + " 张没有角色出镜，无需替换" },
+      soon: "即将上架创意工坊",
       groupAncient: "先古卡",
       groupMulti: "多人卡 · 以后的阶段",
       tagExempt: "无需替换",
-      tagOriginal: "未替换",
       tagLegacy: "旧版",
       tagAlt: function (n) { return "+" + n + " 异画" },
       original: "原版",
       replaced: "替换版",
-      stateWip: "正在施工中",
-      statePart: "正在施工中，部分完成",
-      stateDone: "基本完成",
+      stateWip: "施工中",
+      statePart: "施工中，部分完成",
+      stateMost: "基本完成",
+      stateDone: "完成",
       back: "返回",
       close: "关闭",
       prev: "上一张",
@@ -64,7 +68,7 @@
       hintLegacy: "这张的替换图已降为旧版：游戏里默认显示原版，图鉴里可以切到旧版。",
       hintExempt: "这张没有角色出镜，无需替换。",
       hintMulti: "多人卡属于以后的阶段，还没替换，先看看原版。",
-      artKicker: "作者的 mod · 三个职业",
+      artKicker: function (n) { return "作者的 mod · " + (NUM_ZH[n] || n) + "个职业" },
       artName: "卡面替换",
       artDesc: "使得你卡面插画的角色变成美少女，我说这就是尖塔的诅咒你能反驳我吗？",
       tmKicker: "作者的 mod · 全部卡牌",
@@ -89,27 +93,25 @@
     en: {
       siteName: "Card Art Gallery",
       docTitle: "Card Art Gallery · Slay the Spire 2",
-      desc: "Every card from the Slay the Spire 2 card art replacement mods (Ironclad, Necrobinder, Regent), side by side with the originals.",
+      desc: "Every card from the Slay the Spire 2 card art replacement mods (Ironclad, Necrobinder, Regent, Fool), side by side with the originals.",
       kicker: "Slay the Spire 2 · Card art replacement mods",
       navLabel: "Navigation",
       loading: "Loading cards…",
       loadError: "Couldn't load the card data. Try refreshing.",
       heroCount: function (n) { return "<b>" + n + "</b> replaced" },
       workshop: "Steam Workshop",
-      progress: function (a, t) { return "Replaced <b>" + a + "</b> / " + t },
-      progressMp: function (a, t) { return "Multiplayer <b>" + a + "</b> / " + t + " · coming later" },
-      exemptNote: function (n) { return n + " more " + (n === 1 ? "card has" : "cards have") + " no character in the art, so no replacement needed" },
+      soon: "Coming soon to the Workshop",
       groupAncient: "Ancient Cards",
       groupMulti: "Multiplayer · Coming Later",
       tagExempt: "Not needed",
-      tagOriginal: "Not replaced",
       tagLegacy: "Old",
       tagAlt: function (n) { return "+" + n + " alt" },
       original: "Original",
       replaced: "Replaced",
       stateWip: "Work in progress",
       statePart: "In progress · partly done",
-      stateDone: "Mostly complete",
+      stateMost: "Mostly complete",
+      stateDone: "Complete",
       back: "Back",
       close: "Close",
       prev: "Previous",
@@ -137,7 +139,7 @@
       hintLegacy: "This replacement has been retired: the game shows the original by default, but you can still view the old art here.",
       hintExempt: "No character in this art, so it doesn't need replacing.",
       hintMulti: "Multiplayer cards come in a later phase. Not replaced yet. Here's the original.",
-      artKicker: "By the author · three classes",
+      artKicker: function (n) { return "By the author · " + (NUM_EN[n] || n) + (n === 1 ? " class" : " classes") },
       artName: "Card Art Replacement",
       artDesc: "Turns the characters in your card art into cute girls. I say this is the Spire's curse — can you prove me wrong?",
       tmKicker: "By the author · every card",
@@ -244,8 +246,15 @@
 
   fetch("data/site.json", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json() })
-    .then(function (d) { data = d; render() })
+    .then(function (d) { data = d; sortMods(d.mods || []); render() })
     .catch(function () { loadFailed = true; showLoadError() })
+  /** 按 MOD_ORDER 排（原地排，大图按 data.mods 的下标找面板）；不认识的 mod 保持原来的先后排在最后。 */
+  function sortMods(mods) {
+    var rank = function (m) { var i = MOD_ORDER.indexOf(m.modId); return i < 0 ? MOD_ORDER.length : i }
+    var idx = mods.map(function (m, i) { return { m: m, i: i } })
+    idx.sort(function (a, b) { return rank(a.m) - rank(b.m) || a.i - b.i })
+    idx.forEach(function (x, i) { mods[i] = x.m })
+  }
   function showLoadError() { $("mods").innerHTML = ""; $("mods").appendChild(h("p", { class: "error", text: t("loadError") })) }
 
   /** 网格里显示的那张：有主图显示主图，其余显示原版（没原版就退回第一张替换图）。 */
@@ -259,6 +268,8 @@
     var hero = $("hero-classes")
     var links = $("topbar-links")
     hero.innerHTML = ""
+    hero.style.setProperty("--n", Math.max(1, mods.length))
+    hero.classList.toggle("many", mods.length > 3)
     links.innerHTML = ""
     mods.forEach(function (m) {
       var st = STYLE[m.modId] || {}
@@ -273,7 +284,7 @@
       var short = LANG === "en" ? m.classNameEn || st.shortEn : st.short
       links.appendChild(h("a", { href: href, "data-mod": m.modId }, [icon(st, "topbar-icon"), h("span", { text: short || loc(m, "className") })]))
     })
-    // 作者的两个作品：卡面替换（三个职业）、更直观的手牌，两条同样式的横幅叠在职业面板上面
+    // 作者的两个作品：卡面替换（每个职业一个 mod）、更直观的手牌，两条同样式的横幅叠在职业面板上面
     var works = $("hero-works")
     if (!works) { works = h("div", { class: "hero-works", id: "hero-works" }); hero.parentNode.insertBefore(works, hero) }
     works.innerHTML = ""
@@ -298,15 +309,14 @@
 
   function renderMod(m, mi) {
     var st = STYLE[m.modId] || {}
-    var pct = m.stats.total ? Math.round((m.stats.anime / m.stats.total) * 100) : 0
-    var mp = m.stats.multiplayer
-    var mpPct = mp && mp.total ? Math.round((mp.anime / mp.total) * 100) : 0
+    var L = m.links || {}
+    // 还没上创意工坊：不放死链，换一块不可点的「即将上架」小牌
     var btns = [
-      m.links && m.links.workshop
-        ? h("a", { class: "btn", href: m.links.workshop, target: "_blank", rel: "noopener", text: t("workshop") })
-        : null,
-      m.links && m.links.nexus
-        ? h("a", { class: "btn btn-alt", href: m.links.nexus, target: "_blank", rel: "noopener", text: "Nexus Mods" })
+      L.workshop
+        ? h("a", { class: "btn", href: L.workshop, target: "_blank", rel: "noopener", text: t("workshop") })
+        : h("span", { class: "mod-soon", text: t("soon") }),
+      L.nexus
+        ? h("a", { class: "btn btn-alt", href: L.nexus, target: "_blank", rel: "noopener", text: "Nexus Mods" })
         : null,
     ]
     var head = h("div", { class: "mod-head" }, [
@@ -322,29 +332,19 @@
             ]),
           ]),
         ]),
-        h("div", { class: "mod-progress" }, [
-          h("div", { class: "mod-progress-row" }, [
-            h("span", { html: t("progress", m.stats.anime, m.stats.total) }),
-            h("span", { text: pct + "%" }),
-          ]),
-          h("div", { class: "mod-bar" }, [h("i", { style: "width:" + pct + "%" })]),
-          mp && mp.total ? h("div", { class: "mod-progress-mp" }, [
-            h("div", { class: "mod-progress-row" }, [
-              h("span", { html: t("progressMp", mp.anime, mp.total) }),
-              h("span", { text: mpPct + "%" }),
-            ]),
-            h("div", { class: "mod-bar mod-bar-mp" }, [h("i", { style: "width:" + mpPct + "%" })]),
-          ]) : null,
-          m.stats.exempt ? h("p", { class: "mod-exempt", text: t("exemptNote", m.stats.exempt) }) : null,
-        ]),
         h("div", { class: "mod-btns" }, btns),
       ]),
     ])
 
+    // 卡墙只放已替换和无需替换的（用户 12-04 定）：已替换排前，旧版其次，无需替换排后，未替换的不显示。
     // 先古卡的卡框不一样，单独排一组；大图里的上一张/下一张也按页面上的顺序走。
     // 多人卡属于以后的阶段，放在最后单独一组。
+    var shown = m.cards.filter(function (c) { return wallRank(c) >= 0 })
+      .map(function (c, i) { return { c: c, i: i } })
+      .sort(function (a, b) { return wallRank(a.c) - wallRank(b.c) || a.i - b.i })
+      .map(function (x) { return x.c })
     var flat = [], tall = [], multi = []
-    m.cards.forEach(function (c) { (c.tag === "multiplayer" ? multi : isAncient(c) ? tall : flat).push(c) })
+    shown.forEach(function (c) { (c.tag === "multiplayer" ? multi : isAncient(c) ? tall : flat).push(c) })
     m.view = flat.concat(tall, multi)
     var grid = h("div", { class: "grid" })
     flat.forEach(function (c, i) { grid.appendChild(renderTile(c, mi, i)) })
@@ -364,6 +364,13 @@
       style: st.accent ? "--accent:" + st.accent : null,
     }, [h("div", { class: "mod-inner" }, kids)])
   }
+  /** 卡墙上的先后：0 已替换，1 旧版（替换图降级了，图鉴里还能看），2 无需替换；-1 未替换，不显示。 */
+  function wallRank(c) {
+    if (c.status === "anime") return 0
+    if (c.tag === "exempt") return 2
+    if (c.status === "legacy") return 1
+    return -1
+  }
   function isAncient(c) {
     if (c.rarity === "ancient") return true
     var im = gridImg(c)
@@ -381,14 +388,13 @@
     var exempt = c.tag === "exempt" && c.status !== "anime"
     var tags = h("span", { class: "tile-tags" }, [
       exempt ? h("span", { class: "tag", text: t("tagExempt") }) : null,
-      c.status === "original" && !exempt ? h("span", { class: "tag", text: t("tagOriginal") }) : null,
       c.status === "legacy" && !exempt ? h("span", { class: "tag", text: t("tagLegacy") }) : null,
       variants ? h("span", { class: "tag tag-alt", text: t("tagAlt", variants) }) : null,
     ])
 
     var tile = h("button", {
       type: "button",
-      class: "tile is-" + c.status + (exempt ? " exempt" : c.status !== "anime" ? " dim" : ""),
+      class: "tile is-" + c.status + (exempt ? " exempt" : ""),
       "data-m": mi, "data-c": ci, title: name, "aria-label": name,
     }, [art, tags.childNodes.length ? tags : null])
     // 电脑上停在卡上会淡出原版（第一次停上去才去载）
@@ -405,11 +411,13 @@
     return tile
   }
 
-  // 施工状态（用户 11-30 定）：单人已替换 <40% 施工中，40%–85% 部分完成，≥85% 基本完成。
+  // 施工状态（用户 11-30 定，12-04 加「完成」、去掉进度条）：单人已替换 <40% 施工中，40%–85% 施工中，部分完成，
+  // ≥85% 基本完成，全部替换完成。total 已经不含无需替换的卡。
   function buildState(stats) {
     if (!stats || !stats.total) return null
     var r = stats.anime / stats.total
-    var s = r < 0.4 ? ["wip", t("stateWip")] : r < 0.85 ? ["part", t("statePart")] : ["done", t("stateDone")]
+    var s = r >= 1 ? ["done", t("stateDone")] : r >= 0.85 ? ["most", t("stateMost")]
+      : r >= 0.4 ? ["part", t("statePart")] : ["wip", t("stateWip")]
     return h("span", { class: "mod-state mod-state-" + s[0], text: s[1] })
   }
 
@@ -670,7 +678,7 @@
     }
     // 中间那张放最上面：按 左、右、中 的顺序叠
     if (cards.length === 3) cards = [cards[0], cards[2], cards[1]]
-    return workEntry("hero-art", "#" + mods[0].modId, cards, t("artKicker"), t("artName"), t("artDesc"), here)
+    return workEntry("hero-art", "#" + mods[0].modId, cards, t("artKicker", mods.length), t("artName"), t("artDesc"), here)
   }
 
   /** 更直观的手牌：和卡面替换横幅同一组三张卡（默认模式的卡面），左中右对应；缺卡时退回一张卡的三种模式。 */
