@@ -567,3 +567,108 @@ html[lang="en"] .tm-kicker { letter-spacing: 0.06em; }
   .tm-cap { display: none; }
   .tm-fig { cursor: default; }
 }
+
+/* ---------- 展示页顶部的手牌演示（app.js hdBuild） ----------
+   world 里是游戏参考像素，JS 整块缩放；球的各层都是导出的同一张游戏贴图，配上 SVG 调色/光晕滤镜 */
+.hd { margin: 22px 0 6px; }
+.hd-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.hd-hint { margin: 0 auto 10px; max-width: 46em; text-align: center; font-size: 14px; line-height: 1.5; color: var(--muted); text-wrap: balance; }
+.hd-wrap { position: relative; }
+.hd-stage {
+  position: relative; overflow: hidden; height: 440px; border-radius: 22px;
+  background: linear-gradient(180deg, rgba(4, 9, 11, 0.15) 0%, rgba(4, 9, 11, 0.55) 100%), url(assets/bg.webp) center / cover, #0b1316;
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.7);
+  touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+/* 石板面板的边框压在最上面，牌从边框底下穿出去 */
+.hd-box { position: relative; }
+.hd-frame {
+  position: absolute; inset: -12px; z-index: 3; pointer-events: none;
+  border: 1px solid transparent; border-image: url(assets/panel.webp) 96 / 34px stretch;
+}
+.hd-world { position: absolute; left: 0; top: 0; width: 1400px; height: 480px; transform-origin: 0 0; }
+.hd-card {
+  position: absolute; left: 0; top: 0; width: 300px; height: 422px; transform-origin: 50% 50%;
+  will-change: transform; cursor: pointer; border-radius: 18px;
+}
+.hd-card:focus-visible { outline: 4px solid var(--cream); outline-offset: 2px; }
+.hd-img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; pointer-events: none;
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.55)); -webkit-user-drag: none; transition: opacity 0.2s;
+}
+.hd[data-m="0"] .hd-img.m0.ok, .hd[data-m="1"] .hd-img.m1.ok,
+.hd[data-m="2"] .hd-img.m2.ok, .hd[data-m="3"] .hd-img.m3.ok { opacity: 1; }
+
+/* 左下计数：能量贴图上写 3/3，星星贴图上写星数（游戏里能量球的位置） */
+.hd-counter { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 1; }
+.hd-count { position: absolute; display: flex; align-items: center; justify-content: center; }
+.hd-count img { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.6)); }
+.hd-count-e { left: -65px; top: -65px; width: 130px; height: 130px; }
+.hd-count-s { left: -95px; top: 0; width: 84px; height: 84px; }
+.hd-num {
+  position: relative; font-family: "Site Title EN", var(--f-title); font-weight: 700; font-size: 40px; line-height: 1;
+  color: var(--cream); text-shadow: 0 3px 0 #2a1306, 2px 2px 0 #2a1306, -2px 2px 0 #2a1306, 2px -2px 0 #2a1306, -2px -2px 0 #2a1306;
+}
+.hd-count-s .hd-num { font-size: 30px; text-shadow: 0 3px 0 #0c2238, 2px 2px 0 #0c2238, -2px 2px 0 #0c2238, 2px -2px 0 #0c2238, -2px -2px 0 #0c2238; }
+
+/* 回合开始按钮：宽屏在舞台右侧（游戏「结束回合」的位置），窄屏放到舞台下面 */
+.hd-turn { position: absolute; z-index: 4; right: 3.2%; top: 42%; transform: translateY(-50%); min-width: 136px; }
+.hd-turn:hover { transform: translateY(calc(-50% - 2px)); }
+.hd-turn:active { transform: translateY(calc(-50% + 1px)); }
+.hd.narrow .hd-turn { position: relative; right: auto; top: auto; transform: none; display: flex; margin: 12px auto 0; }
+.hd.narrow .hd-turn:hover { transform: translateY(-2px); }
+
+/* 两排球 */
+.hd-rows { position: absolute; left: 0; top: 0; z-index: 80; pointer-events: none; will-change: transform; }
+.hd-row { position: absolute; left: 0; top: 0; transition: opacity 0.25s linear; }
+.hd-row-star.dim { opacity: 0.65; }
+.hd-orb { position: absolute; left: -23px; top: -23px; width: 46px; height: 46px; transition: transform 0.24s cubic-bezier(0.2, 0.7, 0.3, 1); }
+.hd-bob, .hd-life, .hd-st { position: absolute; inset: 0; }
+.hd-bob { animation: hd-bob 1.428s ease-in-out infinite alternate; }
+.hd-st { transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s linear; }
+.hd-l, .hd-shine { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.2s linear; -webkit-user-drag: none; }
+.hd-shine { mix-blend-mode: plus-lighter; }
+.hd-rows-halo, .hd-halos, .hd-icons { position: absolute; left: 0; top: 0; }
+/* 光晕：同一贴图的剪影染色后模糊，约 1.9 倍图标大 */
+.hd-h { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.2s linear, transform 0.2s ease-out; }
+.hd-plus {
+  position: absolute; left: 50%; top: 50%; margin: -25px 0 0 -4px; width: 30px; height: 30px; opacity: 0;
+  font: 900 34px/30px Arial, sans-serif; text-align: center; color: rgb(128, 255, 102);
+  text-shadow: 2px 0 0 rgba(8, 33, 10, 0.95), -2px 0 0 rgba(8, 33, 10, 0.95), 0 2px 0 rgba(8, 33, 10, 0.95), 0 -2px 0 rgba(8, 33, 10, 0.95);
+}
+/* 实球；指着的牌要花的：抬起放大、提亮、白光、光晕 */
+.k-real .hd-l-full { opacity: 1; }
+.k-real.lit .hd-st { transform: translateY(-8px) scale(1.14); transition-duration: 0.143s; transition-timing-function: linear; }
+.k-real.lit .hd-l-spend { opacity: 1; transition-duration: 0.143s; }
+.k-real.lit .hd-shine { opacity: 0.7; transition-duration: 0.143s; }
+.k-real.lit .hd-h-spend { opacity: 1; transform: scale(1.6); transition-duration: 0.143s; }
+/* 实际用掉的能量：原位缩成灰空壳 */
+.k-shell .hd-st { transform: translateY(3px) scale(0.66); opacity: 0.55; }
+.k-shell .hd-l-spent { opacity: 1; }
+/* 不够：红色虚位，一明一暗 */
+.k-miss .hd-l-miss { animation: hd-pulse 0.628s ease-in-out infinite alternate; }
+.k-miss .hd-h-miss { opacity: 0.35; }
+/* 获得：绿色虚影带加号，呼吸 */
+.k-gain .hd-l-gain { animation: hd-breath 0.924s ease-in-out infinite alternate; }
+.k-gain .hd-h-gain { animation: hd-gain-halo 0.924s ease-in-out infinite alternate; }
+.k-gain .hd-plus { animation: hd-plus 0.924s ease-in-out infinite alternate; }
+/* 出现、补回的闪光、退场 */
+.hd-orb.pop .hd-life { animation: hd-pop 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.hd-orb.soft .hd-life { animation: hd-soft 0.2s linear both; }
+.hd-orb.flash .hd-shine { animation: hd-flash 0.38s linear; }
+.hd-orb.leave .hd-life { animation: hd-leave 0.32s linear forwards; }
+.hd-orb.leave.leave-soft .hd-life { animation-delay: -0.128s; }
+@keyframes hd-bob { from { transform: translateY(-3px); } to { transform: translateY(3px); } }
+@keyframes hd-pulse { from { opacity: 0.45; } to { opacity: 0.75; } }
+@keyframes hd-breath { from { opacity: 0.3; } to { opacity: 0.42; } }
+@keyframes hd-gain-halo { from { opacity: 0.3; transform: scale(1.05); } to { opacity: 0.5; transform: scale(1.2); } }
+@keyframes hd-plus { from { opacity: 0.8; transform: scale(0.94); } to { opacity: 1; transform: scale(1.1); } }
+@keyframes hd-pop { from { transform: scale(0); opacity: 0; } 50% { opacity: 1; } to { transform: scale(1); opacity: 1; } }
+@keyframes hd-soft { from { transform: scale(0.6); opacity: 0; } 50% { opacity: 1; } to { transform: scale(1); opacity: 1; } }
+@keyframes hd-flash { from { opacity: 0.9; } to { opacity: 0; } }
+@keyframes hd-leave {
+  0% { transform: scale(1); } 20% { transform: scale(1.12); } 40% { transform: scale(1.05); }
+  60% { transform: scale(0.84); } 80% { transform: scale(0.49); } 100% { transform: scale(0); }
+}
+@media (max-width: 599px) { .hd { margin-top: 16px; } .hd-hint { font-size: 13px; } .hd-stage { border-radius: 14px; } .hd-frame { inset: -8px; border-image-width: 22px; } }
+@media (prefers-reduced-motion: reduce) { .hd-bob, .k-miss .hd-l-miss, .k-gain .hd-l-gain, .k-gain .hd-h-gain, .k-gain .hd-plus { animation: none; } .k-miss .hd-l-miss { opacity: 0.6; } .k-gain .hd-l-gain, .k-gain .hd-plus, .k-gain .hd-h-gain { opacity: 0.4; } }

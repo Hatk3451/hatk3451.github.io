@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:45:48.431Z",
+  "generatedAt": "2026-12-03T05:42:34.417Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -9013,19 +9013,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/2f07361d65b77735-480.webp",
+              "full": "img/2f07361d65b77735-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/07c9b6b5606c8966-hand.webp",
+                "full": "img/07c9b6b5606c8966-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/8fdbcb9c2736346d-hand.webp",
+                "full": "img/8fdbcb9c2736346d-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/23f5f4443385defc-480.webp",
               "full": "img/23f5f4443385defc-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/311f84dade027e77-hand.webp",
-                "full": "img/311f84dade027e77-inspect.webp",
+                "thumb": "img/5c32c89839610a7f-hand.webp",
+                "full": "img/5c32c89839610a7f-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/a1339d360c30188b-hand.webp",
-                "full": "img/a1339d360c30188b-inspect.webp",
+                "thumb": "img/11335496a6abac7e-hand.webp",
+                "full": "img/11335496a6abac7e-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -24451,6 +24471,288 @@
           }
         ]
       }
-    ]
+    ],
+    "demo": {
+      "character": "regent",
+      "energyMax": 3,
+      "starsStart": 8,
+      "handScale": 0.85,
+      "raise": 0.3,
+      "assets": {
+        "energy": "assets/hand-demo-energy-62f880a0290866be.webp",
+        "star": "assets/hand-demo-star-6d86bed19a762f16.webp"
+      },
+      "states": {
+        "hand": {
+          "liftMaxPx": 200,
+          "referenceHeightPx": 1080,
+          "gameHandTop": 0.8,
+          "restHalfCard": 0.156,
+          "followRamp": 0.14,
+          "mouseSlack": 0.035,
+          "followRate": 12,
+          "positionRate": 7,
+          "rotationRate": 10,
+          "scaleRate": 8,
+          "focusBottomPx": 2,
+          "neighborPushPx": 100,
+          "neighborPushSlots": 4,
+          "playMs": 450,
+          "playFadeStart": 0.6,
+          "playRate": 12,
+          "playScale": 0.9,
+          "shakeMs": 300,
+          "shakePx": 10,
+          "shakeRadPerSecond": 60,
+          "newTurnDelayMs": 1100,
+          "drawStaggerMs": 100
+        },
+        "rows": {
+          "baseScale": 0.81,
+          "iconPx": 46,
+          "spacingPx": 50,
+          "gapPx": 48,
+          "starScale": 0.8,
+          "starRisePx": 50,
+          "energySlots": 8,
+          "starSlots": 15,
+          "wrapColumns": 8,
+          "wrapRisePx": 30,
+          "wrapScale": 0.8,
+          "fitAfter": 4,
+          "fitStep": 0.06,
+          "fitMin": 0.62,
+          "starUnrelatedOpacity": 0.65,
+          "starFadePerSecond": 4,
+          "positionXRate": 24,
+          "positionYRate": 40,
+          "slotRate": 12,
+          "sizeRate": 10,
+          "bobPx": 3,
+          "bobRadPerSecond": 2.2,
+          "bobPhasePerSlot": 0.9
+        },
+        "layers": {
+          "order": [
+            "halo",
+            "icon",
+            "shine",
+            "badge"
+          ],
+          "luminance": [
+            0.299,
+            0.587,
+            0.114
+          ],
+          "haloScale": 1.9,
+          "haloStops": [
+            [
+              0,
+              0.9
+            ],
+            [
+              0.35,
+              0.35
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "energyHalo": [
+            1,
+            0.82,
+            0.45
+          ],
+          "starHalo": [
+            0.5,
+            0.85,
+            1
+          ]
+        },
+        "full": {
+          "scale": 1,
+          "yPx": 0,
+          "opacity": 1,
+          "grey": 0,
+          "rgb": [
+            1,
+            1,
+            1
+          ],
+          "starFlash": 0.9,
+          "flashBrightness": 0.6,
+          "flashHalo": 0.9
+        },
+        "spend": {
+          "scale": 1.14,
+          "yPx": -8,
+          "opacity": 1,
+          "grey": 0,
+          "rgb": [
+            1.2,
+            1.2,
+            1.2
+          ],
+          "white": 0.22,
+          "shine": 0.7,
+          "shineBase": 0.35,
+          "shineRgb": [
+            1,
+            0.97,
+            0.9
+          ],
+          "haloWhite": 0.6,
+          "haloOpacity": 1,
+          "haloScale": 1.6,
+          "changePerSecond": 7
+        },
+        "spent": {
+          "scale": 0.66,
+          "yPx": 3,
+          "opacity": 0.55,
+          "grey": 0.9,
+          "rgb": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "missing": {
+          "scale": 1,
+          "yPx": 0,
+          "rgb": [
+            0.55,
+            0.1,
+            0.1
+          ],
+          "opacity": 0.6,
+          "pulseOpacity": 0.15,
+          "pulseRadPerSecond": 5,
+          "haloRgb": [
+            0.9,
+            0.1,
+            0.05
+          ],
+          "haloOpacity": 0.35,
+          "haloScale": 1
+        },
+        "gain": {
+          "scale": 1,
+          "yPx": 0,
+          "grey": 0.85,
+          "rgb": [
+            0.8,
+            1.5,
+            0.8
+          ],
+          "brightness": [
+            1,
+            1.15
+          ],
+          "opacity": [
+            0.3,
+            0.42
+          ],
+          "breathRadPerSecond": 3.4,
+          "haloRgb": [
+            0.4,
+            1,
+            0.45
+          ],
+          "haloOpacity": [
+            0.3,
+            0.5
+          ],
+          "haloScale": [
+            1.05,
+            1.2
+          ],
+          "badge": {
+            "offsetX": 0.24,
+            "offsetY": -0.22,
+            "armPx": 10,
+            "thicknessPx": 4.4,
+            "outlinePx": 2,
+            "rgb": [
+              0.5,
+              1,
+              0.4
+            ],
+            "outlineRgba": [
+              0.03,
+              0.13,
+              0.04,
+              0.95
+            ],
+            "opacity": [
+              0.8,
+              1
+            ],
+            "scale": [
+              0.94,
+              1.1
+            ]
+          }
+        },
+        "motion": {
+          "appearMs": 380,
+          "softAppearMs": 200,
+          "softLeaveStart": 0.4,
+          "leaveMs": 320,
+          "shellMs": 300,
+          "staggerMs": 70,
+          "backOvershoot": 1.70158,
+          "appearOpacityRate": 2,
+          "leaveSwellUntil": 0.2,
+          "leaveSwellSlope": 0.6,
+          "leavePeakScale": 1.12
+        }
+      },
+      "cards": [
+        {
+          "id": "STRIKE_REGENT",
+          "energyCost": 1,
+          "starCost": 0,
+          "gainEnergy": 0,
+          "gainStars": 0
+        },
+        {
+          "id": "DEFEND_REGENT",
+          "energyCost": 1,
+          "starCost": 0,
+          "gainEnergy": 0,
+          "gainStars": 0
+        },
+        {
+          "id": "ASTRAL_PULSE",
+          "energyCost": 0,
+          "starCost": 3,
+          "gainEnergy": 0,
+          "gainStars": 0
+        },
+        {
+          "id": "CELESTIAL_MIGHT",
+          "energyCost": 2,
+          "starCost": 0,
+          "gainEnergy": 0,
+          "gainStars": 0
+        },
+        {
+          "id": "KNOW_THY_PLACE",
+          "energyCost": 0,
+          "starCost": 0,
+          "gainEnergy": 0,
+          "gainStars": 0
+        },
+        {
+          "id": "ROYAL_GAMBLE",
+          "energyCost": 0,
+          "starCost": 5,
+          "gainEnergy": 0,
+          "gainStars": 9
+        }
+      ]
+    }
   }
 }

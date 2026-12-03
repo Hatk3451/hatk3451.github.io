@@ -82,6 +82,9 @@
       tmEmpty: "这一组的牌几种显示都一样。",
       tmHintSame: "这张牌几种显示都一样。",
       tmHintPick: "点一张，全页都换成这种显示",
+      hdLabel: "手牌演示",
+      hdHint: "指着牌，预告它花掉和拿回的能量、星星；点一下打出（手机上点一下预告，再点一下打出）",
+      hdTurn: "回合开始",
     },
     en: {
       siteName: "Card Art Gallery",
@@ -152,6 +155,9 @@
       tmEmpty: "Every card in this group looks the same in all styles.",
       tmHintSame: "This card looks the same in every style.",
       tmHintPick: "Click one to use that style for the whole page",
+      hdLabel: "Hand demo",
+      hdHint: "Point at a card to preview the energy and stars it spends and gives back; click to play it (on phones, tap to preview, tap again to play)",
+      hdTurn: "New Turn",
     },
   }
   var LANG_KEY = "site-lang"
@@ -758,7 +764,8 @@
     var works = fillWorks(h("div", { class: "hero-works tm-works" }), data.mods || [], "tm")
     main.appendChild(h("div", { class: "tm-inner" }, [head, works]))
     main.appendChild(bar)
-    main.appendChild(h("div", { class: "tm-inner" }, [groups, grid]))
+    // 手牌演示放在控制条下、卡面墙上：跟着控制条切的模式换卡面
+    main.appendChild(h("div", { class: "tm-inner" }, [hdBuild(), groups, grid]))
     tmEls = { grid: grid, groups: groups, filter: filter, modes: modes }
     renderTmFilter()
     renderTmGroups()
@@ -845,6 +852,7 @@
     if (!quiet) try { localStorage.setItem(TM_MODE_KEY, tmModeId(i)) } catch (_) {}
     if (tmEls) {
       tmEls.grid.dataset.m = i
+      if (hd) hd.root.dataset.m = i
       Array.prototype.forEach.call(tmEls.modes.children, function (b) {
         var on = +b.dataset.i === i
         b.classList.toggle("on", on)
@@ -852,6 +860,557 @@
       })
     }
     if (tmLb.open) tmLbMode()
+  }
+
+  // ---------- 展示页顶部的手牌演示（data.textMod.demo，字段见 .outsource/textmod-contract.md「demo」） ----------
+  // 模仿 mod 的手牌抬高和能量球/星星条：指着牌，牌抬高拉直放大，上面的球和星预告要花的（抬起发亮）、
+  // 不够的（红色虚位）、拿回的（绿色虚影带加号）；点一下打出，用掉的能量缩成灰空壳，星星直接消失。
+  // 坐标一律是游戏 1920×1080 的参考像素，只取画面底部 HD_TOP 以下那一截（world 里 y = 游戏 y − HD_TOP），
+  // 整块按舞台宽度缩放。牌在 requestAnimationFrame 里只改 transform/opacity，停稳就不再跑；球的变化交给 CSS 过渡。
+  // 光晕、调色、发亮都是 CSS/SVG 滤镜作用在导出的两张游戏贴图上，不另画图。
+  var HD_TOP = 580, HD_H = 500, HD_CW = 300, HD_CH = 422
+  var HD_REST = 0.6, HD_FOCUS = 0.85 // 手里的牌、指着的牌相对卡图原尺寸的倍率（已含 mod 的手牌 85%）
+  var HD_REST_Y = 993 - HD_TOP // 手牌中间那张的中心
+  var HD_KINDS = ["real", "miss", "gain", "shell"]
+  var HD_TAKE = { real: ["shell"], miss: ["shell", "gain"], gain: ["shell", "miss"], shell: ["miss", "gain", "real"] }
+  var hd = null // 当前演示
+  var hdSave = null // 换语言重画时保留进度：{ energy, stars, gone: { id: true } }
+
+  function hdClamp(v, a, b) { return v < a ? a : v > b ? b : v }
+  function hdData() {
+    var tm = data.textMod, d = tm && tm.demo
+    if (!d || !d.cards || !d.cards.length || !d.assets || !d.assets.energy || !d.assets.star || !d.states) return null
+    var g = (tm.groups || []).filter(function (x) { return x.id === d.character })[0]
+    if (!g) return null
+    var cards = []
+    d.cards.forEach(function (c) {
+      var face = (g.cards || []).filter(function (x) { return x.id === c.id })[0]
+      if (face) cards.push({ id: c.id, info: c, face: face })
+    })
+    return cards.length ? { d: d, cards: cards } : null
+  }
+
+  /** SVG 颜色矩阵：先按亮度去色 grey，再乘 rgb，再向白混 white；add 是额外加的常量。 */
+  function hdMatrix(lum, grey, rgb, white, add) {
+    var w = white || 0, out = []
+    for (var c = 0; c < 3; c++) {
+      for (var j = 0; j < 3; j++) out.push(rgb[c] * ((1 - grey) * (c === j ? 1 : 0) + grey * lum[j]) * (1 - w))
+      out.push(0, w + (add ? add[c] : 0))
+    }
+    out.push(0, 0, 0, 1, 0)
+    return out.map(function (v) { return +v.toFixed(4) }).join(" ")
+  }
+  /** 各状态的滤镜：图标调色几种，光晕是同一贴图的剪影染色再高斯模糊。 */
+  function hdFilters(S) {
+    var lum = S.layers.luminance || [0.299, 0.587, 0.114]
+    var sp = S.spend, mix = function (a, w) { return a.map(function (v) { return v + (1 - v) * w }) }
+    var f = function (id, m) { return '<filter id="' + id + '" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="' + m + '"/></filter>' }
+    var halo = function (id, rgb, blur) {
+      return '<filter id="' + id + '" x="-100%" y="-100%" width="300%" height="300%" color-interpolation-filters="sRGB">' +
+        '<feColorMatrix type="matrix" values="0 0 0 0 ' + rgb[0] + " 0 0 0 0 " + rgb[1] + " 0 0 0 0 " + rgb[2] + ' 0 0 0 0.9 0"/>' +
+        '<feGaussianBlur stdDeviation="' + blur + '"/></filter>'
+    }
+    var shineRgb = sp.shineRgb || [1, 1, 1], base = sp.shineBase || 0
+    var svg = '<svg class="hd-defs" width="0" height="0" aria-hidden="true" focusable="false">' +
+      f("hd-f-spend", hdMatrix(lum, sp.grey || 0, sp.rgb, sp.white)) +
+      f("hd-f-spent", hdMatrix(lum, S.spent.grey, S.spent.rgb)) +
+      f("hd-f-miss", hdMatrix(lum, S.missing.grey || 0, S.missing.rgb)) +
+      f("hd-f-gain", hdMatrix(lum, S.gain.grey, S.gain.rgb)) +
+      f("hd-f-shine", hdMatrix(lum, 0, shineRgb, 0, shineRgb.map(function (v) { return v * base }))) +
+      halo("hd-h-spend-energy", mix(S.layers.energyHalo, sp.haloWhite), 10) +
+      halo("hd-h-spend-star", mix(S.layers.starHalo, sp.haloWhite), 10) +
+      halo("hd-h-miss", S.missing.haloRgb, 10) +
+      halo("hd-h-gain", S.gain.haloRgb, 10) + "</svg>"
+    var box = h("div", { html: svg })
+    return box.firstChild
+  }
+
+  function hdBuild() {
+    hdDestroy()
+    if (!hasTm()) return null
+    var dd = hdData()
+    if (!dd) return null
+    var d = dd.d, S = d.states, ids = tmModes().map(function (m) { return m.id })
+    var world = h("div", { class: "hd-world" })
+    var stage = h("div", { class: "hd-stage" }, [world])
+    var turn = h("button", { type: "button", class: "btn hd-turn", text: t("hdTurn") })
+    var root = h("section", { class: "hd", "aria-label": t("hdLabel"), "data-m": tmMode() }, [
+      hdFilters(S),
+      h("p", { class: "hd-hint", text: t("hdHint") }),
+      h("div", { class: "hd-wrap" }, [h("div", { class: "hd-box" }, [stage, h("div", { class: "hd-frame" })]), turn]),
+    ])
+    hd = {
+      root: root, stage: stage, world: world, d: d, S: S, R: S.rows, M: S.motion,
+      W: 1400, s: 1, side: 200, narrow: false, cards: [], focus: null, kbd: null, follow: 0, my: null, top: 0,
+      energy: d.energyMax, stars: d.starsStart, rx: null, ry: null, raf: 0, last: 0, timers: [], lastType: "mouse",
+    }
+    if (hdSave) { hd.energy = hdSave.energy; hd.stars = hdSave.stars }
+
+    // 卡：每种模式一张图叠在一起（同一网址只放一张），换模式只改 data-m
+    dd.cards.forEach(function (x, i) {
+      var name = loc(x.face, "name")
+      var el = h("button", { type: "button", class: "hd-card", "data-id": x.id, "aria-label": name, title: name })
+      var byUrl = {}
+      ids.forEach(function (id, mi) {
+        var src = tmSrc(x.face, id)
+        if (!src) return
+        if (byUrl[src]) { byUrl[src].classList.add("m" + mi); return }
+        var img = h("img", { class: "hd-img m" + mi, src: src, alt: "", decoding: "async", draggable: "false" })
+        var done = function () { img.classList.add("ok") }
+        if (img.complete && img.naturalWidth) done()
+        else img.addEventListener("load", done)
+        byUrl[src] = img
+        el.appendChild(img)
+      })
+      var c = { id: x.id, info: x.info, el: el, i: i, x: 0, y: 0, r: 0, s: HD_REST, o: 1, gone: !!(hdSave && hdSave.gone[x.id]), playing: 0, shake: 0, drawAt: 0, tf: "", z: -1 }
+      if (c.gone) el.style.visibility = "hidden"
+      hdCardEvents(c)
+      hd.cards.push(c)
+      world.appendChild(el)
+    })
+
+    // 左下的能量和星星计数（游戏里的能量球位置），数字跟着走
+    hd.numE = h("span", { class: "hd-num" })
+    hd.numS = h("span", { class: "hd-num" })
+    hd.counter = h("div", { class: "hd-counter" }, [
+      h("span", { class: "hd-count hd-count-e" }, [h("img", { src: d.assets.energy, alt: "", draggable: "false" }), hd.numE]),
+      h("span", { class: "hd-count hd-count-s" }, [h("img", { src: d.assets.star, alt: "", draggable: "false" }), hd.numS]),
+    ])
+    world.appendChild(hd.counter)
+
+    // 卡上方的两排：能量在下，星星在上一排
+    var haloRows = h("div", { class: "hd-rows-halo" })
+    hd.rows = h("div", { class: "hd-rows" }, [haloRows])
+    hd.lanes = {
+      energy: { kind: "energy", src: d.assets.energy, max: hd.R.energySlots, cap: d.energyMax, orbs: [], lit: 0, push: false, gain: 0 },
+      star: { kind: "star", src: d.assets.star, max: hd.R.starSlots, cap: 0, orbs: [], lit: 0, push: false, gain: 0 },
+    }
+    ;["energy", "star"].forEach(function (k, r) {
+      var lane = hd.lanes[k]
+      lane.hl = h("div", { class: "hd-halos" })
+      lane.il = h("div", { class: "hd-icons" })
+      lane.el = h("div", { class: "hd-row hd-row-" + k, style: r ? "transform:translateY(" + (-hd.R.starRisePx * hd.R.baseScale) + "px)" : null }, [lane.il])
+      lane.hrow = h("div", { class: "hd-row hd-row-" + k, style: lane.el.style.cssText }, [lane.hl])
+      haloRows.appendChild(lane.hrow)
+      hd.rows.appendChild(lane.el)
+    })
+    world.appendChild(hd.rows)
+
+    turn.addEventListener("click", hdNewTurn)
+    stage.addEventListener("pointerdown", function (e) { hd.lastType = e.pointerType || "mouse" }, true)
+    stage.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hd.top = stage.getBoundingClientRect().top })
+    stage.addEventListener("pointermove", function (e) {
+      if (e.pointerType !== "mouse") return
+      if (!hd.top) hd.top = stage.getBoundingClientRect().top
+      hd.my = (e.clientY - hd.top) / hd.s + HD_TOP
+      hdKick()
+    })
+    stage.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") { hd.my = null; hd.top = 0; hdKick() } })
+    // 触屏点空白处：收起预告
+    stage.addEventListener("click", function (e) { if (!e.target.closest(".hd-card")) hdFocus(null) })
+    hd.onScroll = function () { hd.top = 0 }
+    window.addEventListener("scroll", hd.onScroll, { passive: true })
+    if (window.ResizeObserver) {
+      hd.ro = new ResizeObserver(function () { hdResize() })
+      hd.ro.observe(stage)
+    } else {
+      hd.onResize = hdResize
+      window.addEventListener("resize", hd.onResize)
+      setTimeout(hdResize, 0)
+    }
+    hdRefresh({ instant: true })
+    return root
+  }
+
+  function hdDestroy() {
+    if (!hd) return
+    if (hd.raf) cancelAnimationFrame(hd.raf)
+    if (hd.ro) hd.ro.disconnect()
+    if (hd.onResize) window.removeEventListener("resize", hd.onResize)
+    window.removeEventListener("scroll", hd.onScroll)
+    hd.timers.forEach(clearTimeout)
+    var gone = {}
+    hd.cards.forEach(function (c) { if (c.gone || c.playing) gone[c.id] = true })
+    hdSave = { energy: hd.energy, stars: hd.stars, gone: gone }
+    hd = null
+  }
+  function hdLater(fn, ms) {
+    var me = hd
+    var id = setTimeout(function () { if (hd === me) fn() }, ms)
+    me.timers.push(id)
+    if (me.timers.length > 200) me.timers.splice(0, 100)
+  }
+
+  /** 舞台宽度变了：窄屏换一个窄些的画面（牌挤紧一点），整块缩放。 */
+  function hdResize() {
+    if (!hd) return
+    var w = hd.stage.clientWidth
+    if (!w) return
+    var narrow = w < 700
+    hd.narrow = narrow
+    hd.W = narrow ? 760 : 1400
+    hd.side = narrow ? 16 : 200
+    hd.s = w / hd.W
+    hd.root.classList.toggle("narrow", narrow)
+    hd.stage.style.height = Math.round(HD_H * hd.s) + "px"
+    hd.world.style.width = hd.W + "px"
+    hd.world.style.height = HD_H + "px"
+    hd.world.style.transform = "scale(" + hd.s + ")"
+    // 计数：宽屏在左下（游戏的能量球位置），窄屏手牌占满宽度，挪到左上
+    hd.counter.style.transform = narrow ? "translate(118px, 100px)" : "translate(150px, 290px)"
+    hd.top = 0
+    hdKick()
+  }
+
+  function hdCardEvents(c) {
+    var el = c.el
+    el.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hd.leaveT = 0; hdFocus(c) } })
+    el.addEventListener("pointerleave", function (e) {
+      if (e.pointerType !== "mouse" || hd.focus !== c) return
+      // 移到旁边那张时先离开再进入：稍等一下，免得预告收起又亮起
+      var mark = hd.leaveT = {}
+      hdLater(function () { if (hd.leaveT === mark && hd.focus === c) hdFocus(null) }, 40)
+    })
+    el.addEventListener("focus", function () {
+      if (!el.matches || !el.matches(":focus-visible")) return
+      hd.kbd = c
+      hdFocus(c)
+    })
+    el.addEventListener("blur", function () { if (hd.kbd === c) { hd.kbd = null; if (hd.focus === c) hdFocus(null) } })
+    el.addEventListener("click", function (e) {
+      e.stopPropagation()
+      if (c.gone || c.playing) return
+      // 触屏：点一下=指着，再点同一张=打出
+      if (hd.lastType !== "mouse" && hd.lastType !== "pen" && hd.focus !== c && hd.kbd !== c) { hdFocus(c); return }
+      hdPlay(c)
+    })
+  }
+
+  function hdFocus(c) {
+    if (!hd || hd.focus === c) return
+    hd.focus = c
+    hdRefresh()
+    hdKick()
+  }
+  function hdCanPlay(f) { return hd.energy >= f.energyCost && hd.stars >= f.starCost }
+
+  /** 一排要几颗：mod 的 Fill（EnergyOrbs.cs:647）。 */
+  function hdWant(lane, value, cost, gain) {
+    var count = hdClamp(value, 0, lane.max), lit = hdClamp(cost, 0, count)
+    var lacking = hdClamp(cost - value, 0, lane.max - count)
+    var gainN = hdClamp(gain, 0, lane.max - (count - lit))
+    var shell = Math.max(Math.min(lane.cap, lane.max) - count - lacking - gainN, 0)
+    return { real: count, lit: lit, miss: lacking, gain: gainN, shell: shell }
+  }
+
+  /** 按当前资源和指着的牌重排两排球。opts.instant：不播出现动画（刚建好时）；opts.stagger：实球补回一颗颗来。 */
+  function hdRefresh(opts) {
+    opts = opts || {}
+    var f = hd.focus && hd.focus.info
+    var ok = f && hdCanPlay(f)
+    hdLane(hd.lanes.energy, hdWant(hd.lanes.energy, hd.energy, f ? f.energyCost : 0, ok ? f.gainEnergy : 0), opts)
+    hdLane(hd.lanes.star, hdWant(hd.lanes.star, hd.stars, f ? f.starCost : 0, ok ? f.gainStars : 0), opts)
+    // 和星无关的牌：星排整体变淡
+    var starRel = f && (f.starCost > 0 || f.gainStars > 0)
+    hd.lanes.star.el.classList.toggle("dim", !!f && !starRel)
+    hd.lanes.star.hrow.classList.toggle("dim", !!f && !starRel)
+    hd.numE.textContent = hd.energy + "/" + hd.d.energyMax
+    hd.numS.textContent = String(hd.stars)
+  }
+
+  function hdLane(lane, want, opts) {
+    var live = function (k) { return lane.orbs.filter(function (o) { return !o.leaving && o.kind === k }) }
+    var pool = []
+    HD_KINDS.forEach(function (k) {
+      var have = live(k)
+      for (var i = have.length - 1; i >= want[k]; i--) pool.push(have[i])
+    })
+    var filled = 0
+    HD_KINDS.forEach(function (k) {
+      for (var n = live(k).length; n < want[k]; n++) {
+        var o = null
+        HD_TAKE[k].some(function (from) {
+          for (var i = 0; i < pool.length; i++) if (pool[i].kind === from) { o = pool.splice(i, 1)[0]; return true }
+          return false
+        })
+        var delay = opts.stagger && k === "real" ? filled++ * hd.M.staggerMs : 0
+        if (o) hdSetKind(o, k, delay, k === "real")
+        else hdAddOrb(lane, k, opts.instant ? 0 : delay, opts.instant)
+      }
+    })
+    pool.forEach(function (o) { hdLeave(lane, o, 0) })
+    // 获得：先在右端长出来，再顶到留下的球后面（mod 的「右侧长出小能量球然后顶过来」）
+    if (want.gain !== lane.gain) {
+      lane.gain = want.gain
+      lane.push = false
+      if (want.gain > 0 && want.lit > 0) {
+        var mark = lane.pushMark = {}
+        hdLater(function () { if (lane.pushMark === mark) { lane.push = true; hdLayout(lane) } }, hd.M.softAppearMs + 60)
+      }
+    }
+    // 点亮最右边的 lit 颗实球
+    var reals = live("real")
+    lane.lit = want.lit
+    reals.forEach(function (o, i) { o.el.classList.toggle("lit", i >= reals.length - want.lit) })
+    hdLayout(lane)
+  }
+
+  function hdAddOrb(lane, kind, delay, instant) {
+    var src = lane.src
+    var mk = function (cls, filter) { return h("img", { class: cls, src: src, alt: "", draggable: "false", decoding: "async", style: filter ? "filter:url(#" + filter + ")" : null }) }
+    // 同一颗球拆成两份：光晕放在下面一层（所有光晕都在所有图标下面，mod 的 layers.order），图标在上面一层，
+    // 两份的位置、浮动、出现退场、状态完全同步
+    var R = hd.R, k = lane.orbs.length
+    var delayBob = (-((R.bobPhasePerSlot * k) / R.bobRadPerSecond) % (Math.PI * 2 / R.bobRadPerSecond)).toFixed(3) + "s"
+    var tree = function (kids) {
+      var bob = h("span", { class: "hd-bob", style: "animation-delay:" + delayBob }, [h("span", { class: "hd-life" }, [h("span", { class: "hd-st" }, kids)])])
+      return h("span", { class: "hd-orb k-" + kind, style: "transition:none" }, [bob])
+    }
+    var hel = tree([
+      mk("hd-h hd-h-spend", "hd-h-spend-" + lane.kind),
+      mk("hd-h hd-h-miss", "hd-h-miss"),
+      mk("hd-h hd-h-gain", "hd-h-gain"),
+    ])
+    var iel = tree([
+      mk("hd-l hd-l-full"),
+      mk("hd-l hd-l-spend", "hd-f-spend"),
+      mk("hd-l hd-l-spent", "hd-f-spent"),
+      mk("hd-l hd-l-miss", "hd-f-miss"),
+      mk("hd-l hd-l-gain", "hd-f-gain"),
+      mk("hd-shine", "hd-f-shine"),
+      h("b", { class: "hd-plus", text: "+" }),
+    ])
+    var el = hdTwin(hel, iel)
+    lane.hl.appendChild(hel)
+    lane.il.appendChild(iel)
+    var o = { kind: kind, el: el, leaving: false, placed: false }
+    if (!instant) {
+      var soft = kind === "miss" || kind === "gain"
+      if (delay) el.style.visibility = "hidden"
+      var go = function () {
+        el.style.visibility = ""
+        el.classList.add(soft ? "soft" : "pop")
+        if (!soft) el.classList.add("flash")
+        hdLater(function () { el.classList.remove("soft", "pop", "flash") }, soft ? hd.M.softAppearMs + 30 : hd.M.appearMs + 30)
+      }
+      if (delay) hdLater(go, delay)
+      else go()
+    }
+    lane.orbs.push(o)
+    return o
+  }
+  /** 两个元素当一个用：类名、transform/transition/visibility、移除都同步。 */
+  function hdTwin(a, b) {
+    var both = function (fn) { fn(a); fn(b) }
+    var style = {}
+    ;["transform", "transition", "visibility"].forEach(function (p) {
+      Object.defineProperty(style, p, { set: function (v) { both(function (e) { e.style[p] = v }) } })
+    })
+    return {
+      style: style,
+      classList: {
+        add: function () { var n = arguments; both(function (e) { e.classList.add.apply(e.classList, n) }) },
+        remove: function () { var n = arguments; both(function (e) { e.classList.remove.apply(e.classList, n) }) },
+        toggle: function (n, on) { both(function (e) { e.classList.toggle(n, on) }) },
+      },
+      remove: function () { both(function (e) { if (e.parentNode) e.parentNode.removeChild(e) }) },
+    }
+  }
+  function hdSetKind(o, kind, delay, flash) {
+    o.kind = kind
+    var apply = function () {
+      o.el.classList.remove("k-real", "k-miss", "k-gain", "k-shell", "lit")
+      o.el.classList.add("k-" + kind)
+      if (flash) {
+        o.el.classList.add("flash")
+        hdLater(function () { o.el.classList.remove("flash") }, hd.M.appearMs + 30)
+      }
+    }
+    if (delay) hdLater(apply, delay)
+    else apply()
+  }
+  function hdLeave(lane, o, delay) {
+    o.leaving = true
+    var go = function () {
+      o.el.classList.remove("lit")
+      o.el.classList.add("leave")
+      if (o.kind === "miss" || o.kind === "gain") o.el.classList.add("leave-soft")
+      hdLater(function () {
+        var i = lane.orbs.indexOf(o)
+        if (i >= 0) lane.orbs.splice(i, 1)
+        o.el.remove()
+        hdLayout(lane) // 退场的缩没了，剩下的再合拢
+      }, hd.M.leaveMs + 20)
+    }
+    if (delay) hdLater(go, delay)
+    else go()
+  }
+
+  /** 排位：mod 的 EnergyOrbs.cs:375–479（多了就缩小，星星满 8 颗折到上层间隙）。 */
+  function hdLayout(lane) {
+    var R = hd.R, star = lane.kind === "star"
+    var live = lane.orbs.filter(function (o) { return !o.leaving })
+    var reals = live.filter(function (o) { return o.kind === "real" })
+    var litFrom = reals.length - lane.lit
+    var rank = function (o) {
+      if (o.kind === "real") return reals.indexOf(o) >= litFrom ? 2 : 0
+      return o.kind === "gain" ? (lane.push ? 1 : 4) : o.kind === "miss" ? 3 : 5
+    }
+    var order = live.map(function (o, i) { return { o: o, r: rank(o), i: i } })
+    order.sort(function (a, b) { return a.r - b.r || a.i - b.i })
+    var n = order.length, wrap = R.wrapColumns
+    var cols = star ? Math.min(n, wrap) : n
+    var fit = hdClamp(1 - R.fitStep * (cols - R.fitAfter), R.fitMin, 1)
+    var size = fit * R.baseScale * (star ? R.starScale : 1)
+    var spacing = R.spacingPx * size
+    var start = -Math.max(cols - 1, 0) * spacing / 2
+    var above = star && n > wrap ? n - wrap : 0
+    var aboveStart = start + spacing * (0.5 + Math.trunc((wrap - 1 - above) / 2))
+    order.forEach(function (x, k) {
+      var upper = above > 0 && k >= wrap
+      var px = upper ? aboveStart + spacing * (k - wrap) : start + spacing * k
+      var py = upper ? -R.wrapRisePx * size : 0
+      var sc = size * (upper ? R.wrapScale : 1)
+      x.o.el.style.transform = "translate(" + px.toFixed(2) + "px," + py.toFixed(2) + "px) scale(" + sc.toFixed(4) + ")"
+      if (!x.o.placed) {
+        x.o.placed = true
+        var el = x.o.el
+        requestAnimationFrame(function () { requestAnimationFrame(function () { el.style.transition = "" }) })
+      }
+    })
+  }
+
+  function hdPlay(c) {
+    var f = c.info
+    var now = performance.now()
+    if (!hdCanPlay(f)) { c.shake = now; hdKick(); return }
+    var M = hd.M
+    c.playing = now
+    c.el.blur()
+    if (hd.kbd === c) hd.kbd = null
+    hd.focus = null
+    // 实际花掉：能量从右往左一颗颗缩成空壳，星星一颗颗退场；预告的获得原地变成实球
+    var spend = function (lane, n, shell) {
+      var reals = lane.orbs.filter(function (o) { return !o.leaving && o.kind === "real" })
+      for (var i = 0; i < n && i < reals.length; i++) {
+        var o = reals[reals.length - 1 - i]
+        if (shell) { o.el.classList.remove("lit"); hdSetKind(o, "shell", i * M.staggerMs) }
+        else hdLeave(lane, o, i * M.staggerMs)
+      }
+      lane.orbs.forEach(function (o) { if (!o.leaving && o.kind === "gain") hdSetKind(o, "real", 0, true) })
+      lane.gain = 0
+      lane.push = false
+      lane.lit = 0
+    }
+    spend(hd.lanes.energy, f.energyCost, true)
+    spend(hd.lanes.star, f.starCost, false)
+    hd.energy += f.gainEnergy - f.energyCost
+    hd.stars += f.gainStars - f.starCost
+    hdRefresh()
+    hdKick()
+  }
+
+  /** 回合开始：打出去的牌从左下抽回来，能量补满，星星回到开局数。 */
+  function hdNewTurn() {
+    if (!hd) return
+    var now = performance.now(), k = 0
+    hd.focus = null
+    hd.kbd = null
+    hd.cards.forEach(function (c) {
+      if (!c.gone && !c.playing) return
+      c.gone = false
+      c.playing = 0
+      c.drawAt = now + k++ * hd.S.hand.drawStaggerMs
+      c.x = -120; c.y = HD_H + 120; c.r = -40; c.s = 0.3; c.init = true
+      c.el.style.visibility = ""
+    })
+    hd.energy = hd.d.energyMax
+    hd.stars = hd.d.starsStart
+    hdRefresh({ stagger: true })
+    hdKick()
+  }
+
+  function hdKick() { if (hd && !hd.raf) { hd.last = 0; hd.raf = requestAnimationFrame(hdTick) } }
+
+  function hdTick(now) {
+    if (!hd) return
+    hd.raf = 0
+    var dt = hd.last ? Math.min(0.05, (now - hd.last) / 1000) : 1 / 60
+    hd.last = now
+    var H = hd.S.hand, W = hd.W, busy = false
+    var ease = function (rate) { return 1 - Math.exp(-rate * dt) }
+    var hand = hd.cards.filter(function (c) { return !c.gone && !c.playing && !(c.drawAt > now) })
+    var n = hand.length, mid = (n - 1) / 2
+    var spacing = n > 1 ? Math.min(165, (W - 2 * hd.side - HD_CW * HD_REST) / (n - 1)) : 0
+    var fi = hand.indexOf(hd.focus)
+    // 手牌抬高：鼠标往下过了斜坡就按 1−(1−t)² 抬满；指着牌时抬满（HandRaise.cs）
+    var want = 0
+    if (fi >= 0) want = 1
+    else if (hd.my != null && !hd.narrow) {
+      var full = H.gameHandTop + H.restHalfCard * (1 - hd.d.handScale) - hd.d.raise * H.liftMaxPx / H.referenceHeightPx
+      var tt = hdClamp((hd.my / H.referenceHeightPx - (full - H.followRamp)) / H.followRamp, 0, 1)
+      want = 1 - (1 - tt) * (1 - tt)
+    }
+    hd.follow += (want - hd.follow) * ease(H.followRate)
+    if (Math.abs(want - hd.follow) > 0.002) busy = true
+    var lift = hd.d.raise * H.liftMaxPx * hd.follow
+    var halfF = HD_CW * HD_FOCUS / 2
+    hand.forEach(function (c, i) {
+      var o = i - mid
+      c.tx = W / 2 + o * spacing; c.ty = HD_REST_Y + o * o * 7 - lift; c.tr = o * 4; c.ts = HD_REST
+      if (i === fi) {
+        // 指着的牌：拉直放大，底端贴着画面底边
+        c.tx = hdClamp(c.tx, hd.side + halfF, W - hd.side - halfF); c.ty = HD_H + H.focusBottomPx - HD_CH * HD_FOCUS / 2; c.tr = 0; c.ts = HD_FOCUS
+      } else if (fi >= 0) {
+        var dd = Math.abs(i - fi)
+        if (dd <= H.neighborPushSlots) c.tx += (i > fi ? 1 : -1) * H.neighborPushPx * (H.neighborPushSlots - dd + 1) / H.neighborPushSlots
+      }
+      c.z = i === fi ? 50 : i + 1
+    })
+    var minTop = Infinity
+    hd.cards.forEach(function (c) {
+      if (c.gone) return
+      var op = 1
+      if (c.drawAt > now) { busy = true; op = 0; c.tx = c.x; c.ty = c.y; c.tr = c.r; c.ts = c.s } // 还在抽牌堆里等着
+      else if (c.playing) {
+        // 打出：朝画面中间飞、转正、缩小，后段淡出
+        var p = (now - c.playing) / H.playMs
+        c.tx = W / 2; c.ty = 150; c.tr = 0; c.ts = HD_FOCUS * H.playScale; c.z = 60
+        op = p < H.playFadeStart ? 1 : hdClamp(1 - (p - H.playFadeStart) / (1 - H.playFadeStart), 0, 1)
+        if (p >= 1) { c.gone = true; c.playing = 0; c.el.style.visibility = "hidden"; return }
+        busy = true
+      }
+      if (!c.init) { c.init = true; c.x = c.tx; c.y = c.ty; c.r = c.tr; c.s = c.ts } // 刚建好：直接摆到位
+      var kp = c.playing ? ease(H.playRate) : ease(H.positionRate)
+      c.x += (c.tx - c.x) * kp
+      c.y += (c.ty - c.y) * kp
+      c.r += (c.tr - c.r) * ease(H.rotationRate)
+      c.s += (c.ts - c.s) * ease(H.scaleRate)
+      if (Math.abs(c.tx - c.x) > 0.3 || Math.abs(c.ty - c.y) > 0.3 || Math.abs(c.tr - c.r) > 0.05 || Math.abs(c.ts - c.s) > 0.001) busy = true
+      var dx = 0
+      if (c.shake) {
+        // 打不出：左右抖一下，越抖越小
+        var st = (now - c.shake) / 1000, dur = H.shakeMs / 1000
+        if (st < dur) { dx = H.shakePx * Math.sin(H.shakeRadPerSecond * st) * (1 - st / dur); busy = true }
+        else c.shake = 0
+      }
+      var tf = "translate(" + (c.x + dx - HD_CW / 2).toFixed(2) + "px," + (c.y - HD_CH / 2).toFixed(2) + "px) rotate(" + c.r.toFixed(3) + "deg) scale(" + c.s.toFixed(4) + ")"
+      if (tf !== c.tf) { c.tf = tf; c.el.style.transform = tf }
+      if (op !== c.o) { c.o = op; c.el.style.opacity = op }
+      if (c.z !== c.zz) { c.zz = c.z; c.el.style.zIndex = c.z }
+      if (!c.playing && !(c.drawAt > now)) minTop = Math.min(minTop, c.y - HD_CH * c.s / 2)
+    })
+    // 两排球：在最高那张牌的上面，横向跟着指着的牌（没指着就在手牌中间）
+    if (minTop === Infinity) minTop = HD_REST_Y - HD_CH * HD_REST / 2
+    var R = hd.R
+    var ry = minTop - R.gapPx * R.baseScale
+    var rx = hdClamp(fi >= 0 ? hand[fi].x : W / 2, 140, W - 140)
+    hd.rx = hd.rx == null ? rx : hd.rx + (rx - hd.rx) * ease(R.positionXRate)
+    hd.ry = hd.ry == null ? ry : hd.ry + (ry - hd.ry) * ease(R.positionYRate)
+    if (Math.abs(rx - hd.rx) > 0.3 || Math.abs(ry - hd.ry) > 0.3) busy = true
+    var rtf = "translate(" + hd.rx.toFixed(2) + "px," + hd.ry.toFixed(2) + "px)"
+    if (rtf !== hd.rtf) { hd.rtf = rtf; hd.rows.style.transform = rtf }
+    if (busy) hd.raf = requestAnimationFrame(hdTick)
   }
 
   // 键盘 1 / 2 / 3 切模式（展示页和它的大图里都管用）
