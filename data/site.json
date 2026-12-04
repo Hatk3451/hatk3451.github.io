@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:40:05.678Z",
+  "generatedAt": "2026-12-04T17:09:42.534Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -7294,7 +7294,7 @@
       "className": "储君",
       "title": "卡面替换 - 储君",
       "description": "一个储君卡图替换 mod，将卡面里的君宝替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
-      "version": "v1.1.4",
+      "version": "v1.1.5",
       "classNameEn": "Regent",
       "titleEn": "Card Art Replacement - Regent",
       "cover": {
@@ -11668,6 +11668,55 @@
                 }
               }
             ]
+          },
+          {
+            "id": "Finisher",
+            "name": "终结技",
+            "nameEn": "Finisher",
+            "type": "attack",
+            "rarity": "uncommon",
+            "tag": null,
+            "status": "anime",
+            "original": {
+              "thumb": "img/cd965cd7f05d54cd-480.webp",
+              "full": "img/cd965cd7f05d54cd-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/91eb861eb8fb0d95-hand.webp",
+                "full": "img/91eb861eb8fb0d95-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/5c031377683b643c-hand.webp",
+                "full": "img/5c031377683b643c-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            "art": [
+              {
+                "kind": "main",
+                "label": "主图",
+                "thumb": "img/f5d534f91c264742-480.webp",
+                "full": "img/f5d534f91c264742-1000.webp",
+                "w": 1000,
+                "h": 760,
+                "card": {
+                  "thumb": "img/8399818db7768279-hand.webp",
+                  "full": "img/8399818db7768279-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                },
+                "cardEn": {
+                  "thumb": "img/7b0f6e27fcf99123-hand.webp",
+                  "full": "img/7b0f6e27fcf99123-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                }
+              }
+            ]
           }
         ]
       },
@@ -11769,6 +11818,55 @@
                 "cardEn": {
                   "thumb": "img/a9ae2691336cf63e-hand.webp",
                   "full": "img/a9ae2691336cf63e-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                }
+              }
+            ]
+          },
+          {
+            "id": "SongPath",
+            "name": "歌之道",
+            "nameEn": "Song Path",
+            "type": "power",
+            "rarity": "uncommon",
+            "tag": null,
+            "status": "anime",
+            "original": {
+              "thumb": "img/dec5e67d40ac6e9e-480.webp",
+              "full": "img/dec5e67d40ac6e9e-1000.webp",
+              "w": 668,
+              "h": 508,
+              "card": {
+                "thumb": "img/11adc9b828284e85-hand.webp",
+                "full": "img/11adc9b828284e85-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/7bca25586a664ceb-hand.webp",
+                "full": "img/7bca25586a664ceb-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            "art": [
+              {
+                "kind": "main",
+                "label": "主图",
+                "thumb": "img/7b3a53c61ac00efd-480.webp",
+                "full": "img/7b3a53c61ac00efd-1000.webp",
+                "w": 1000,
+                "h": 760,
+                "card": {
+                  "thumb": "img/272976fdbc188921-hand.webp",
+                  "full": "img/272976fdbc188921-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                },
+                "cardEn": {
+                  "thumb": "img/66cdb30a6b4017a2-hand.webp",
+                  "full": "img/66cdb30a6b4017a2-inspect.webp",
                   "w": 650,
                   "h": 459
                 }
