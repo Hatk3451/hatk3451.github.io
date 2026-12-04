@@ -198,19 +198,12 @@ a.tb-author:hover { filter: brightness(1.12); }
 .mod-ver { margin: 2px 0 0; font-family: "Site Body EN", var(--f-body); font-size: 14px; color: var(--muted); }
 .mod-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 18px; }
 .mod-btns .btn { flex: 1 1 140px; }
-/* 还没上创意工坊：不可点的小牌，和按钮一样高，虚线边、字发暗 */
-.mod-soon {
-  flex: 1 1 140px; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 6px 20px 8px;
-  font-family: var(--f-title); font-weight: 700; font-size: 15px; color: var(--muted); text-shadow: var(--stroke);
-  letter-spacing: 0.04em; white-space: nowrap; border: 2px dashed #4f5f63; background: rgba(7, 10, 11, 0.45); cursor: default;
-}
-html[lang="en"] .mod-soon { letter-spacing: 0.01em; }
 @media (min-width: 720px) {
   .mod { padding: 40px 0 46px; }
   .mod-panel { padding: 44px 36px 30px; }
   .mod-cover { width: 104px; height: 104px; }
   .mod-title { font-size: 21px; }
-  .mod-btns .btn, .mod-btns .mod-soon { flex: 0 1 auto; }
+  .mod-btns .btn { flex: 0 1 auto; }
 }
 
 /* ---------- 卡图网格：游戏画的缎带＋内框（外框、费用球去掉），电脑上一行 4 张 ---------- */
@@ -252,6 +245,21 @@ html[lang="en"] .mod-soon { letter-spacing: 0.01em; }
 }
 .grid-sub::before, .grid-sub::after { content: ""; flex: 1; height: 2px; background: linear-gradient(90deg, transparent, #56676b); }
 .grid-sub::after { transform: scaleX(-1); }
+
+/* ---------- 杂图展示：飘带标题＋一句说明，各组职业图标＋职业名做小标题，卡墙同职业面板 ---------- */
+.sketches .sketch-banner { margin-bottom: 4px; }
+.sketch-note { margin: 0 auto 6px; text-align: center; font-size: 14px; color: var(--muted); letter-spacing: 0.06em; }
+html[lang="en"] .sketch-note { letter-spacing: 0.01em; }
+.sketch-sub { margin-top: 26px; }
+.sketch-sub img { flex: none; width: 40px; height: 40px; margin-right: -8px; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.6)); }
+.sketch-sub::before { background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 55%, #56676b)); }
+.sketch-sub::after { background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 55%, #56676b)); }
+.topbar-links a.topbar-sketch { padding-left: 8px; }
+@media (min-width: 720px) {
+  .sketch-note { font-size: 15px; }
+  .sketch-sub { margin-top: 34px; }
+  .sketch-sub img { width: 46px; height: 46px; }
+}
 
 /* ---------- 页底 ---------- */
 .footer { padding: 30px var(--pad) calc(36px + env(safe-area-inset-bottom)); }

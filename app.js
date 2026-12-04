@@ -8,8 +8,9 @@
     IroncladFemPortraits: { short: "铁甲", shortEn: "Ironclad", icon: "ironclad", accent: "#e0573f", pick: ["Feed", "Rage", "BattleTrance"] },
     NecrobinderFemPortraits: { short: "亡灵", shortEn: "Necrobinder", icon: "necrobinder", accent: "#9fa6ff", pick: ["Fear", "Cleanse", "DanseMacabre"] },
     RegentFemPortraits: { short: "储君", shortEn: "Regent", icon: "regent", accent: "#f0943a", pick: ["Comet", "Charge", "Monologue"] },
-    FoolFemPortraits: { short: "愚者", shortEn: "Fool", icon: "fool", accent: "#86d16b", pick: ["Florescence", "AllIsWell"] },
   }
+  // 杂图展示各组的强调色（按卡的真实职业 classId）；没列的用默认金色
+  var SKETCH_ACCENT = { fool: "#86d16b", silent: "#5fc29a", ironclad: "#e0573f", necrobinder: "#9fa6ff", regent: "#f0943a", defect: "#5aa9e6" }
   // 职业面板、顶栏导航的顺序（用户 12-04 定）；数据里多出来的 mod 排在最后
   var MOD_ORDER = Object.keys(STYLE)
   /** 数字写成「四个」「four」；超出就直接写数字。 */
@@ -22,14 +23,13 @@
     zh: {
       siteName: "卡面替换图鉴",
       docTitle: "卡面替换图鉴 · 杀戮尖塔 2",
-      desc: "杀戮尖塔 2 卡图替换 mod（铁甲战士、亡灵契约师、储君、愚者）的全部卡图，可与原版对比。",
+      desc: "杀戮尖塔 2 卡图替换 mod（铁甲战士、亡灵契约师、储君）的全部卡图，可与原版对比。",
       kicker: "杀戮尖塔 2 · 卡图替换 mod",
       navLabel: "导航",
       loading: "正在载入卡图……",
       loadError: "卡图数据没载入成功，刷新一下试试。",
       heroCount: function (n) { return "已替换 <b>" + n + "</b> 张" },
       workshop: "Steam 创意工坊",
-      soon: "即将上架创意工坊",
       groupAncient: "先古卡",
       groupMulti: "多人卡 · 以后的阶段",
       tagExempt: "无需替换",
@@ -69,6 +69,9 @@
       hintExempt: "这张没有角色出镜，无需替换。",
       hintMulti: "多人卡属于以后的阶段，还没替换，先看看原版。",
       artKicker: function (n) { return "作者的 mod · " + (NUM_ZH[n] || n) + "个职业" },
+      sketchTitle: "杂图展示",
+      sketchNav: "杂图",
+      sketchNote: "纯属做着玩的杂图",
       artName: "卡面替换",
       artDesc: "使得你卡面插画的角色变成美少女，我说这就是尖塔的诅咒你能反驳我吗？",
       tmKicker: "作者的 mod · 全部卡牌",
@@ -93,14 +96,13 @@
     en: {
       siteName: "Card Art Gallery",
       docTitle: "Card Art Gallery · Slay the Spire 2",
-      desc: "Every card from the Slay the Spire 2 card art replacement mods (Ironclad, Necrobinder, Regent, Fool), side by side with the originals.",
+      desc: "Every card from the Slay the Spire 2 card art replacement mods (Ironclad, Necrobinder, Regent), side by side with the originals.",
       kicker: "Slay the Spire 2 · Card art replacement mods",
       navLabel: "Navigation",
       loading: "Loading cards…",
       loadError: "Couldn't load the card data. Try refreshing.",
       heroCount: function (n) { return "<b>" + n + "</b> replaced" },
       workshop: "Steam Workshop",
-      soon: "Coming soon to the Workshop",
       groupAncient: "Ancient Cards",
       groupMulti: "Multiplayer · Coming Later",
       tagExempt: "Not needed",
@@ -140,6 +142,9 @@
       hintExempt: "No character in this art, so it doesn't need replacing.",
       hintMulti: "Multiplayer cards come in a later phase. Not replaced yet. Here's the original.",
       artKicker: function (n) { return "By the author · " + (NUM_EN[n] || n) + (n === 1 ? " class" : " classes") },
+      sketchTitle: "Odds & Ends",
+      sketchNav: "Odds & Ends",
+      sketchNote: "Just made for fun.",
       artName: "Card Art Replacement",
       artDesc: "Turns the characters in your card art into cute girls. I say this is the Spire's curse — can you prove me wrong?",
       tmKicker: "By the author · every card",
@@ -284,6 +289,10 @@
       var short = LANG === "en" ? m.classNameEn || st.shortEn : st.short
       links.appendChild(h("a", { href: href, "data-mod": m.modId }, [icon(st, "topbar-icon"), h("span", { text: short || loc(m, "className") })]))
     })
+    // 大图按下标找卡墙：先是各职业面板，再是杂图展示的各组
+    var sketches = sketchGroups()
+    data.boards = mods.concat(sketches)
+    if (sketches.length) links.appendChild(h("a", { href: "#sketches", "data-mod": "sketches", class: "topbar-sketch" }, [h("span", { text: t("sketchNav") })]))
     // 作者的两个作品：卡面替换（每个职业一个 mod）、更直观的手牌，两条同样式的横幅叠在职业面板上面
     var works = $("hero-works")
     if (!works) { works = h("div", { class: "hero-works", id: "hero-works" }); hero.parentNode.insertBefore(works, hero) }
@@ -300,6 +309,7 @@
     var main = $("mods")
     main.innerHTML = ""
     mods.forEach(function (m, mi) { main.appendChild(renderMod(m, mi)) })
+    if (sketches.length) main.appendChild(renderSketches(sketches, mods.length))
     renderAuthor()
     renderFooter()
     watchSections()
@@ -310,11 +320,10 @@
   function renderMod(m, mi) {
     var st = STYLE[m.modId] || {}
     var L = m.links || {}
-    // 还没上创意工坊：不放死链，换一块不可点的「即将上架」小牌
     var btns = [
       L.workshop
         ? h("a", { class: "btn", href: L.workshop, target: "_blank", rel: "noopener", text: t("workshop") })
-        : h("span", { class: "mod-soon", text: t("soon") }),
+        : null,
       L.nexus
         ? h("a", { class: "btn btn-alt", href: L.nexus, target: "_blank", rel: "noopener", text: "Nexus Mods" })
         : null,
@@ -336,19 +345,26 @@
       ]),
     ])
 
-    // 卡墙只放已替换和无需替换的（用户 12-04 定）：已替换排前，旧版其次，无需替换排后，未替换的不显示。
-    // 先古卡的卡框不一样，单独排一组；大图里的上一张/下一张也按页面上的顺序走。
-    // 多人卡属于以后的阶段，放在最后单独一组。
-    var shown = m.cards.filter(function (c) { return wallRank(c) >= 0 })
-      .map(function (c, i) { return { c: c, i: i } })
-      .sort(function (a, b) { return wallRank(a.c) - wallRank(b.c) || a.i - b.i })
-      .map(function (x) { return x.c })
+    return h("section", {
+      class: "mod", id: m.modId, "data-mod": m.modId,
+      style: st.accent ? "--accent:" + st.accent : null,
+    }, [h("div", { class: "mod-inner" }, [head].concat(renderWall(m, mi, "")))])
+  }
+
+  /** 一面卡墙（职业面板和杂图展示共用）：b.cards → 网格节点列表，顺带填 b.view（大图的上一张/下一张按它走）。
+   *  卡墙只放已替换和无需替换的（用户 12-04 定）：已替换排前，旧版其次，无需替换排后，未替换的不显示。
+   *  先古卡的卡框不一样，单独排一组；多人卡属于以后的阶段，放在最后单独一组。flatCls：主网格额外的 class。 */
+  function renderWall(b, mi, flatCls) {
+    var shown = wallCards(b)
     var flat = [], tall = [], multi = []
     shown.forEach(function (c) { (c.tag === "multiplayer" ? multi : isAncient(c) ? tall : flat).push(c) })
-    m.view = flat.concat(tall, multi)
-    var grid = h("div", { class: "grid" })
-    flat.forEach(function (c, i) { grid.appendChild(renderTile(c, mi, i)) })
-    var kids = [head, grid]
+    b.view = flat.concat(tall, multi)
+    var kids = []
+    if (flat.length) {
+      var grid = h("div", { class: "grid" + (flatCls ? " " + flatCls : "") })
+      flat.forEach(function (c, i) { grid.appendChild(renderTile(c, mi, i)) })
+      kids.push(grid)
+    }
     function group(title, cards, start, cls) {
       if (!cards.length) return
       kids.push(h("h3", { class: "grid-sub" }, [h("span", { text: title })]))
@@ -358,11 +374,37 @@
     }
     group(t("groupAncient"), tall, flat.length, "ancient")
     group(t("groupMulti"), multi, flat.length + tall.length, "multi")
+    return kids
+  }
+  function wallCards(b) {
+    return (b.cards || []).filter(function (c) { return wallRank(c) >= 0 })
+      .map(function (c, i) { return { c: c, i: i } })
+      .sort(function (a, b) { return wallRank(a.c) - wallRank(b.c) || a.i - b.i })
+      .map(function (x) { return x.c })
+  }
 
-    return h("section", {
-      class: "mod", id: m.modId, "data-mod": m.modId,
-      style: st.accent ? "--accent:" + st.accent : null,
-    }, [h("div", { class: "mod-inner" }, kids)])
+  // ---------------- 杂图展示（data.sketches） ----------------
+  // 做着玩、不上创意工坊的卡（用户 12-04 定）：按卡的真实职业分组，每组小标题＋卡墙，没有施工状态、按钮和统计。
+  /** 有能显示的卡的组；一组都没有时整个区不显示。 */
+  function sketchGroups() {
+    var s = data.sketches
+    return (s && s.groups || []).filter(function (g) { return wallCards(g).length > 0 })
+  }
+  function sketchAccent(g) { return SKETCH_ACCENT[g.classId] || "" }
+  /** start：第一组在 data.boards 里的下标（排在各职业面板后面）。 */
+  function renderSketches(groups, start) {
+    var kids = [
+      h("div", { class: "banner mod-banner sketch-banner" }, [h("h2", { text: t("sketchTitle") })]),
+      h("p", { class: "sketch-note", text: t("sketchNote") }),
+    ]
+    groups.forEach(function (g, gi) {
+      var ic = g.icon ? h("img", { class: "sketch-icon", src: "assets/" + g.icon, alt: "", width: 85, height: 85, decoding: "async" }) : null
+      var accent = sketchAccent(g)
+      kids.push(h("div", { class: "sketch-group", "data-class": g.classId, style: accent ? "--accent:" + accent : null },
+        [h("h3", { class: "grid-sub sketch-sub" }, [ic, h("span", { text: loc(g, "className") })])]
+          .concat(renderWall(g, start + gi, "few"))))
+    })
+    return h("section", { class: "mod sketches", id: "sketches", "data-mod": "sketches" }, [h("div", { class: "mod-inner" }, kids)])
   }
   /** 卡墙上的先后：0 已替换，1 旧版（替换图降级了，图鉴里还能看），2 无需替换；-1 未替换，不显示。 */
   function wallRank(c) {
@@ -1603,7 +1645,7 @@
   window.addEventListener("popstate", function () { if (lb.open && !(history.state && history.state.lb)) hideLb() })
 
   function step(d) {
-    var cards = data.mods[lb.m].view
+    var cards = data.boards[lb.m].view
     var n = lb.c + d
     if (n < 0 || n >= cards.length) return
     lb.c = n; lb.a = 0; lb.x = 50
@@ -1611,9 +1653,9 @@
   }
 
   function renderLb() {
-    var m = data.mods[lb.m], c = m.view[lb.c]
+    var m = data.boards[lb.m], c = m.view[lb.c]
     var st = STYLE[m.modId] || {}
-    lbEl.style.setProperty("--accent", st.accent || "")
+    lbEl.style.setProperty("--accent", st.accent || sketchAccent(m))
     var tag = c.tag === "exempt" ? t("lbExempt") : c.tag === "multiplayer" ? t("lbMulti") : ""
     $("lb-class").textContent = loc(m, "className") + (c.rarity === "ancient" ? t("lbAncient") : "") + (tag ? " · " + tag : "")
     $("lb-name").textContent = loc(c, "name")
