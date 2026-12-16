@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:44:20.423Z",
+  "generatedAt": "2026-12-16T09:08:18.685Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -6121,19 +6121,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/2f61712c912bf252-480.webp",
-              "full": "img/2f61712c912bf252-1000.webp",
+              "thumb": "img/bb736c238b57bfab-480.webp",
+              "full": "img/bb736c238b57bfab-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/4c99a77f4226cb11-hand.webp",
-                "full": "img/4c99a77f4226cb11-inspect.webp",
+                "thumb": "img/f72f050d914c423a-hand.webp",
+                "full": "img/f72f050d914c423a-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/154fcf5ca2633637-hand.webp",
-                "full": "img/154fcf5ca2633637-inspect.webp",
+                "thumb": "img/00950c5e5478ebf8-hand.webp",
+                "full": "img/00950c5e5478ebf8-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -7475,7 +7475,7 @@
         "exempt": 29,
         "multiplayer": {
           "total": 4,
-          "anime": 1
+          "anime": 2
         }
       },
       "cards": [
@@ -9449,7 +9449,7 @@
           "type": "skill",
           "rarity": "uncommon",
           "tag": "multiplayer",
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/72f004e3e3f92cb8-480.webp",
             "full": "img/72f004e3e3f92cb8-1000.webp",
@@ -9468,7 +9468,28 @@
               "h": 459
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/303f6512bbe51155-480.webp",
+              "full": "img/303f6512bbe51155-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/defa36f93e94a866-hand.webp",
+                "full": "img/defa36f93e94a866-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/31b34869f72cc813-hand.webp",
+                "full": "img/31b34869f72cc813-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
         },
         {
           "id": "Quasar",
