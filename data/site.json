@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:34:17.819Z",
+  "generatedAt": "2026-12-16T00:44:20.423Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -45,7 +45,7 @@
       },
       "stats": {
         "total": 63,
-        "anime": 41,
+        "anime": 42,
         "exempt": 22,
         "multiplayer": {
           "total": 5,
@@ -631,7 +631,7 @@
           "type": "skill",
           "rarity": "common",
           "tag": null,
-          "status": "legacy",
+          "status": "anime",
           "original": {
             "thumb": "img/86a9677f01024f39-480.webp",
             "full": "img/86a9677f01024f39-1000.webp",
@@ -651,6 +651,26 @@
             }
           },
           "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/12c73d5a7d319859-480.webp",
+              "full": "img/12c73d5a7d319859-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/a7403dea8dfdd6ee-hand.webp",
+                "full": "img/a7403dea8dfdd6ee-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/f0145c18cd861bed-hand.webp",
+                "full": "img/f0145c18cd861bed-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
             {
               "kind": "legacy",
               "label": "旧版 1",
@@ -1601,7 +1621,7 @@
           "type": "skill",
           "rarity": "uncommon",
           "tag": null,
-          "status": "anime",
+          "status": "original",
           "original": {
             "thumb": "img/da6a2e0dacf02d90-480.webp",
             "full": "img/da6a2e0dacf02d90-1000.webp",
@@ -1620,28 +1640,7 @@
               "h": 459
             }
           },
-          "art": [
-            {
-              "kind": "main",
-              "label": "主图",
-              "thumb": "img/366da95c55f86320-480.webp",
-              "full": "img/366da95c55f86320-1000.webp",
-              "w": 1000,
-              "h": 760,
-              "card": {
-                "thumb": "img/922b461ee9174a77-hand.webp",
-                "full": "img/922b461ee9174a77-inspect.webp",
-                "w": 650,
-                "h": 459
-              },
-              "cardEn": {
-                "thumb": "img/22a1094193d55741-hand.webp",
-                "full": "img/22a1094193d55741-inspect.webp",
-                "w": 650,
-                "h": 459
-              }
-            }
-          ]
+          "art": []
         },
         {
           "id": "Bully",
@@ -1673,19 +1672,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/b4a2b6c269e5cf24-480.webp",
-              "full": "img/b4a2b6c269e5cf24-1000.webp",
+              "thumb": "img/14b932f5c40b82d0-480.webp",
+              "full": "img/14b932f5c40b82d0-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/d2c76a611945e224-hand.webp",
-                "full": "img/d2c76a611945e224-inspect.webp",
+                "thumb": "img/5c2f17078acde9e9-hand.webp",
+                "full": "img/5c2f17078acde9e9-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/a357e6f03114b0cc-hand.webp",
-                "full": "img/a357e6f03114b0cc-inspect.webp",
+                "thumb": "img/e37715481828a062-hand.webp",
+                "full": "img/e37715481828a062-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -1770,19 +1769,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/5a3958671248018d-480.webp",
+              "full": "img/5a3958671248018d-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/dc86d1cf3311dbd7-hand.webp",
+                "full": "img/dc86d1cf3311dbd7-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/2b149492a02be8fe-hand.webp",
+                "full": "img/2b149492a02be8fe-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/822ec10dfad9a3c8-480.webp",
               "full": "img/822ec10dfad9a3c8-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/25b9d69b84a34b61-hand.webp",
-                "full": "img/25b9d69b84a34b61-inspect.webp",
+                "thumb": "img/518abdc5752c3fff-hand.webp",
+                "full": "img/518abdc5752c3fff-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/da7711500e69ee84-hand.webp",
-                "full": "img/da7711500e69ee84-inspect.webp",
+                "thumb": "img/63b25f3c834e582d-hand.webp",
+                "full": "img/63b25f3c834e582d-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -1875,19 +1894,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/ba782105b5f48e44-480.webp",
-              "full": "img/ba782105b5f48e44-1000.webp",
+              "thumb": "img/06534e9931fab701-480.webp",
+              "full": "img/06534e9931fab701-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/146f10e93ae4c3b0-hand.webp",
-                "full": "img/146f10e93ae4c3b0-inspect.webp",
+                "thumb": "img/996d1ac484d8f2a2-hand.webp",
+                "full": "img/996d1ac484d8f2a2-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/31c96dced3d9d9b4-hand.webp",
-                "full": "img/31c96dced3d9d9b4-inspect.webp",
+                "thumb": "img/e6f6bb7f31eb1604-hand.webp",
+                "full": "img/e6f6bb7f31eb1604-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -1998,7 +2017,7 @@
           "type": "skill",
           "rarity": "uncommon",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/6c99b89ec339a7a5-480.webp",
             "full": "img/6c99b89ec339a7a5-1000.webp",
@@ -2017,7 +2036,28 @@
               "h": 459
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/f39412fe1bc2e476-480.webp",
+              "full": "img/f39412fe1bc2e476-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/619de82ca0711b46-hand.webp",
+                "full": "img/619de82ca0711b46-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/44847a2753b16590-hand.webp",
+                "full": "img/44847a2753b16590-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
         },
         {
           "id": "Vicious",
@@ -2243,19 +2283,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/2a21a7f527c2637b-480.webp",
+              "full": "img/2a21a7f527c2637b-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/2b6e2a5551544174-hand.webp",
+                "full": "img/2b6e2a5551544174-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/c2d59edf5b3b658e-hand.webp",
+                "full": "img/c2d59edf5b3b658e-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/9af476e76a1c189f-480.webp",
               "full": "img/9af476e76a1c189f-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/aa71471a42d32543-hand.webp",
-                "full": "img/aa71471a42d32543-inspect.webp",
+                "thumb": "img/46f78f6538154a92-hand.webp",
+                "full": "img/46f78f6538154a92-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/56fea67aa6f5318d-hand.webp",
-                "full": "img/56fea67aa6f5318d-inspect.webp",
+                "thumb": "img/f166d1e7977c0602-hand.webp",
+                "full": "img/f166d1e7977c0602-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -2320,19 +2380,39 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/5cb73cb98b982c51-480.webp",
-              "full": "img/5cb73cb98b982c51-1000.webp",
+              "thumb": "img/d1d8b0ed15178afe-480.webp",
+              "full": "img/d1d8b0ed15178afe-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/2c0f898a25456218-hand.webp",
-                "full": "img/2c0f898a25456218-inspect.webp",
+                "thumb": "img/6f9e57c2df0b5d61-hand.webp",
+                "full": "img/6f9e57c2df0b5d61-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/27fb52c1a476308b-hand.webp",
-                "full": "img/27fb52c1a476308b-inspect.webp",
+                "thumb": "img/0d4077a286b09c01-hand.webp",
+                "full": "img/0d4077a286b09c01-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
+              "thumb": "img/35b50ca09b9c5de8-480.webp",
+              "full": "img/35b50ca09b9c5de8-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/34521f8f6630825f-hand.webp",
+                "full": "img/34521f8f6630825f-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/253736799c2f8d93-hand.webp",
+                "full": "img/253736799c2f8d93-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -2572,19 +2652,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/3b9ccb3280e6280b-480.webp",
-              "full": "img/3b9ccb3280e6280b-1000.webp",
+              "thumb": "img/7648fc9d8a49d062-480.webp",
+              "full": "img/7648fc9d8a49d062-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/5d84b7f6419fa110-hand.webp",
-                "full": "img/5d84b7f6419fa110-inspect.webp",
+                "thumb": "img/18ad9724ba1c18dc-hand.webp",
+                "full": "img/18ad9724ba1c18dc-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/2be6bcda509e9421-hand.webp",
-                "full": "img/2be6bcda509e9421-inspect.webp",
+                "thumb": "img/108ec65f7880aef5-hand.webp",
+                "full": "img/108ec65f7880aef5-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -2823,19 +2903,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/a4a79a45015809f1-480.webp",
-              "full": "img/a4a79a45015809f1-1000.webp",
+              "thumb": "img/a670614436bef043-480.webp",
+              "full": "img/a670614436bef043-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/a5656f8daab1357c-hand.webp",
-                "full": "img/a5656f8daab1357c-inspect.webp",
+                "thumb": "img/2b68f693190ba5d1-hand.webp",
+                "full": "img/2b68f693190ba5d1-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/d1477a9df852c0a1-hand.webp",
-                "full": "img/d1477a9df852c0a1-inspect.webp",
+                "thumb": "img/571d7c34ed94bae0-hand.webp",
+                "full": "img/571d7c34ed94bae0-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -7391,7 +7471,7 @@
       },
       "stats": {
         "total": 62,
-        "anime": 61,
+        "anime": 60,
         "exempt": 29,
         "multiplayer": {
           "total": 4,
@@ -8264,19 +8344,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/30e30abb0c6c5a5e-480.webp",
-              "full": "img/30e30abb0c6c5a5e-1000.webp",
+              "thumb": "img/811d7de2c4be213c-480.webp",
+              "full": "img/811d7de2c4be213c-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/81169d7ada2fbd2a-hand.webp",
-                "full": "img/81169d7ada2fbd2a-inspect.webp",
+                "thumb": "img/f19c58a2f8515d0d-hand.webp",
+                "full": "img/f19c58a2f8515d0d-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/8e3617f84093eaed-hand.webp",
-                "full": "img/8e3617f84093eaed-inspect.webp",
+                "thumb": "img/b9196e5287ff783b-hand.webp",
+                "full": "img/b9196e5287ff783b-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -8438,19 +8518,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/3cf788fa87f44d86-480.webp",
+              "full": "img/3cf788fa87f44d86-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/ce71d22fdfd00e64-hand.webp",
+                "full": "img/ce71d22fdfd00e64-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/b67bde48db6b41df-hand.webp",
+                "full": "img/b67bde48db6b41df-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/cea7383ef401c11f-480.webp",
               "full": "img/cea7383ef401c11f-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/d31f04ce81fe7d1f-hand.webp",
-                "full": "img/d31f04ce81fe7d1f-inspect.webp",
+                "thumb": "img/85005053bb77e119-hand.webp",
+                "full": "img/85005053bb77e119-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/a8a17bea365896ab-hand.webp",
-                "full": "img/a8a17bea365896ab-inspect.webp",
+                "thumb": "img/c2f55c5b33b2b424-hand.webp",
+                "full": "img/c2f55c5b33b2b424-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -9303,19 +9403,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/758b16d0d9e33538-480.webp",
+              "full": "img/758b16d0d9e33538-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/05c612c5d3accb39-hand.webp",
+                "full": "img/05c612c5d3accb39-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/4c7830be4b65f0b4-hand.webp",
+                "full": "img/4c7830be4b65f0b4-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/84e1c1dec3fc63eb-480.webp",
               "full": "img/84e1c1dec3fc63eb-1000.webp",
               "w": 1000,
               "h": 750,
               "card": {
-                "thumb": "img/cc2ddd39438e6a00-hand.webp",
-                "full": "img/cc2ddd39438e6a00-inspect.webp",
+                "thumb": "img/4f78883580f1d581-hand.webp",
+                "full": "img/4f78883580f1d581-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/df8b22c0d161e579-hand.webp",
-                "full": "img/df8b22c0d161e579-inspect.webp",
+                "thumb": "img/00d1fb77f13bab3c-hand.webp",
+                "full": "img/00d1fb77f13bab3c-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -9807,19 +9927,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/480b4bd7fd3a1a0d-480.webp",
+              "full": "img/480b4bd7fd3a1a0d-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/ef2e5d3ca33eb06c-hand.webp",
+                "full": "img/ef2e5d3ca33eb06c-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/751a73447c9438ab-hand.webp",
+                "full": "img/751a73447c9438ab-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/6a65b69dd0ed3679-480.webp",
               "full": "img/6a65b69dd0ed3679-1000.webp",
               "w": 1000,
               "h": 778,
               "card": {
-                "thumb": "img/f1b401d51b437aa6-hand.webp",
-                "full": "img/f1b401d51b437aa6-inspect.webp",
+                "thumb": "img/8fc9ec85bd1f4462-hand.webp",
+                "full": "img/8fc9ec85bd1f4462-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/fc2aa80cfa2ba494-hand.webp",
-                "full": "img/fc2aa80cfa2ba494-inspect.webp",
+                "thumb": "img/3960c9195b36e9e9-hand.webp",
+                "full": "img/3960c9195b36e9e9-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -10446,7 +10586,7 @@
           "type": "attack",
           "rarity": "rare",
           "tag": null,
-          "status": "anime",
+          "status": "legacy",
           "original": {
             "thumb": "img/58ff13dab75b4b27-480.webp",
             "full": "img/58ff13dab75b4b27-1000.webp",
@@ -10467,21 +10607,21 @@
           },
           "art": [
             {
-              "kind": "main",
-              "label": "主图",
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/8a08f88c7e16ae5e-480.webp",
               "full": "img/8a08f88c7e16ae5e-1000.webp",
               "w": 1000,
               "h": 778,
               "card": {
-                "thumb": "img/b183c625ab5cafe9-hand.webp",
-                "full": "img/b183c625ab5cafe9-inspect.webp",
+                "thumb": "img/1ff153c516ed2ebb-hand.webp",
+                "full": "img/1ff153c516ed2ebb-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/52d7b0743e421ee5-hand.webp",
-                "full": "img/52d7b0743e421ee5-inspect.webp",
+                "thumb": "img/adb2222298d9b658-hand.webp",
+                "full": "img/adb2222298d9b658-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -10630,19 +10770,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/2daa0e657b2af2a1-480.webp",
+              "full": "img/2daa0e657b2af2a1-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/e69602452e3328c9-hand.webp",
+                "full": "img/e69602452e3328c9-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/23547b85ee95e9a6-hand.webp",
+                "full": "img/23547b85ee95e9a6-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/9452b8e2920a1d53-480.webp",
               "full": "img/9452b8e2920a1d53-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/ffd4057f44e78ccf-hand.webp",
-                "full": "img/ffd4057f44e78ccf-inspect.webp",
+                "thumb": "img/08d1a4054a751935-hand.webp",
+                "full": "img/08d1a4054a751935-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/22d9f15a5d98c1db-hand.webp",
-                "full": "img/22d9f15a5d98c1db-inspect.webp",
+                "thumb": "img/2fee9721814342da-hand.webp",
+                "full": "img/2fee9721814342da-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -10903,19 +11063,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/e15d3238db3d4dc1-480.webp",
+              "full": "img/e15d3238db3d4dc1-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/bb75116ca82512bb-hand.webp",
+                "full": "img/bb75116ca82512bb-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/f404e5ac324f01e8-hand.webp",
+                "full": "img/f404e5ac324f01e8-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/a68540b2bbe38140-480.webp",
               "full": "img/a68540b2bbe38140-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/c7350812a8fc2904-hand.webp",
-                "full": "img/c7350812a8fc2904-inspect.webp",
+                "thumb": "img/301a4fa5e71e6a8f-hand.webp",
+                "full": "img/301a4fa5e71e6a8f-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/cd7693a1c17cf437-hand.webp",
-                "full": "img/cd7693a1c17cf437-inspect.webp",
+                "thumb": "img/c7d7745c221bc401-hand.webp",
+                "full": "img/c7d7745c221bc401-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -11293,19 +11473,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/0e76524caa2f7da4-480.webp",
-              "full": "img/0e76524caa2f7da4-1000.webp",
+              "thumb": "img/0d894ff4e97aa646-480.webp",
+              "full": "img/0d894ff4e97aa646-1000.webp",
               "w": 1000,
-              "h": 765,
+              "h": 760,
               "card": {
-                "thumb": "img/ea18553d309f6d34-hand.webp",
-                "full": "img/ea18553d309f6d34-inspect.webp",
+                "thumb": "img/ce598e9cd75fbbf2-hand.webp",
+                "full": "img/ce598e9cd75fbbf2-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/3b0f853f4af25757-hand.webp",
-                "full": "img/3b0f853f4af25757-inspect.webp",
+                "thumb": "img/d56f45004871e825-hand.webp",
+                "full": "img/d56f45004871e825-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -11752,6 +11932,55 @@
             ]
           },
           {
+            "id": "LegSweep",
+            "name": "扫腿",
+            "nameEn": "Leg Sweep",
+            "type": "skill",
+            "rarity": "uncommon",
+            "tag": null,
+            "status": "anime",
+            "original": {
+              "thumb": "img/eb404cf63ffbb541-480.webp",
+              "full": "img/eb404cf63ffbb541-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/563430308dda29d2-hand.webp",
+                "full": "img/563430308dda29d2-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/91e79f8c7f94f0f5-hand.webp",
+                "full": "img/91e79f8c7f94f0f5-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            "art": [
+              {
+                "kind": "main",
+                "label": "主图",
+                "thumb": "img/a62fc5ea81a8c281-480.webp",
+                "full": "img/a62fc5ea81a8c281-1000.webp",
+                "w": 1000,
+                "h": 760,
+                "card": {
+                  "thumb": "img/ec5cc09d1a250ca5-hand.webp",
+                  "full": "img/ec5cc09d1a250ca5-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                },
+                "cardEn": {
+                  "thumb": "img/248087760d395cbe-hand.webp",
+                  "full": "img/248087760d395cbe-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                }
+              }
+            ]
+          },
+          {
             "id": "Finisher",
             "name": "终结技",
             "nameEn": "Finisher",
@@ -11907,6 +12136,55 @@
             ]
           },
           {
+            "id": "DeepStretch",
+            "name": "深度拉伸",
+            "nameEn": "Deep Stretch",
+            "type": "skill",
+            "rarity": "common",
+            "tag": null,
+            "status": "anime",
+            "original": {
+              "thumb": "img/ffca8547c5c0adaf-480.webp",
+              "full": "img/ffca8547c5c0adaf-1000.webp",
+              "w": 668,
+              "h": 508,
+              "card": {
+                "thumb": "img/044c0f8dd8999beb-hand.webp",
+                "full": "img/044c0f8dd8999beb-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/3dacbf7de985a4a1-hand.webp",
+                "full": "img/3dacbf7de985a4a1-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            "art": [
+              {
+                "kind": "main",
+                "label": "主图",
+                "thumb": "img/edd917641e913ff1-480.webp",
+                "full": "img/edd917641e913ff1-1000.webp",
+                "w": 1000,
+                "h": 760,
+                "card": {
+                  "thumb": "img/e64b2bbfa06913eb-hand.webp",
+                  "full": "img/e64b2bbfa06913eb-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                },
+                "cardEn": {
+                  "thumb": "img/ada9933968931193-hand.webp",
+                  "full": "img/ada9933968931193-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                }
+              }
+            ]
+          },
+          {
             "id": "SongPath",
             "name": "歌之道",
             "nameEn": "Song Path",
@@ -11998,6 +12276,55 @@
                 "cardEn": {
                   "thumb": "img/3f4c4671a9da0c2b-hand.webp",
                   "full": "img/3f4c4671a9da0c2b-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                }
+              }
+            ]
+          },
+          {
+            "id": "Ennui",
+            "name": "倦怠",
+            "nameEn": "Ennui",
+            "type": "power",
+            "rarity": "rare",
+            "tag": null,
+            "status": "anime",
+            "original": {
+              "thumb": "img/f372953943e65bd4-480.webp",
+              "full": "img/f372953943e65bd4-1000.webp",
+              "w": 668,
+              "h": 508,
+              "card": {
+                "thumb": "img/1b8748af3bb9e9ac-hand.webp",
+                "full": "img/1b8748af3bb9e9ac-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/65feb09eb59f34eb-hand.webp",
+                "full": "img/65feb09eb59f34eb-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            "art": [
+              {
+                "kind": "main",
+                "label": "主图",
+                "thumb": "img/2f002a2ff645199b-480.webp",
+                "full": "img/2f002a2ff645199b-1000.webp",
+                "w": 1000,
+                "h": 760,
+                "card": {
+                  "thumb": "img/fda8f45e778b91f8-hand.webp",
+                  "full": "img/fda8f45e778b91f8-inspect.webp",
+                  "w": 650,
+                  "h": 459
+                },
+                "cardEn": {
+                  "thumb": "img/0e4ecad9e14463e5-hand.webp",
+                  "full": "img/0e4ecad9e14463e5-inspect.webp",
                   "w": 650,
                   "h": 459
                 }
