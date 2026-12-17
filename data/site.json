@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:40:46.671Z",
+  "generatedAt": "2026-12-17T11:16:10.772Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -45,7 +45,7 @@
       },
       "stats": {
         "total": 63,
-        "anime": 44,
+        "anime": 46,
         "exempt": 22,
         "multiplayer": {
           "total": 5,
@@ -2400,19 +2400,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/56425476fe3c52ab-480.webp",
-              "full": "img/56425476fe3c52ab-1000.webp",
+              "thumb": "img/96782bd4c98a879c-480.webp",
+              "full": "img/96782bd4c98a879c-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/a007a868ff82e0bf-hand.webp",
-                "full": "img/a007a868ff82e0bf-inspect.webp",
+                "thumb": "img/1e8f0c8b079d9a29-hand.webp",
+                "full": "img/1e8f0c8b079d9a29-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/cc8901bf29d9163c-hand.webp",
-                "full": "img/cc8901bf29d9163c-inspect.webp",
+                "thumb": "img/a5cfe12a41484e64-hand.webp",
+                "full": "img/a5cfe12a41484e64-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -3569,7 +3569,7 @@
           "type": "power",
           "rarity": "rare",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/b0a506f59505e2b2-480.webp",
             "full": "img/b0a506f59505e2b2-1000.webp",
@@ -3588,7 +3588,28 @@
               "h": 459
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3b002376fbb90f7b-480.webp",
+              "full": "img/3b002376fbb90f7b-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/393b280bb13b1a9a-hand.webp",
+                "full": "img/393b280bb13b1a9a-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/76477f0db3fa9605-hand.webp",
+                "full": "img/76477f0db3fa9605-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
         },
         {
           "id": "Stoke",
@@ -3751,7 +3772,7 @@
           "type": "skill",
           "rarity": "rare",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/ffa44437e938297e-480.webp",
             "full": "img/ffa44437e938297e-1000.webp",
@@ -3770,7 +3791,28 @@
               "h": 459
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/d0dbfe6e57c4e7b8-480.webp",
+              "full": "img/d0dbfe6e57c4e7b8-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/0890327db4109583-hand.webp",
+                "full": "img/0890327db4109583-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/cf0f54989bdafa5b-hand.webp",
+                "full": "img/cf0f54989bdafa5b-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
         },
         {
           "id": "Dominate",
@@ -3879,19 +3921,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/5acbd5f94797af44-480.webp",
-              "full": "img/5acbd5f94797af44-1000.webp",
+              "thumb": "img/89678a9d425dfaa9-480.webp",
+              "full": "img/89678a9d425dfaa9-1000.webp",
               "w": 606,
               "h": 852,
               "card": {
-                "thumb": "img/449673f6c575b3e5-hand.webp",
-                "full": "img/449673f6c575b3e5-inspect.webp",
+                "thumb": "img/e800e488d9751039-hand.webp",
+                "full": "img/e800e488d9751039-inspect.webp",
                 "w": 660,
                 "h": 900
               },
               "cardEn": {
-                "thumb": "img/88681177e8c776b0-hand.webp",
-                "full": "img/88681177e8c776b0-inspect.webp",
+                "thumb": "img/d34d9e34c4651682-hand.webp",
+                "full": "img/d34d9e34c4651682-inspect.webp",
                 "w": 660,
                 "h": 900
               }
@@ -3924,7 +3966,7 @@
         "exempt": 40,
         "multiplayer": {
           "total": 5,
-          "anime": 1
+          "anime": 2
         }
       },
       "cards": [
@@ -6384,7 +6426,7 @@
           "type": "skill",
           "rarity": "rare",
           "tag": "multiplayer",
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/a19b52398424a8b5-480.webp",
             "full": "img/a19b52398424a8b5-1000.webp",
@@ -6403,7 +6445,28 @@
               "h": 459
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/3034fb362d1b6448-480.webp",
+              "full": "img/3034fb362d1b6448-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/73fd399a1062206a-hand.webp",
+                "full": "img/73fd399a1062206a-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/b0afb487c7a4e39c-hand.webp",
+                "full": "img/b0afb487c7a4e39c-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
         },
         {
           "id": "Undeath",
