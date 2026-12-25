@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:34:41.437Z",
+  "generatedAt": "2026-12-25T15:33:16.345Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -30,7 +30,7 @@
       "className": "铁甲战士",
       "title": "卡面替换 - 铁甲战士",
       "description": "一个红裤衩卡图替换 mod，将卡面里的红裤衩替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
-      "version": "v0.3.3",
+      "version": "v0.3.4",
       "classNameEn": "Ironclad",
       "titleEn": "Card Art Replacement - Ironclad",
       "cover": {
