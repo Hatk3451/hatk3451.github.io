@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:16:10.772Z",
+  "generatedAt": "2026-12-25T12:34:41.437Z",
   "links": {
     "bilibili": "https://space.bilibili.com/3546631035161405",
     "afdian": "https://ifdian.net/a/BSK_Hatk",
@@ -45,7 +45,7 @@
       },
       "stats": {
         "total": 63,
-        "anime": 46,
+        "anime": 47,
         "exempt": 22,
         "multiplayer": {
           "total": 5,
@@ -2183,7 +2183,7 @@
           "type": "power",
           "rarity": "uncommon",
           "tag": null,
-          "status": "original",
+          "status": "anime",
           "original": {
             "thumb": "img/4c33569c08c2b8b2-480.webp",
             "full": "img/4c33569c08c2b8b2-1000.webp",
@@ -2202,7 +2202,28 @@
               "h": 459
             }
           },
-          "art": []
+          "art": [
+            {
+              "kind": "main",
+              "label": "主图",
+              "thumb": "img/a6165289e19e6b3c-480.webp",
+              "full": "img/a6165289e19e6b3c-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/d02cd97a036179cd-hand.webp",
+                "full": "img/d02cd97a036179cd-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/13a764b19c8ae213-hand.webp",
+                "full": "img/13a764b19c8ae213-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            }
+          ]
         },
         {
           "id": "FightMe",
@@ -2469,19 +2490,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/015d41035848b6af-480.webp",
-              "full": "img/015d41035848b6af-1000.webp",
+              "thumb": "img/5a91787658175a54-480.webp",
+              "full": "img/5a91787658175a54-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/da0ffdebe6127e48-hand.webp",
-                "full": "img/da0ffdebe6127e48-inspect.webp",
+                "thumb": "img/95cff5615c67159b-hand.webp",
+                "full": "img/95cff5615c67159b-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/a6c0ea149228ae4a-hand.webp",
-                "full": "img/a6c0ea149228ae4a-inspect.webp",
+                "thumb": "img/f26df2bfe72590dd-hand.webp",
+                "full": "img/f26df2bfe72590dd-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -2567,19 +2588,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/0d27aef03757675c-480.webp",
+              "full": "img/0d27aef03757675c-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/408ee1cb0e7a0af2-hand.webp",
+                "full": "img/408ee1cb0e7a0af2-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/f909ce093a896a3f-hand.webp",
+                "full": "img/f909ce093a896a3f-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/3f942490f3a08a77-480.webp",
               "full": "img/3f942490f3a08a77-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/aa1751869403acf9-hand.webp",
-                "full": "img/aa1751869403acf9-inspect.webp",
+                "thumb": "img/6f652bb2ca3f50b4-hand.webp",
+                "full": "img/6f652bb2ca3f50b4-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/60543e480cb8d2c7-hand.webp",
-                "full": "img/60543e480cb8d2c7-inspect.webp",
+                "thumb": "img/3bceebbc25d99fc4-hand.webp",
+                "full": "img/3bceebbc25d99fc4-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -3069,19 +3110,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/0efeb612f54e8c0b-480.webp",
-              "full": "img/0efeb612f54e8c0b-1000.webp",
+              "thumb": "img/f89a22fdd3b2ab8f-480.webp",
+              "full": "img/f89a22fdd3b2ab8f-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/8751c6f35db72315-hand.webp",
-                "full": "img/8751c6f35db72315-inspect.webp",
+                "thumb": "img/e1486b73b4465fd8-hand.webp",
+                "full": "img/e1486b73b4465fd8-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/5c22d4f4e236de44-hand.webp",
-                "full": "img/5c22d4f4e236de44-inspect.webp",
+                "thumb": "img/3ad2794c92f388be-hand.webp",
+                "full": "img/3ad2794c92f388be-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -3236,19 +3277,19 @@
             {
               "kind": "main",
               "label": "主图",
-              "thumb": "img/466b7b7d1a730048-480.webp",
-              "full": "img/466b7b7d1a730048-1000.webp",
+              "thumb": "img/8b9240c376dad02e-480.webp",
+              "full": "img/8b9240c376dad02e-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/d54c22fb8b280b4c-hand.webp",
-                "full": "img/d54c22fb8b280b4c-inspect.webp",
+                "thumb": "img/dda702deee6e36a5-hand.webp",
+                "full": "img/dda702deee6e36a5-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/8cbc83a9d925b2a1-hand.webp",
-                "full": "img/8cbc83a9d925b2a1-inspect.webp",
+                "thumb": "img/fe8d9fb3d637e949-hand.webp",
+                "full": "img/fe8d9fb3d637e949-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -3543,19 +3584,39 @@
             {
               "kind": "main",
               "label": "主图",
+              "thumb": "img/610a9d7d6a84890c-480.webp",
+              "full": "img/610a9d7d6a84890c-1000.webp",
+              "w": 1000,
+              "h": 760,
+              "card": {
+                "thumb": "img/6c9f1da52cfb8622-hand.webp",
+                "full": "img/6c9f1da52cfb8622-inspect.webp",
+                "w": 650,
+                "h": 459
+              },
+              "cardEn": {
+                "thumb": "img/f5401d1b3f646ea3-hand.webp",
+                "full": "img/f5401d1b3f646ea3-inspect.webp",
+                "w": 650,
+                "h": 459
+              }
+            },
+            {
+              "kind": "legacy",
+              "label": "旧版 1",
               "thumb": "img/6d7cafab4e28629f-480.webp",
               "full": "img/6d7cafab4e28629f-1000.webp",
               "w": 1000,
               "h": 760,
               "card": {
-                "thumb": "img/8041b187b659c285-hand.webp",
-                "full": "img/8041b187b659c285-inspect.webp",
+                "thumb": "img/ea7e215be3eb2dcd-hand.webp",
+                "full": "img/ea7e215be3eb2dcd-inspect.webp",
                 "w": 650,
                 "h": 459
               },
               "cardEn": {
-                "thumb": "img/46c171867111dba7-hand.webp",
-                "full": "img/46c171867111dba7-inspect.webp",
+                "thumb": "img/57f3b641d9a14185-hand.webp",
+                "full": "img/57f3b641d9a14185-inspect.webp",
                 "w": 650,
                 "h": 459
               }
@@ -7581,7 +7642,7 @@
       "className": "储君",
       "title": "卡面替换 - 储君",
       "description": "一个储君卡图替换 mod，将卡面里的君宝替换为娘化后的形象，我说这就是尖塔的诅咒你能反驳我吗？",
-      "version": "v1.1.5",
+      "version": "v1.1.6",
       "classNameEn": "Regent",
       "titleEn": "Card Art Replacement - Regent",
       "cover": {
